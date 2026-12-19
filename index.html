@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>암웨이 초기 시작 음원·필독서 (136)</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23134e49%22%2F%3E%3Cpath%20stroke%3D%22%23acffe0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20d%3D%22M14%2029v8m9-17v25m9-33v40m9-30v20m9-15v9%22%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#134e49">
+<style>
+:root {
+  --ground: #F6F7F9;
+  --card: #FFFFFF;
+  --fill: #F1F3F5;
+  --text: #111214;
+  --quiet: #636870;
+  --faint: #9AA0A8;
+  --key: #111214;
+  --on-key: #FFFFFF;
+  --green-bg: #E8F5EE;
+  --green-tx: #1A6B41;
+  --blue-bg: #E8F0FE;
+  --blue-tx: #1A4FA3;
+  --cat-bg: #F3ECFF;
+  --cat-tx: #5B21B6;
+  --ins-bg: #FFF7E6;
+  --ins-tx: #8A4B08;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #101114;
+    --card: #1B1D22;
+    --fill: rgb(255 255 255 / .08);
+    --text: #F4F5F7;
+    --quiet: #B2B7C2;
+    --faint: #7E8490;
+    --key: #F4F5F7;
+    --on-key: #111214;
+    --green-bg: rgb(52 199 89 / .16);
+    --green-tx: #7EE29F;
+    --blue-bg: rgb(66 133 244 / .18);
+    --blue-tx: #9EC1FF;
+    --cat-bg: rgb(167 139 250 / .18);
+    --cat-tx: #D4C5FF;
+    --ins-bg: rgb(245 158 11 / .16);
+    --ins-tx: #FCD34D;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--ground); color: var(--text); font-family: Pretendard, system-ui, -apple-system, sans-serif; font-variant-numeric: tabular-nums; word-break: keep-all; overflow-wrap: break-word; -webkit-tap-highlight-color: transparent; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 20px 16px calc(40px + env(safe-area-inset-bottom)); }
+header { margin-bottom: 16px; }
+h1 { margin: 0 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.sub { margin: 0; font-size: 13px; color: var(--quiet); line-height: 1.5; }
+
+.tabs { display: flex; gap: 8px; margin: 16px 0 12px; }
+.tab { appearance: none; border: 0; border-radius: 999px; background: var(--fill); color: var(--quiet); font-family: inherit; font-size: 14px; font-weight: 600; min-height: 44px; padding: 0 18px; cursor: pointer; transition: transform .12s ease-out; }
+.tab.active { background: var(--key); color: var(--on-key); }
+.tab:active { transform: scale(.97); }
+
+.search-wrap { margin-bottom: 10px; }
+.search { appearance: none; width: 100%; border: 0; border-radius: 14px; background: var(--card); color: var(--text); font-family: inherit; font-size: 15px; min-height: 46px; padding: 0 14px; outline: none; }
+.search::placeholder { color: var(--faint); }
+.search:focus { box-shadow: 0 0 0 2px var(--key); }
+
+.chips { display: flex; align-items: center; gap: 6px; overflow-x: auto; padding: 2px 0 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { appearance: none; flex: 0 0 auto; border: 0; border-radius: 999px; background: var(--card); color: var(--quiet); font-family: inherit; font-size: 13px; font-weight: 500; min-height: 36px; padding: 0 13px; cursor: pointer; transition: transform .12s ease-out; }
+.chip.active { background: var(--key); color: var(--on-key); }
+.chip:active { transform: scale(.97); }
+.chip-sep { flex: 0 0 18px; height: 1px; }
+.chip-subtle { font-size: 11px; min-height: 30px; padding: 0 10px; color: var(--faint); opacity: .72; }
+.chip-subtle.active { opacity: 1; color: var(--on-key); }
+
+.meta-bar { display: flex; align-items: center; justify-content: space-between; font-size: 13px; color: var(--quiet); margin: 4px 2px 12px; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 720px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.card { background: var(--card); border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.card-top { display: flex; align-items: flex-start; gap: 10px; }
+.card-title-box { flex: 1; min-width: 0; }
+.card-title { margin: 0 0 5px; font-size: 16px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; }
+.badges { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+.badge { display: inline-flex; align-items: center; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 999px; line-height: 1.2; }
+.b-yt { background: var(--green-bg); color: var(--green-tx); }
+.b-mp3 { background: var(--blue-bg); color: var(--blue-tx); }
+.b-cat { background: var(--cat-bg); color: var(--cat-tx); }
+.b-tag { background: var(--fill); color: var(--quiet); }
+
+.info-block { display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.52; }
+.bg-line { color: var(--text); font-weight: 500; }
+.sum-line { color: var(--quiet); }
+.insight-line { background: var(--ins-bg); color: var(--ins-tx); border-radius: 10px; padding: 8px 10px; font-size: 12.5px; font-weight: 600; line-height: 1.45; }
+
+.actions { display: flex; gap: 8px; margin-top: auto; padding-top: 2px; }
+.btn { flex: 1; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; font-family: inherit; font-size: 14px; font-weight: 600; text-decoration: none; border: 0; cursor: pointer; padding: 0 12px; transition: transform .12s ease-out; }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: var(--key); color: var(--on-key); }
+.btn-secondary { background: var(--fill); color: var(--text); }
+.btn-copied { background: var(--green-bg) !important; color: var(--green-tx) !important; }
+
+.share-box { margin-top: 2px; background: var(--fill); border-radius: 12px; padding: 10px 12px; }
+.share-text { width: 100%; border: 0; background: transparent; color: var(--text); font-family: inherit; font-size: 13px; line-height: 1.48; resize: none; padding: 0; outline: none; user-select: text; -webkit-user-select: text; }
+.share-hint { font-size: 11px; color: var(--quiet); margin-top: 4px; }
+
+.card-foot { display: flex; justify-content: flex-end; margin-top: 0; }
+.suggest-btn { appearance: none; background: transparent; border: 0; color: var(--faint); font-family: inherit; font-size: 11px; font-weight: 500; padding: 4px; min-height: 24px; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.suggest-btn:active { opacity: .6; }
+
+.book-ref { background: var(--card); border-radius: 20px; padding: 16px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.book-ref-title { font-size: 15px; font-weight: 700; margin: 0 0 3px; }
+.book-ref-sub { font-size: 12px; color: var(--quiet); margin: 0; }
+.book-ref a { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 14px; border-radius: 12px; background: var(--fill); color: var(--text); text-decoration: none; font-size: 13px; font-weight: 600; }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgb(0 0 0 / .45); display: flex; align-items: flex-end; justify-content: center; padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 1000; }
+.modal { width: 100%; max-width: 460px; background: var(--card); border-radius: 22px; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.modal-title { margin: 0; font-size: 17px; font-weight: 700; }
+.modal-close { appearance: none; border: 0; background: var(--fill); color: var(--quiet); width: 32px; height: 32px; border-radius: 999px; font-size: 16px; cursor: pointer; display: grid; place-items: center; }
+.modal-desc { margin: 0; font-size: 13px; color: var(--quiet); line-height: 1.5; }
+.modal-ta { width: 100%; border: 0; border-radius: 12px; background: var(--fill); color: var(--text); font-family: inherit; font-size: 13px; font-weight: 600; padding: 10px 12px; resize: none; outline: none; user-select: text; -webkit-user-select: text; }
+.modal-actions { display: flex; gap: 8px; }
+
+.toast { position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(16px); background: var(--key); color: var(--on-key); font-size: 13px; font-weight: 600; padding: 10px 18px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .18s ease-out, transform .18s ease-out; z-index: 1100; white-space: nowrap; }
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+.empty { text-align: center; color: var(--quiet); font-size: 14px; padding: 48px 16px; background: var(--card); border-radius: 20px; }
+.hidden { display: none !important; }
+
+.chips{flex-wrap:wrap;overflow:visible}
+.chip-sep{flex-basis:100%}
+.chip-subtle:not(.active){color:var(--quiet);opacity:1}
+.chip-leader:not(.active){background:var(--ins-bg);color:var(--ins-tx);font-weight:600}
+.b-raw{font-size:10px;color:var(--quiet);font-weight:400;background:var(--fill)}
+.card,.toast{overflow-wrap:anywhere}
+.toast{white-space:normal;width:max-content;max-width:90vw;text-align:center}
+.modal{max-height:90dvh;overflow:auto}
+.btn{min-width:0;text-align:center;word-break:keep-all}
+details{font-size:13px;color:var(--quiet);margin-top:10px;line-height:1.65}
+summary{cursor:pointer;width:fit-content}
+h1{display:flex;align-items:center;gap:9px;font-size:clamp(18px,5.5vw,24px)}
+h1 svg{width:32px;flex:none}
+.sum-line{white-space:pre-line}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#134e49"/><path stroke="#acffe0" stroke-width="5" stroke-linecap="round" d="M14 29v8m9-17v25m9-33v40m9-30v20m9-15v9"/></svg>암웨이 초기 시작 음원·필독서</h1>
+    <p class="sub">유튜브 90개 · MP3 45개 · MP4 1개 · 필독서 31권 핵심 요약·인사이트</p>
+  <details><summary>홈 화면에 추가하는 방법</summary>
+<p><b>아이폰</b> · Safari에서 공유 버튼을 누르고 ‘홈 화면에 추가’ → ‘추가’를 선택하세요.</p>
+<p><b>안드로이드</b> · Chrome의 ⋮ 메뉴에서 ‘홈 화면에 추가’를 누른 뒤 ‘설치’ 또는 ‘바로가기 만들기’를 선택하세요.</p></details>
+</header>
+
+  <div class="tabs">
+    <button class="tab active" type="button" data-tab="audio">음원 136</button>
+    <button class="tab" type="button" data-tab="books">필독서 31</button>
+  </div>
+
+  <section id="pane-audio">
+    <div class="search-wrap">
+      <input id="q" class="search" type="search" placeholder="강사명, 제목, 카테고리, 배경, 요약 검색...">
+    </div>
+    <div class="chips" id="audio-chips">
+      <button class="chip active" type="button" data-filter="all">전체 136</button>
+      <button class="chip" type="button" data-filter="yt">유튜브 90</button>
+      <button class="chip" type="button" data-filter="mp3">MP3·MP4 46</button>
+      <button class="chip" type="button" data-filter="cat:Success">Success 50</button><button class="chip" type="button" data-filter="cat:N&amp;B">N&amp;B 36</button><button class="chip" type="button" data-filter="cat:STP">STP 5</button><button class="chip" type="button" data-filter="cat:OM">OM 16</button><button class="chip" type="button" data-filter="cat:Vision">Vision 8</button><button class="chip" type="button" data-filter="cat:Academy">Academy 6</button><button class="chip" type="button" data-filter="cat:ETC">ETC 15</button>
+      <span class="chip-sep" aria-hidden="true"></span>
+      <button class="chip chip-leader" type="button" data-filter="leader:박은영">박은영 38</button><button class="chip chip-leader" type="button" data-filter="leader:김도유">김도유 6</button><button class="chip chip-leader" type="button" data-filter="leader:임지선">임지선 20</button><button class="chip chip-leader" type="button" data-filter="leader:김도유&amp;임지선">김도유&amp;임지선 5</button><button class="chip chip-leader" type="button" data-filter="leader:김남득">김남득 6</button>
+    </div>
+    <div class="meta-bar">
+      <span id="audio-count">136개 표시 중</span>
+    </div>
+    <div class="grid" id="audio-list">
+      
+    </div>
+    <div class="empty hidden" id="audio-empty">조건에 맞는 음원이 없습니다.</div>
+  </section>
+
+  <section id="pane-books" class="hidden">
+    <div class="search-wrap">
+      <input id="bq" class="search" type="search" placeholder="책 제목, 저자, 분야, 인사이트 검색...">
+    </div>
+    <div class="chips" id="book-chips">
+      <button class="chip active" type="button" data-bfilter="all">전체 31</button><button class="chip" type="button" data-bfilter="genre:경제">경제 4</button><button class="chip" type="button" data-bfilter="genre:동기부여">동기부여 12</button><button class="chip" type="button" data-bfilter="genre:마케팅">마케팅 5</button><button class="chip" type="button" data-bfilter="genre:비즈니스">비즈니스 5</button><button class="chip" type="button" data-bfilter="genre:관계">관계 1</button><button class="chip" type="button" data-bfilter="genre:건강">건강 4</button><span class="chip-sep" aria-hidden="true"></span><button class="chip chip-subtle" type="button" data-bfilter="raw:C">C</button><button class="chip chip-subtle" type="button" data-bfilter="raw:F/U">F/U</button><button class="chip chip-subtle" type="button" data-bfilter="raw:F/T">F/T</button><button class="chip chip-subtle" type="button" data-bfilter="raw:제품">제품</button>
+    </div>
+    <div class="meta-bar">
+      <span id="book-count">31권 표시 중</span>
+    </div>
+    <div class="book-ref">
+      <div>
+        <p class="book-ref-title">WWDB-K 비즈니스핸드북 (2026–2027 개정판)</p>
+        <p class="book-ref-sub">175쪽 · 아트메이커 · 인포마당 실물책 안내</p>
+      </div>
+      <a id="ref-link">안내 보기</a>
+    </div>
+    <div class="grid" id="book-list">
+      
+    </div>
+    <div class="empty hidden" id="book-empty">조건에 맞는 책이 없습니다.</div>
+  </section>
+</div>
+
+<div id="suggest-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sm-title">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="sm-title" class="modal-title">내용 수정 제안</h3>
+      <button type="button" class="modal-close" id="sm-close" aria-label="닫기">×</button>
+    </div>
+    <p class="modal-desc">아래 항목 번호·제목이 자동 복사됩니다. 다음 화면의 첫 번째 칸에 붙여넣고 고칠 내용을 남겨 주세요. 확인 후 반영됩니다.</p>
+    <textarea id="sm-text" class="modal-ta" readonly rows="2"></textarea>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-secondary" id="sm-copy">번호 복사</button>
+      <a class="btn btn-primary" id="form-link">수정 제안 폼 열기</a>
+    </div>
+  </div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script>
+document.getElementById('form-link').href = FORM_URL;
+document.getElementById('ref-link').href = REFERENCE_URL;
+
+function makeCard(item, book) {
+  const card = document.createElement('article');
+  card.className = 'card';
+  for (const key of (book ? ['no','genre','raw','search'] : ['id','yt','media','cat','tags','leaders','search'])) {
+    card.dataset[key] = item[key];
+  }
+  card.innerHTML = `
+    <div class="card-top"><div class="card-title-box">
+      <h2 class="card-title"></h2><div class="badges"></div>
+    </div></div>
+    <div class="info-block"><div class="${book?'insight-line':'bg-line'}"></div><div class="sum-line"></div></div>
+    <div class="actions"><a class="btn btn-primary" target="_blank" rel="noopener noreferrer"></a>
+      <button class="btn btn-secondary" aria-expanded="false">공유 문구 복사</button>
+    </div>
+    <div class="share-box hidden"><textarea class="share-text" aria-label="공유 문구" readonly></textarea><div class="share-hint"></div></div>
+    <div class="card-foot"><button class="suggest-btn">내용 수정 제안</button></div>`;
+  const find = selector => card.querySelector(selector);
+  find('h2').textContent = item.title;
+  const badges = item.badges.slice();
+  if (book) badges.push(['badge b-raw',item.raw]);
+  for (const [style,label] of badges) {
+    const span = document.createElement('span');
+    span.className = style;
+    span.textContent = label;
+    find('.badges').append(span);
+  }
+  find('.info-block').firstElementChild.textContent = book ? item.insight : item.background;
+  find('.sum-line').textContent = item.summary.join('\n');
+  find('a').href = item.url;
+  find('a').textContent = book ? '책 소개 보기' : item.action;
+  const button = find('.btn-secondary');
+  button.dataset[book?'bcopy':'copy'] = item.id;
+  const box = find('.share-box');
+  box.id = (book?'bshare-':'share-') + item.id;
+  button.setAttribute('aria-controls',box.id);
+  find('textarea').rows = book ? 6 : 4;
+  find('textarea').defaultValue = item.share;
+  find('.share-hint').textContent = item.hint;
+  find('.suggest-btn').dataset.suggest = item.suggest;
+  card.searchText = [item.search,item.tags,item.raw,item.title,item.badges.map(b=>b[1]).join(' ')].join(' ').toLowerCase();
+  return card;
+}
+document.getElementById('audio-list').replaceChildren(...AUDIO_ITEMS.map(item=>makeCard(item,false)));
+document.getElementById('book-list').replaceChildren(...BOOK_ITEMS.map(item=>makeCard(item,true)));
+
+let curFilter = 'all';
+let curBFilter = 'all';
+let curQuery = '';
+let curBQuery = '';
+
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+}
+
+async function copyTextarea(ta, btn, okMsg) {
+  let copied = false;
+  try {
+    await navigator.clipboard.writeText(ta.value);
+    copied = true;
+  } catch {
+    ta.focus({preventScroll:true});
+    ta.select();
+    ta.setSelectionRange(0, ta.value.length);
+    try { copied = document.execCommand('copy'); } catch {}
+  }
+  if (copied && btn && btn.getAttribute('aria-expanded') === 'true') {
+    btn.textContent = '복사 완료! · 닫기';
+    btn.classList.add('btn-copied');
+  }
+  showToast(copied ? okMsg : '문구를 길게 눌러 복사하세요.');
+}
+
+function applyAudioFilters() {
+  const cards = document.querySelectorAll('#audio-list .card');
+  let shown = 0;
+  cards.forEach(card => {
+    const hasYt = card.dataset.yt === '1';
+    const cat = card.dataset.cat || '';
+    const hay = card.searchText;
+    let ok = true;
+    if (curFilter === 'yt' && !hasYt) ok = false;
+    else if (curFilter === 'mp3' && hasYt) ok = false;
+    else if (curFilter.startsWith('cat:')) {
+      if (cat !== curFilter.slice(4)) ok = false;
+    } else if (curFilter.startsWith('leader:')) {
+      const target = curFilter.slice(7);
+      const ls = (card.dataset.leaders || '').split(',').filter(Boolean);
+      if (!ls.includes(target)) ok = false;
+    }
+    if (ok && curQuery && !hay.includes(curQuery)) ok = false;
+    card.classList.toggle('hidden', !ok);
+    if (ok) shown++;
+  });
+  document.getElementById('audio-count').textContent = shown + '개 표시 중';
+  document.getElementById('audio-empty').classList.toggle('hidden', shown > 0);
+}
+
+function applyBookFilters() {
+  const cards = document.querySelectorAll('#book-list .card');
+  let shown = 0;
+  cards.forEach(card => {
+    const genre = card.dataset.genre || '';
+    const raw = card.dataset.raw || '';
+    const hay = card.searchText;
+    let ok = true;
+    if (curBFilter.startsWith('genre:')) ok = (genre === curBFilter.slice(6));
+    else if (curBFilter.startsWith('raw:')) ok = (raw === curBFilter.slice(4));
+    if (ok && curBQuery && !hay.includes(curBQuery)) ok = false;
+    card.classList.toggle('hidden', !ok);
+    if (ok) shown++;
+  });
+  document.getElementById('book-count').textContent = shown + '권 표시 중';
+  document.getElementById('book-empty').classList.toggle('hidden', shown > 0);
+}
+
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const t = btn.dataset.tab;
+    document.getElementById('pane-audio').classList.toggle('hidden', t !== 'audio');
+    document.getElementById('pane-books').classList.toggle('hidden', t !== 'books');
+  });
+});
+
+document.getElementById('q').addEventListener('input', e => {
+  curQuery = e.target.value.trim().toLowerCase();
+  applyAudioFilters();
+});
+document.getElementById('bq').addEventListener('input', e => {
+  curBQuery = e.target.value.trim().toLowerCase();
+  applyBookFilters();
+});
+
+document.getElementById('audio-chips').addEventListener('click', e => {
+  const btn = e.target.closest('.chip');
+  if (!btn) return;
+  document.querySelectorAll('#audio-chips .chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  curFilter = btn.dataset.filter;
+  applyAudioFilters();
+});
+
+document.getElementById('book-chips').addEventListener('click', e => {
+  const btn = e.target.closest('.chip');
+  if (!btn) return;
+  document.querySelectorAll('#book-chips .chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  curBFilter = btn.dataset.bfilter;
+  applyBookFilters();
+});
+
+document.querySelector('.wrap').addEventListener('click', e => {
+  const btn = e.target.closest('[data-copy],[data-bcopy]');
+  if (!btn) return;
+  const box = document.getElementById(btn.getAttribute('aria-controls'));
+  const closed = box.classList.toggle('hidden');
+  btn.setAttribute('aria-expanded',String(!closed));
+  btn.classList.remove('btn-copied');
+  btn.textContent = closed ? '공유 문구 복사' : '공유 문구 닫기';
+  if (closed) return;
+  const field = box.querySelector('textarea');
+  field.style.height = 'auto';
+  field.style.height = field.scrollHeight + 'px';
+  copyTextarea(field,btn,btn.dataset.copy ? '복사 완료! 카톡에 바로 붙여넣으세요.' : '복사 완료! 카톡에 붙이면 표지도 같이 뜹니다.');
+});
+
+(function() {
+  const modal = document.getElementById('suggest-modal');
+  document.addEventListener('keydown', e => { if(e.key==='Escape') modal.classList.add('hidden'); });
+  const smText = document.getElementById('sm-text');
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('[data-suggest]');
+    if (!btn) return;
+    smText.value = btn.dataset.suggest;
+    modal.classList.remove('hidden');
+    document.getElementById('sm-close').focus();
+    copyTextarea(smText, null, '번호·제목 복사 완료! 폼 첫 칸에 붙여넣으세요.');
+  });
+  document.getElementById('sm-copy').addEventListener('click', () => copyTextarea(smText, null, '번호·제목 복사 완료! 폼 첫 칸에 붙여넣으세요.'));
+  document.getElementById('sm-close').addEventListener('click', () => modal.classList.add('hidden'));
+  modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+})();
+
+applyAudioFilters();
+applyBookFilters();
+</script>
+</body>
+</html>
