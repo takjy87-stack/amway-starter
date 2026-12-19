@@ -57,6 +57,9 @@ h1 { margin: 0 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em
 .tab { appearance: none; border: 0; border-radius: 999px; background: var(--fill); color: var(--quiet); font-family: inherit; font-size: 14px; font-weight: 600; min-height: 44px; padding: 0 18px; cursor: pointer; transition: transform .12s ease-out; }
 .tab.active { background: var(--key); color: var(--on-key); }
 .tab:active { transform: scale(.97); }
+.tab-add { margin-left: auto; background: var(--ins-bg); color: var(--ins-tx); border: 0; border-radius: 999px; font-family: inherit; font-size: 13px; font-weight: 700; min-height: 44px; padding: 0 14px; cursor: pointer; transition: transform .12s ease-out; white-space: nowrap; }
+.tab-add:active { transform: scale(.97); }
+.tabs { flex-wrap: nowrap; align-items: center; }
 
 .search-wrap { margin-bottom: 10px; }
 .search { appearance: none; width: 100%; border: 0; border-radius: 14px; background: var(--card); color: var(--text); font-family: inherit; font-size: 15px; min-height: 46px; padding: 0 14px; outline: none; }
@@ -171,6 +174,7 @@ h1 svg{width:32px;flex:none}
   <div class="tabs">
     <button class="tab active" type="button" data-tab="audio">음원 135</button>
     <button class="tab" type="button" data-tab="books">필독서 31</button>
+    <button class="tab-add" type="button" id="open-add-req">+ 추가 요청</button>
   </div>
 
   <section id="pane-audio">
@@ -461,13 +465,53 @@ document.querySelector('.wrap').addEventListener('click', e => {
     const b = e.target.closest('.sm-opt');
     if (b) b.classList.toggle('on');
   });
+  const smTitle = document.getElementById('sm-title');
+  const smTextLabel = document.querySelector('label[for="sm-text"]');
+  const smBodyLabel = document.querySelector('label[for="sm-body"]');
+  const defaultOpts = ['강사 경력·배경', '내용 요약', '제목·카테고리', '재생 오류·링크 교체', '기타'];
+  const addOpts = ['유튜브 영상 추가', '음원(MP3) 추가', '필독서 추가', '기타'];
+  let mode = 'suggest';
+
+  function renderOpts(list) {
+    optsWrap.replaceChildren(...list.map(label => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'sm-opt';
+      b.dataset.opt = label;
+      b.textContent = label;
+      return b;
+    }));
+  }
+
+  function openModal(nextMode, targetText) {
+    mode = nextMode;
+    resetForm();
+    if (mode === 'add') {
+      smTitle.textContent = '음원·유튜브·도서 추가 요청';
+      smTextLabel.textContent = '요청 구분 (자동 입력)';
+      smText.value = '[추가 요청] 새 자료 추가 부탁드립니다';
+      smBodyLabel.textContent = '강사명·제목·링크 (필수)';
+      smBody.placeholder = '예: 박은영 리더 OSR 영상 / https://youtu.be/... 또는 프리덤그룹 제목';
+      renderOpts(addOpts);
+      smSubmit.textContent = '추가 요청 보내기';
+    } else {
+      smTitle.textContent = '내용 수정 제안';
+      smTextLabel.textContent = '항목 (자동 입력)';
+      smText.value = targetText;
+      smBodyLabel.textContent = '수정 제안 내용 (필수)';
+      smBody.placeholder = '예: 강사 직급이 변경됐어요 / 링크가 안 열려요 / 새 요약 제안';
+      renderOpts(defaultOpts);
+      smSubmit.textContent = '바로 보내기';
+    }
+    modal.classList.remove('hidden');
+    setTimeout(() => smBody.focus({preventScroll:true}), 40);
+  }
+
+  document.getElementById('open-add-req').addEventListener('click', () => openModal('add', ''));
   document.addEventListener('click', e => {
     const btn = e.target.closest('[data-suggest]');
     if (!btn) return;
-    resetForm();
-    smText.value = btn.dataset.suggest;
-    modal.classList.remove('hidden');
-    setTimeout(() => smBody.focus({preventScroll:true}), 40);
+    openModal('suggest', btn.dataset.suggest);
   });
   document.getElementById('sm-close').addEventListener('click', closeModal);
   document.getElementById('sm-cancel').addEventListener('click', closeModal);
@@ -488,10 +532,15 @@ document.querySelector('.wrap').addEventListener('click', e => {
 
     const params = new URLSearchParams();
     params.append('entry.1176180001', smText.value.trim());
-    optsWrap.querySelectorAll('.sm-opt.on').forEach(b => {
-      params.append('entry.145654931', b.dataset.opt);
-    });
-    params.append('entry.1857768258', detail);
+    const picked = [...optsWrap.querySelectorAll('.sm-opt.on')].map(b => b.dataset.opt);
+    if (mode === 'add') {
+      params.append('entry.145654931', '기타');
+      const prefix = picked.length ? '[' + picked.join(' · ') + '] ' : '';
+      params.append('entry.1857768258', prefix + detail);
+    } else {
+      picked.forEach(opt => params.append('entry.145654931', opt));
+      params.append('entry.1857768258', detail);
+    }
     if (smWho.value.trim()) {
       params.append('entry.451352720', smWho.value.trim());
     }
