@@ -16,24 +16,12 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "고BB1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-1주"
       ]
     ],
     "summary": [
-      "‘평범했던 언니가 해냈기에 나도 해내고 싶었다’ — 홍인희 FCA의 성공 스토리. 뿌나 Success 10개·코익1주·고BB1주·시즌2-1주 과제."
+      "‘평범했던 언니가 해냈기에 나도 해내고 싶었다’ — 홍인희 FCA의 성공 스토리."
     ],
-    "share": "https://youtu.be/CxwybnNajPI\n홍인희 FCA · 김우종 FCA와 부부 리더(프리덤그룹)\n평범했던 언니가 해냈기에 나도 해내고 싶었다\n‘평범했던 언니가 해냈기에 나도 해내고 싶었다’ — 홍인희 FCA의 성공 스토리. 뿌나 Success 10개·코익1주·고BB1주·시즌2-1주 과제.",
+    "share": "https://youtu.be/CxwybnNajPI\n홍인희 FCA · 김우종 FCA와 부부 리더(프리덤그룹)\n평범했던 언니가 해냈기에 나도 해내고 싶었다\n‘평범했던 언니가 해냈기에 나도 해내고 싶었다’ — 홍인희 FCA의 성공 스토리.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A01] 평범했던 언니가 해냈기에 나도 해내고 싶었다",
     "background": "홍인희 FCA · 김우종 FCA와 부부 리더(프리덤그룹)",
@@ -57,24 +45,12 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "고BB1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-1주"
       ]
     ],
     "summary": [
-      "‘나한테도 암웨이가 있지’ — 김우종 FCA의 성공 스토리. 뿌나 Success 10개·코익1주·고BB1주·시즌2-1주 과제."
+      "‘나한테도 암웨이가 있지’ — 김우종 FCA의 성공 스토리."
     ],
-    "share": "https://youtu.be/ctWWyaRZy1E\n김우종 FCA · 홍인희 FCA와 부부 리더(프리덤그룹)\n나한테도 암웨이가 있지\n‘나한테도 암웨이가 있지’ — 김우종 FCA의 성공 스토리. 뿌나 Success 10개·코익1주·고BB1주·시즌2-1주 과제.",
+    "share": "https://youtu.be/ctWWyaRZy1E\n김우종 FCA · 홍인희 FCA와 부부 리더(프리덤그룹)\n나한테도 암웨이가 있지\n‘나한테도 암웨이가 있지’ — 김우종 FCA의 성공 스토리.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A02] 나한테도 암웨이가 있지",
     "background": "김우종 FCA · 홍인희 FCA와 부부 리더(프리덤그룹)",
@@ -98,14 +74,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-1주"
       ]
     ],
     "summary": [
@@ -139,18 +107,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "65.99MB"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "고BB1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-1주"
       ]
     ],
     "summary": [
@@ -184,27 +140,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "32.06MB"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "고BB1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-1주"
       ]
     ],
     "summary": [
-      "‘마지막 승부’ — 김선기 리더 강연. 코익1주·고BB1주·시즌2-1주 과제."
+      "‘마지막 승부’ — 김선기 리더 강연."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_9j4LChv5_503445927667c9c986e1e16d0fd74b1cb878835c.mp3\n김선기 리더 · 추가 배경 미확인\n마지막 승부\n‘마지막 승부’ — 김선기 리더 강연. 코익1주·고BB1주·시즌2-1주 과제.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_9j4LChv5_503445927667c9c986e1e16d0fd74b1cb878835c.mp3\n김선기 리더\n마지막 승부\n‘마지막 승부’ — 김선기 리더 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A05] 마지막 승부",
-    "background": "김선기 리더 · 추가 배경 미확인",
+    "background": "김선기 리더",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_9j4LChv5_503445927667c9c986e1e16d0fd74b1cb878835c.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -229,23 +173,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "65.52MB"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-2주"
       ]
     ],
     "summary": [
       "‘꽃은 살아가는 방법을 고민하지 않는다’ — 김종화 리더 강연."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_9JqlicUN_7a08567cf86556b41423b6fe1b90ea4c1afca443.mp3\n김종화 D.DIA(유튜브 강연 제목 표기) · 추가 배경 미확인\n꽃은 살아가는 방법을 고민하지 않는다\n‘꽃은 살아가는 방법을 고민하지 않는다’ — 김종화 리더 강연.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_9JqlicUN_7a08567cf86556b41423b6fe1b90ea4c1afca443.mp3\n김종화 D.DIA(유튜브 강연 제목 표기)\n꽃은 살아가는 방법을 고민하지 않는다\n‘꽃은 살아가는 방법을 고민하지 않는다’ — 김종화 리더 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A06] 꽃은 살아가는 방법을 고민하지 않는다",
-    "background": "김종화 D.DIA(유튜브 강연 제목 표기) · 추가 배경 미확인",
+    "background": "김종화 D.DIA(유튜브 강연 제목 표기)",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_9JqlicUN_7a08567cf86556b41423b6fe1b90ea4c1afca443.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -270,14 +206,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "32.19MB"
-      ],
-      [
-        "badge b-tag",
-        "코익1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-2주"
       ]
     ],
     "summary": [
@@ -311,18 +239,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "130.35MB"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-2주"
-      ],
-      [
-        "badge b-tag",
-        "뿌나Success"
       ]
     ],
     "summary": [
@@ -356,23 +272,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "16.84MB"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-2주"
       ]
     ],
     "summary": [
       "프리덤 OSR — 양경례 스토리."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_VaxQDy9C_29077cb5f57f0aac2381889ea4f990f71f1bb4a6.mp3\n양경례 · 추가 배경 미확인\n양경례 스토리 (프리덤 OSR)\n프리덤 OSR — 양경례 스토리.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_VaxQDy9C_29077cb5f57f0aac2381889ea4f990f71f1bb4a6.mp3\n양경례\n양경례 스토리 (프리덤 OSR)\n프리덤 OSR — 양경례 스토리.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A09] 양경례 스토리 (프리덤 OSR)",
-    "background": "양경례 · 추가 배경 미확인",
+    "background": "양경례",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_VaxQDy9C_29077cb5f57f0aac2381889ea4f990f71f1bb4a6.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -393,18 +301,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "고BB1주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-1주"
       ]
     ],
     "summary": [
@@ -434,18 +330,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "ETC"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "고BB3주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-3주"
       ]
     ],
     "summary": [
@@ -479,18 +363,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "35.96MB"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "고BB3주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-3주"
       ]
     ],
     "summary": [
@@ -524,18 +396,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "37.3MB"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "고BB3주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-3주"
       ]
     ],
     "summary": [
@@ -565,24 +425,12 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
-        "고BB3주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-3주"
       ]
     ],
     "summary": [
-      "2026년 2월 OSR — 이동산 EDIA 스토리. 고BB3주·시즌2-3주 과제(‘이동산 (26년2월 OSR)’). 같은 제목의 2015년 11월 OSR 오디오(오디오 wr_id=46)도 있음."
+      "2026년 2월 OSR — 이동산 EDIA 스토리.’). 같은 제목의 2015년 11월 OSR 오디오도 있음."
     ],
-    "share": "https://youtu.be/vqzHHLIldwk\n이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 유튜브 제목 '이동산수석다이아몬드'\n이동산 스토리 (프리덤 OSR)\n2026년 2월 OSR — 이동산 EDIA 스토리. 고BB3주·시즌2-3주 과제(‘이동산 (26년2월 OSR)’). 같은 제목의 2015년 11월 OSR 오디오(오디오 wr_id=46)도 있음.",
+    "share": "https://youtu.be/vqzHHLIldwk\n이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 유튜브 제목 '이동산수석다이아몬드'\n이동산 스토리 (프리덤 OSR)\n2026년 2월 OSR — 이동산 EDIA 스토리.’). 같은 제목의 2015년 11월 OSR 오디오도 있음.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A14] 이동산 스토리 (프리덤 OSR)",
     "background": "이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 유튜브 제목 '이동산수석다이아몬드'",
@@ -613,17 +461,13 @@ const AUDIO_ITEMS = [
       ],
       [
         "badge b-tag",
-        "코익2주"
-      ],
-      [
-        "badge b-tag",
         "과거OSR"
       ]
     ],
     "summary": [
-      "2015년 11월 프리덤 OSR 과거 버전 — 이동산 F.Dia Success Story. (코익 2주차 표기 '이동산 스토리 (프리덤 OSR)') 2026년 2월 유튜브 버전(A14)과 별개 녹음."
+      "2015년 11월 프리덤 OSR 과거 버전 — 이동산 F.Dia Success Story.') 2026년 2월 유튜브 버전(A14)과 별개 녹음."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_7ZcpU5sf_d76f1d4b9c0dbee1089eb112ccb734eabea73a69.mp3\n이동산 F.Dia (당시 표기 · 2015-11 프리덤 OSR 세종대 대양홀 게스트)\n이동산 스토리 (2015년 11월 프리덤 OSR)\n2015년 11월 프리덤 OSR 과거 버전 — 이동산 F.Dia Success Story. (코익 2주차 표기 '이동산 스토리 (프리덤 OSR)') 2026년 2월 유튜브 버전(A14)과 별개 녹음.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_7ZcpU5sf_d76f1d4b9c0dbee1089eb112ccb734eabea73a69.mp3\n이동산 F.Dia (당시 표기 · 2015-11 프리덤 OSR 세종대 대양홀 게스트)\n이동산 스토리 (2015년 11월 프리덤 OSR)\n2015년 11월 프리덤 OSR 과거 버전 — 이동산 F.Dia Success Story.') 2026년 2월 유튜브 버전(A14)과 별개 녹음.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A83] 이동산 스토리 (2015년 11월 프리덤 OSR)",
     "background": "이동산 F.Dia (당시 표기 · 2015-11 프리덤 OSR 세종대 대양홀 게스트)",
@@ -647,19 +491,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
       ]
     ],
     "summary": [
       "2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’."
     ],
-    "share": "https://youtu.be/KDAHTOsvgtU\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC\n박은영 N&B 1 (2021-05)\n2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’.",
+    "share": "https://youtu.be/KDAHTOsvgtU\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 1 (2021-05)\n2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A15] 박은영 N&B 1 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/KDAHTOsvgtU",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -680,19 +520,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
       ]
     ],
     "summary": [
       "2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’."
     ],
-    "share": "https://youtu.be/QxODewFqHuE\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC\n박은영 N&B 2 (2021-05)\n2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’.",
+    "share": "https://youtu.be/QxODewFqHuE\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 2 (2021-05)\n2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A16] 박은영 N&B 2 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/QxODewFqHuE",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -713,19 +549,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
       ]
     ],
     "summary": [
       "2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’."
     ],
-    "share": "https://youtu.be/SWGEvidv6-w\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC\n박은영 N&B 3 (2021-05)\n2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’.",
+    "share": "https://youtu.be/SWGEvidv6-w\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 3 (2021-05)\n2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A17] 박은영 N&B 3 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/SWGEvidv6-w",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -746,19 +578,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
       ]
     ],
     "summary": [
       "2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’."
     ],
-    "share": "https://youtu.be/A-aBpDWGtH4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC\n박은영 N&B 4 (2021-05)\n2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’.",
+    "share": "https://youtu.be/A-aBpDWGtH4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 4 (2021-05)\n2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A18] 박은영 N&B 4 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/A-aBpDWGtH4",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -783,18 +611,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "33.85MB"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
-      ],
-      [
-        "badge b-tag",
-        "고BB4주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-4주"
       ]
     ],
     "summary": [
@@ -824,18 +640,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
-      ],
-      [
-        "badge b-tag",
-        "고BB4주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-4주"
       ]
     ],
     "summary": [
@@ -869,18 +673,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "31.82MB"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
-      ],
-      [
-        "badge b-tag",
-        "고BB4주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-4주"
       ]
     ],
     "summary": [
@@ -914,18 +706,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "29.64MB"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
-      ],
-      [
-        "badge b-tag",
-        "고BB4주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-4주"
       ]
     ],
     "summary": [
@@ -959,18 +739,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "89.9MB"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
-      ],
-      [
-        "badge b-tag",
-        "고BB5주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-5주"
       ]
     ],
     "summary": [
@@ -1004,14 +772,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "64.51MB"
-      ],
-      [
-        "badge b-tag",
-        "코익3주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-5주"
       ]
     ],
     "summary": [
@@ -1045,10 +805,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "19.87MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
       ]
     ],
     "summary": [
@@ -1082,18 +838,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "48.06MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB5주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-5주"
       ]
     ],
     "summary": [
@@ -1127,18 +871,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "48.99MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB5주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-5주"
       ]
     ],
     "summary": [
@@ -1172,27 +904,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "29.41MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
       "‘스펙이 아니라 스토리다’ — 이상훈 강연."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_09CSwXGI_3b0401285564d3cf4b6362e0e6aadae95a09aacd.mp3\n이상훈 · 추가 배경 미확인\n이상훈 - 스펙이 아니라 스토리다\n‘스펙이 아니라 스토리다’ — 이상훈 강연.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_09CSwXGI_3b0401285564d3cf4b6362e0e6aadae95a09aacd.mp3\n이상훈\n이상훈 - 스펙이 아니라 스토리다\n‘스펙이 아니라 스토리다’ — 이상훈 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A28] 이상훈 - 스펙이 아니라 스토리다",
-    "background": "이상훈 · 추가 배경 미확인",
+    "background": "이상훈",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_09CSwXGI_3b0401285564d3cf4b6362e0e6aadae95a09aacd.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -1217,18 +937,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "42.14MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
@@ -1262,18 +970,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "30.71MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
@@ -1307,27 +1003,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "27.7MB"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
       "2019.04.06 OSR — 김동욱 Story."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_gCP0NLzi_2660c33754ab8b7681b0eccff94a72aaa6c1d088.mp3\n김동욱 · 추가 배경 미확인\n김동욱 Story (OSR)\n2019.04.06 OSR — 김동욱 Story.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_gCP0NLzi_2660c33754ab8b7681b0eccff94a72aaa6c1d088.mp3\n김동욱\n김동욱 Story (OSR)\n2019.04.06 OSR — 김동욱 Story.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A31] 김동욱 Story (OSR)",
-    "background": "김동욱 · 추가 배경 미확인",
+    "background": "김동욱",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_gCP0NLzi_2660c33754ab8b7681b0eccff94a72aaa6c1d088.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -1348,14 +1032,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB11주"
       ]
     ],
     "summary": [
@@ -1385,14 +1061,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB11주"
       ]
     ],
     "summary": [
@@ -1422,14 +1090,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB11주"
       ]
     ],
     "summary": [
@@ -1459,14 +1119,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB11주"
       ]
     ],
     "summary": [
@@ -1496,20 +1148,12 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
-      ],
-      [
-        "badge b-tag",
-        "고BB11주"
       ]
     ],
     "summary": [
-      "브론즈스쿨 5회차 (2022-02-04 — 고BB 11주차 표기 20220224) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘김정인 DIAMOND’."
+      "브론즈스쿨 5회차 (2022-02-04) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘김정인 DIAMOND’."
     ],
-    "share": "https://youtu.be/-ZPv3L5hrjc\n프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)\n브론즈스쿨 5 (20220224)\n브론즈스쿨 5회차 (2022-02-04 — 고BB 11주차 표기 20220224) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘김정인 DIAMOND’.",
+    "share": "https://youtu.be/-ZPv3L5hrjc\n프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)\n브론즈스쿨 5 (20220224)\n브론즈스쿨 5회차 (2022-02-04) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘김정인 DIAMOND’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A36] 브론즈스쿨 5 (20220224)",
     "background": "프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)",
@@ -1533,10 +1177,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
       ]
     ],
     "summary": [
@@ -1566,10 +1206,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
       ]
     ],
     "summary": [
@@ -1599,10 +1235,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "코익4주"
       ]
     ],
     "summary": [
@@ -1636,18 +1268,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "88.59MB"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
@@ -1677,18 +1297,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
@@ -1722,18 +1330,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "14.14MB"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
@@ -1763,18 +1359,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
@@ -1804,18 +1388,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
@@ -1845,18 +1417,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
@@ -1886,18 +1446,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "ETC"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
@@ -1927,10 +1475,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Academy"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
       ]
     ],
     "summary": [
@@ -1960,10 +1504,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Academy"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
       ]
     ],
     "summary": [
@@ -1993,10 +1533,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Academy"
-      ],
-      [
-        "badge b-tag",
-        "코익5주"
       ]
     ],
     "summary": [
@@ -2026,18 +1562,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
@@ -2067,18 +1591,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
-      ],
-      [
-        "badge b-tag",
-        "고BB9주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-9주"
       ]
     ],
     "summary": [
@@ -2112,18 +1624,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "34.83MB"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
-      ],
-      [
-        "badge b-tag",
-        "고BB9주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-9주"
       ]
     ],
     "summary": [
@@ -2157,24 +1657,12 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "115.62MB"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
-      ],
-      [
-        "badge b-tag",
-        "고BB9주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-9주"
       ]
     ],
     "summary": [
-      "프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’ 오디오 wr_id=216도 있음)."
+      "프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’도 있음)."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3\n최원호 T.Dia(2017년 강연 표기)\n최원호 스토리 (프리덤 OSR)\n프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’ 오디오 wr_id=216도 있음).",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3\n최원호 T.Dia(2017년 강연 표기)\n최원호 스토리 (프리덤 OSR)\n프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’도 있음).",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A53] 최원호 스토리 (프리덤 OSR)",
     "background": "최원호 T.Dia(2017년 강연 표기)",
@@ -2189,7 +1677,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "코익6주 고BB9주 시즌2-9주",
     "search": "오경아 story (프리덤 osr; 고bb9주 17년8월osr / 시즌2 22년2월osr) 오경아 오경아 double diamond(유튜브 제목 표기) 2017년 8월 프리덤 osr — 오경아 story. success 코익6주 고bb9주 시즌2-9주",
-    "title": "오경아 Story (프리덤 OSR; 고BB9주 17년8월OSR / 시즌2 22년2월OSR)",
+    "title": "오경아 Story (프리덤 OSR)",
     "badges": [
       [
         "badge b-mp3",
@@ -2202,26 +1690,14 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "29.72MB"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
-      ],
-      [
-        "badge b-tag",
-        "고BB9주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-9주"
       ]
     ],
     "summary": [
       "2017년 8월 프리덤 OSR — 오경아 Story."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_soU2dpxg_23301d0e059890ca1c101c132123f9e77610a094.mp3\n오경아 Double Diamond(유튜브 제목 표기)\n오경아 Story (프리덤 OSR; 고BB9주 17년8월OSR / 시즌2 22년2월OSR)\n2017년 8월 프리덤 OSR — 오경아 Story.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_soU2dpxg_23301d0e059890ca1c101c132123f9e77610a094.mp3\n오경아 Double Diamond(유튜브 제목 표기)\n오경아 Story (프리덤 OSR)\n2017년 8월 프리덤 OSR — 오경아 Story.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A54] 오경아 Story (프리덤 OSR; 고BB9주 17년8월OSR / 시즌2 22년2월OSR)",
+    "suggest": "[A54] 오경아 Story (프리덤 OSR)",
     "background": "오경아 Double Diamond(유튜브 제목 표기)",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_soU2dpxg_23301d0e059890ca1c101c132123f9e77610a094.mp3",
     "action": "MP3 바로 듣기",
@@ -2243,18 +1719,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "ETC"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
-      ],
-      [
-        "badge b-tag",
-        "고BB9주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-9주"
       ]
     ],
     "summary": [
@@ -2288,10 +1752,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "38.62MB"
-      ],
-      [
-        "badge b-tag",
-        "코익6주"
       ]
     ],
     "summary": [
@@ -2325,23 +1785,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "44.91MB"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-10주"
       ]
     ],
     "summary": [
       "프리덤 OSR — 김세칠 스토리."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_N3KiRzyP_112419c81942567da9c258b8a6743b7edd37111d.mp3\n김세칠 · 추가 배경 미확인\n김세칠 스토리 (프리덤 OSR)\n프리덤 OSR — 김세칠 스토리.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_N3KiRzyP_112419c81942567da9c258b8a6743b7edd37111d.mp3\n김세칠\n김세칠 스토리 (프리덤 OSR)\n프리덤 OSR — 김세칠 스토리.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A57] 김세칠 스토리 (프리덤 OSR)",
-    "background": "김세칠 · 추가 배경 미확인",
+    "background": "김세칠",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_N3KiRzyP_112419c81942567da9c258b8a6743b7edd37111d.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -2362,14 +1814,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-10주"
       ]
     ],
     "summary": [
@@ -2399,10 +1843,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
       ]
     ],
     "summary": [
@@ -2432,10 +1872,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
       ]
     ],
     "summary": [
@@ -2465,14 +1901,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-10주"
       ]
     ],
     "summary": [
@@ -2502,14 +1930,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Success"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-10주"
       ]
     ],
     "summary": [
@@ -2539,14 +1959,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Vision"
-      ],
-      [
-        "badge b-tag",
-        "코익7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-10주"
       ]
     ],
     "summary": [
@@ -2576,10 +1988,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "Vision"
-      ],
-      [
-        "badge b-tag",
-        "고BB5주"
       ]
     ],
     "summary": [
@@ -2609,10 +2017,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-2주"
       ]
     ],
     "summary": [
@@ -2642,14 +2046,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB3주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-3주"
       ]
     ],
     "summary": [
@@ -2679,14 +2075,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB4주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-4주"
       ]
     ],
     "summary": [
@@ -2716,14 +2104,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB5주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-5주"
       ]
     ],
     "summary": [
@@ -2744,7 +2124,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB6주 시즌2-6주",
     "search": "임지선 뿌나 n&b 1 (25년 9월) 임지선 임지선 new dia (뿌나 기초 과정) 뿌나 기초 n&b 1 (2025-09-01 분당) — n&b 커리큘럼 1주차 ‘사업시작하기’. n&b 고bb6주 시즌2-6주",
-    "title": "임지선 뿌나 N&B 1 (25년 9월)",
+    "title": "임지선 기초 N&B 1 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2753,23 +2133,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 1 (2025-09-01 분당) — N&B 커리큘럼 1주차 ‘사업시작하기’."
+      "기초 N&B 1 (2025-09-01 분당) — N&B 커리큘럼 1주차 ‘사업시작하기’."
     ],
-    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA (뿌나 기초 과정)\n임지선 뿌나 N&B 1 (25년 9월)\n뿌나 기초 N&B 1 (2025-09-01 분당) — N&B 커리큘럼 1주차 ‘사업시작하기’.",
+    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA\n임지선 기초 N&B 1 (25년 9월)\n기초 N&B 1 (2025-09-01 분당) — N&B 커리큘럼 1주차 ‘사업시작하기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A69] 임지선 뿌나 N&B 1 (25년 9월)",
-    "background": "임지선 New DIA (뿌나 기초 과정)",
+    "suggest": "[A69] 임지선 기초 N&B 1 (25년 9월)",
+    "background": "임지선 New DIA",
     "url": "https://youtu.be/PN2V4f5aI9k",
     "action": "유튜브 보기",
     "leaders": "임지선",
@@ -2781,7 +2153,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB6주 시즌2-6주",
     "search": "임지선 뿌나 n&b 2 (25년 9월) 임지선 임지선 new dia (뿌나 기초 과정) 뿌나 기초 n&b 2 (2025-09-01 분당) — n&b 커리큘럼 2주차 ‘꿈 가꾸기’. n&b 고bb6주 시즌2-6주",
-    "title": "임지선 뿌나 N&B 2 (25년 9월)",
+    "title": "임지선 기초 N&B 2 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2790,23 +2162,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 2 (2025-09-01 분당) — N&B 커리큘럼 2주차 ‘꿈 가꾸기’."
+      "기초 N&B 2 (2025-09-01 분당) — N&B 커리큘럼 2주차 ‘꿈 가꾸기’."
     ],
-    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA (뿌나 기초 과정)\n임지선 뿌나 N&B 2 (25년 9월)\n뿌나 기초 N&B 2 (2025-09-01 분당) — N&B 커리큘럼 2주차 ‘꿈 가꾸기’.",
+    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA\n임지선 기초 N&B 2 (25년 9월)\n기초 N&B 2 (2025-09-01 분당) — N&B 커리큘럼 2주차 ‘꿈 가꾸기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A70] 임지선 뿌나 N&B 2 (25년 9월)",
-    "background": "임지선 New DIA (뿌나 기초 과정)",
+    "suggest": "[A70] 임지선 기초 N&B 2 (25년 9월)",
+    "background": "임지선 New DIA",
     "url": "https://youtu.be/PN2V4f5aI9k",
     "action": "유튜브 보기",
     "leaders": "임지선",
@@ -2818,7 +2182,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB6주 시즌2-6주",
     "search": "임지선 뿌나 n&b 3 (25년 9월) 임지선 임지선 new dia (뿌나 기초 과정) 뿌나 기초 n&b 3 (2025-09-01 분당) — n&b 커리큘럼 3주차 ‘목표세우기’. n&b 고bb6주 시즌2-6주",
-    "title": "임지선 뿌나 N&B 3 (25년 9월)",
+    "title": "임지선 기초 N&B 3 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2827,23 +2191,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 3 (2025-09-01 분당) — N&B 커리큘럼 3주차 ‘목표세우기’."
+      "기초 N&B 3 (2025-09-01 분당) — N&B 커리큘럼 3주차 ‘목표세우기’."
     ],
-    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA (뿌나 기초 과정)\n임지선 뿌나 N&B 3 (25년 9월)\n뿌나 기초 N&B 3 (2025-09-01 분당) — N&B 커리큘럼 3주차 ‘목표세우기’.",
+    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA\n임지선 기초 N&B 3 (25년 9월)\n기초 N&B 3 (2025-09-01 분당) — N&B 커리큘럼 3주차 ‘목표세우기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A71] 임지선 뿌나 N&B 3 (25년 9월)",
-    "background": "임지선 New DIA (뿌나 기초 과정)",
+    "suggest": "[A71] 임지선 기초 N&B 3 (25년 9월)",
+    "background": "임지선 New DIA",
     "url": "https://youtu.be/PN2V4f5aI9k",
     "action": "유튜브 보기",
     "leaders": "임지선",
@@ -2855,7 +2211,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB6주 시즌2-6주",
     "search": "임지선 뿌나 n&b 4 (25년 9월) 임지선 임지선 new dia (뿌나 기초 과정) 뿌나 기초 n&b 4 (2025-09-01 분당) — n&b 커리큘럼 4주차 ‘명단작성’. n&b 고bb6주 시즌2-6주",
-    "title": "임지선 뿌나 N&B 4 (25년 9월)",
+    "title": "임지선 기초 N&B 4 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2864,23 +2220,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB6주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-6주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 4 (2025-09-01 분당) — N&B 커리큘럼 4주차 ‘명단작성’."
+      "기초 N&B 4 (2025-09-01 분당) — N&B 커리큘럼 4주차 ‘명단작성’."
     ],
-    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA (뿌나 기초 과정)\n임지선 뿌나 N&B 4 (25년 9월)\n뿌나 기초 N&B 4 (2025-09-01 분당) — N&B 커리큘럼 4주차 ‘명단작성’.",
+    "share": "https://youtu.be/PN2V4f5aI9k\n임지선 New DIA\n임지선 기초 N&B 4 (25년 9월)\n기초 N&B 4 (2025-09-01 분당) — N&B 커리큘럼 4주차 ‘명단작성’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A72] 임지선 뿌나 N&B 4 (25년 9월)",
-    "background": "임지선 New DIA (뿌나 기초 과정)",
+    "suggest": "[A72] 임지선 기초 N&B 4 (25년 9월)",
+    "background": "임지선 New DIA",
     "url": "https://youtu.be/PN2V4f5aI9k",
     "action": "유튜브 보기",
     "leaders": "임지선",
@@ -2892,7 +2240,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB7주 시즌2-7주",
     "search": "주옥 뿌나 n&b 5 (25년 9월) 주옥 주옥 new dia (뿌나 기초 과정) 뿌나 기초 n&b 5 (2025-09-01 서초) — n&b 커리큘럼 5주차 ‘만남과 초대’. n&b 고bb7주 시즌2-7주",
-    "title": "주옥 뿌나 N&B 5 (25년 9월)",
+    "title": "주옥 기초 N&B 5 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2901,23 +2249,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 5 (2025-09-01 서초) — N&B 커리큘럼 5주차 ‘만남과 초대’."
+      "기초 N&B 5 (2025-09-01 서초) — N&B 커리큘럼 5주차 ‘만남과 초대’."
     ],
-    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA (뿌나 기초 과정)\n주옥 뿌나 N&B 5 (25년 9월)\n뿌나 기초 N&B 5 (2025-09-01 서초) — N&B 커리큘럼 5주차 ‘만남과 초대’.",
+    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA\n주옥 기초 N&B 5 (25년 9월)\n기초 N&B 5 (2025-09-01 서초) — N&B 커리큘럼 5주차 ‘만남과 초대’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A73] 주옥 뿌나 N&B 5 (25년 9월)",
-    "background": "주옥 New DIA (뿌나 기초 과정)",
+    "suggest": "[A73] 주옥 기초 N&B 5 (25년 9월)",
+    "background": "주옥 New DIA",
     "url": "https://youtu.be/xtyRXwFp1q8",
     "action": "유튜브 보기",
     "leaders": "",
@@ -2929,7 +2269,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB7주 시즌2-7주",
     "search": "주옥 뿌나 n&b 6 (25년 9월) 주옥 주옥 new dia (뿌나 기초 과정) 뿌나 기초 n&b 6 (2025-09-01 서초) — n&b 커리큘럼 6주차 ‘sop&장스오 사업설명’. n&b 고bb7주 시즌2-7주",
-    "title": "주옥 뿌나 N&B 6 (25년 9월)",
+    "title": "주옥 기초 N&B 6 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2938,23 +2278,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 6 (2025-09-01 서초) — N&B 커리큘럼 6주차 ‘SOP&장스오 사업설명’."
+      "기초 N&B 6 (2025-09-01 서초) — N&B 커리큘럼 6주차 ‘SOP&장스오 사업설명’."
     ],
-    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA (뿌나 기초 과정)\n주옥 뿌나 N&B 6 (25년 9월)\n뿌나 기초 N&B 6 (2025-09-01 서초) — N&B 커리큘럼 6주차 ‘SOP&장스오 사업설명’.",
+    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA\n주옥 기초 N&B 6 (25년 9월)\n기초 N&B 6 (2025-09-01 서초) — N&B 커리큘럼 6주차 ‘SOP&장스오 사업설명’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A74] 주옥 뿌나 N&B 6 (25년 9월)",
-    "background": "주옥 New DIA (뿌나 기초 과정)",
+    "suggest": "[A74] 주옥 기초 N&B 6 (25년 9월)",
+    "background": "주옥 New DIA",
     "url": "https://youtu.be/xtyRXwFp1q8",
     "action": "유튜브 보기",
     "leaders": "",
@@ -2966,7 +2298,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB7주 시즌2-7주",
     "search": "주옥 뿌나 n&b 7 (25년 9월) 주옥 주옥 new dia (뿌나 기초 과정) 뿌나 기초 n&b 7 (2025-09-01 서초) — n&b 커리큘럼 7주차 ‘f/u&f/t’. n&b 고bb7주 시즌2-7주",
-    "title": "주옥 뿌나 N&B 7 (25년 9월)",
+    "title": "주옥 기초 N&B 7 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -2975,23 +2307,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 7 (2025-09-01 서초) — N&B 커리큘럼 7주차 ‘F/U&F/T’."
+      "기초 N&B 7 (2025-09-01 서초) — N&B 커리큘럼 7주차 ‘F/U&F/T’."
     ],
-    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA (뿌나 기초 과정)\n주옥 뿌나 N&B 7 (25년 9월)\n뿌나 기초 N&B 7 (2025-09-01 서초) — N&B 커리큘럼 7주차 ‘F/U&F/T’.",
+    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA\n주옥 기초 N&B 7 (25년 9월)\n기초 N&B 7 (2025-09-01 서초) — N&B 커리큘럼 7주차 ‘F/U&F/T’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A75] 주옥 뿌나 N&B 7 (25년 9월)",
-    "background": "주옥 New DIA (뿌나 기초 과정)",
+    "suggest": "[A75] 주옥 기초 N&B 7 (25년 9월)",
+    "background": "주옥 New DIA",
     "url": "https://youtu.be/xtyRXwFp1q8",
     "action": "유튜브 보기",
     "leaders": "",
@@ -3003,7 +2327,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB7주 시즌2-7주",
     "search": "주옥 뿌나 n&b 8 (25년 9월) 주옥 주옥 new dia (뿌나 기초 과정) 뿌나 기초 n&b 8 (2025-09-01 서초) — n&b 커리큘럼 8주차 ‘사업키우기&홈미팅’. n&b 고bb7주 시즌2-7주",
-    "title": "주옥 뿌나 N&B 8 (25년 9월)",
+    "title": "주옥 기초 N&B 8 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -3012,23 +2336,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB7주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-7주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 8 (2025-09-01 서초) — N&B 커리큘럼 8주차 ‘사업키우기&홈미팅’."
+      "기초 N&B 8 (2025-09-01 서초) — N&B 커리큘럼 8주차 ‘사업키우기&홈미팅’."
     ],
-    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA (뿌나 기초 과정)\n주옥 뿌나 N&B 8 (25년 9월)\n뿌나 기초 N&B 8 (2025-09-01 서초) — N&B 커리큘럼 8주차 ‘사업키우기&홈미팅’.",
+    "share": "https://youtu.be/xtyRXwFp1q8\n주옥 New DIA\n주옥 기초 N&B 8 (25년 9월)\n기초 N&B 8 (2025-09-01 서초) — N&B 커리큘럼 8주차 ‘사업키우기&홈미팅’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A76] 주옥 뿌나 N&B 8 (25년 9월)",
-    "background": "주옥 New DIA (뿌나 기초 과정)",
+    "suggest": "[A76] 주옥 기초 N&B 8 (25년 9월)",
+    "background": "주옥 New DIA",
     "url": "https://youtu.be/xtyRXwFp1q8",
     "action": "유튜브 보기",
     "leaders": "",
@@ -3040,7 +2356,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB8주 시즌2-8주",
     "search": "유재화 뿌나 n&b 9 (25년 9월) 유재화 유재화 new dia (뿌나 기초 과정) 뿌나 기초 n&b 9 (2025-09, 분당) — n&b 커리큘럼 9주차 ‘시스템과 보조자료’. n&b 고bb8주 시즌2-8주",
-    "title": "유재화 뿌나 N&B 9 (25년 9월)",
+    "title": "유재화 기초 N&B 9 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -3049,23 +2365,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 9 (2025-09, 분당) — N&B 커리큘럼 9주차 ‘시스템과 보조자료’."
+      "기초 N&B 9 (2025-09, 분당) — N&B 커리큘럼 9주차 ‘시스템과 보조자료’."
     ],
-    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA (뿌나 기초 과정)\n유재화 뿌나 N&B 9 (25년 9월)\n뿌나 기초 N&B 9 (2025-09, 분당) — N&B 커리큘럼 9주차 ‘시스템과 보조자료’.",
+    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA\n유재화 기초 N&B 9 (25년 9월)\n기초 N&B 9 (2025-09, 분당) — N&B 커리큘럼 9주차 ‘시스템과 보조자료’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A77] 유재화 뿌나 N&B 9 (25년 9월)",
-    "background": "유재화 New DIA (뿌나 기초 과정)",
+    "suggest": "[A77] 유재화 기초 N&B 9 (25년 9월)",
+    "background": "유재화 New DIA",
     "url": "https://youtu.be/VIC7SCEk0bA",
     "action": "유튜브 보기",
     "leaders": "",
@@ -3077,7 +2385,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB8주 시즌2-8주",
     "search": "유재화 뿌나 n&b 10 (25년 9월) 유재화 유재화 new dia (뿌나 기초 과정) 뿌나 기초 n&b 10 (2025-09, 분당) — n&b 커리큘럼 10주차 ‘네트워크의 균형’. n&b 고bb8주 시즌2-8주",
-    "title": "유재화 뿌나 N&B 10 (25년 9월)",
+    "title": "유재화 기초 N&B 10 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -3086,23 +2394,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 10 (2025-09, 분당) — N&B 커리큘럼 10주차 ‘네트워크의 균형’."
+      "기초 N&B 10 (2025-09, 분당) — N&B 커리큘럼 10주차 ‘네트워크의 균형’."
     ],
-    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA (뿌나 기초 과정)\n유재화 뿌나 N&B 10 (25년 9월)\n뿌나 기초 N&B 10 (2025-09, 분당) — N&B 커리큘럼 10주차 ‘네트워크의 균형’.",
+    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA\n유재화 기초 N&B 10 (25년 9월)\n기초 N&B 10 (2025-09, 분당) — N&B 커리큘럼 10주차 ‘네트워크의 균형’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A78] 유재화 뿌나 N&B 10 (25년 9월)",
-    "background": "유재화 New DIA (뿌나 기초 과정)",
+    "suggest": "[A78] 유재화 기초 N&B 10 (25년 9월)",
+    "background": "유재화 New DIA",
     "url": "https://youtu.be/VIC7SCEk0bA",
     "action": "유튜브 보기",
     "leaders": "",
@@ -3114,7 +2414,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB8주 시즌2-8주",
     "search": "유재화 뿌나 n&b 11 (25년 9월) 유재화 유재화 new dia (뿌나 기초 과정) 뿌나 기초 n&b 11 (2025-09, 분당) — n&b 커리큘럼 11주차 ‘의사소통방법’. n&b 고bb8주 시즌2-8주",
-    "title": "유재화 뿌나 N&B 11 (25년 9월)",
+    "title": "유재화 기초 N&B 11 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -3123,23 +2423,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 11 (2025-09, 분당) — N&B 커리큘럼 11주차 ‘의사소통방법’."
+      "기초 N&B 11 (2025-09, 분당) — N&B 커리큘럼 11주차 ‘의사소통방법’."
     ],
-    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA (뿌나 기초 과정)\n유재화 뿌나 N&B 11 (25년 9월)\n뿌나 기초 N&B 11 (2025-09, 분당) — N&B 커리큘럼 11주차 ‘의사소통방법’.",
+    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA\n유재화 기초 N&B 11 (25년 9월)\n기초 N&B 11 (2025-09, 분당) — N&B 커리큘럼 11주차 ‘의사소통방법’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A79] 유재화 뿌나 N&B 11 (25년 9월)",
-    "background": "유재화 New DIA (뿌나 기초 과정)",
+    "suggest": "[A79] 유재화 기초 N&B 11 (25년 9월)",
+    "background": "유재화 New DIA",
     "url": "https://youtu.be/VIC7SCEk0bA",
     "action": "유튜브 보기",
     "leaders": "",
@@ -3151,7 +2443,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "고BB8주 시즌2-8주",
     "search": "유재화 뿌나 n&b 12 (25년 9월) 유재화 유재화 new dia (뿌나 기초 과정) 뿌나 기초 n&b 12 (2025-09, 분당) — n&b 커리큘럼 12주차 ‘자세와 자기이미지’. n&b 고bb8주 시즌2-8주",
-    "title": "유재화 뿌나 N&B 12 (25년 9월)",
+    "title": "유재화 기초 N&B 12 (25년 9월)",
     "badges": [
       [
         "badge b-yt",
@@ -3160,23 +2452,15 @@ const AUDIO_ITEMS = [
       [
         "badge b-cat",
         "N&B"
-      ],
-      [
-        "badge b-tag",
-        "고BB8주"
-      ],
-      [
-        "badge b-tag",
-        "시즌2-8주"
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 12 (2025-09, 분당) — N&B 커리큘럼 12주차 ‘자세와 자기이미지’."
+      "기초 N&B 12 (2025-09, 분당) — N&B 커리큘럼 12주차 ‘자세와 자기이미지’."
     ],
-    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA (뿌나 기초 과정)\n유재화 뿌나 N&B 12 (25년 9월)\n뿌나 기초 N&B 12 (2025-09, 분당) — N&B 커리큘럼 12주차 ‘자세와 자기이미지’.",
+    "share": "https://youtu.be/VIC7SCEk0bA\n유재화 New DIA\n유재화 기초 N&B 12 (25년 9월)\n기초 N&B 12 (2025-09, 분당) — N&B 커리큘럼 12주차 ‘자세와 자기이미지’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[A80] 유재화 뿌나 N&B 12 (25년 9월)",
-    "background": "유재화 New DIA (뿌나 기초 과정)",
+    "suggest": "[A80] 유재화 기초 N&B 12 (25년 9월)",
+    "background": "유재화 New DIA",
     "url": "https://youtu.be/VIC7SCEk0bA",
     "action": "유튜브 보기",
     "leaders": "",
@@ -3201,16 +2485,12 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "69.88MB"
-      ],
-      [
-        "badge b-tag",
-        "뿌나Success"
       ]
     ],
     "summary": [
-      "2019년 11월 OSR — 이정민&하혜란 D.DIA (뿌나 Success 10개)."
+      "2019년 11월 OSR — 이정민&하혜란 D.DIA."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3\n이정민 D.DIA · 하혜란\n이정민&하혜란 (2019년 OSR)\n2019년 11월 OSR — 이정민&하혜란 D.DIA (뿌나 Success 10개).",
+    "share": "https://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3\n이정민 D.DIA · 하혜란\n이정민&하혜란 (2019년 OSR)\n2019년 11월 OSR — 이정민&하혜란 D.DIA.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A81] 이정민&하혜란 (2019년 OSR)",
     "background": "이정민 D.DIA · 하혜란",
@@ -3238,10 +2518,6 @@ const AUDIO_ITEMS = [
       [
         "badge b-tag",
         "19.3MB"
-      ],
-      [
-        "badge b-tag",
-        "뿌나Success"
       ]
     ],
     "summary": [
@@ -4715,7 +3991,7 @@ const AUDIO_ITEMS = [
     "tags": "리더추가 임지선",
     "leaders": "임지선",
     "search": "e40 뿌나 기초 n&b 9~12 임지선 new dia 20250920 서초 임지선 new dia 임지선 2025-09-20 n&b 뿌나 기초 n&b 9~12 합본 1영상 (기존 a69~a72의 805=1~4와는 별개 세션·별개 영상) youtube 리더추가",
-    "title": "뿌나 기초 N&B 9~12 임지선 New DIA 20250920 서초",
+    "title": "기초 N&B 9~12 임지선 New DIA 20250920 서초",
     "badges": [
       [
         "badge b-yt",
@@ -4735,11 +4011,11 @@ const AUDIO_ITEMS = [
       ]
     ],
     "summary": [
-      "뿌나 기초 N&B 9~12 합본 1영상 (기존 A69~A72의 805=1~4와는 별개 세션·별개 영상)"
+      "기초 N&B 9~12 합본 1영상 (기존 A69~A72의 805=1~4와는 별개 세션·별개 영상)"
     ],
-    "share": "https://youtu.be/3Iq40I8qr40\n임지선 New DIA · 2025-09-20 · 채널: 프리는덤\n뿌나 기초 N&B 9~12 임지선 New DIA 20250920 서초\n뿌나 기초 N&B 9~12 합본 1영상 (기존 A69~A72의 805=1~4와는 별개 세션·별개 영상)",
+    "share": "https://youtu.be/3Iq40I8qr40\n임지선 New DIA · 2025-09-20 · 채널: 프리는덤\n기초 N&B 9~12 임지선 New DIA 20250920 서초\n기초 N&B 9~12 합본 1영상 (기존 A69~A72의 805=1~4와는 별개 세션·별개 영상)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[E40] 뿌나 기초 N&B 9~12 임지선 New DIA 20250920 서초",
+    "suggest": "[E40] 기초 N&B 9~12 임지선 New DIA 20250920 서초",
     "background": "임지선 New DIA · 2025-09-20 · 채널: 프리는덤",
     "url": "https://youtu.be/3Iq40I8qr40",
     "action": "유튜브 보기"
