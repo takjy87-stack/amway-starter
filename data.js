@@ -428,9 +428,9 @@ const AUDIO_ITEMS = [
       ]
     ],
     "summary": [
-      "2026년 2월 OSR — 이동산 EDIA 스토리.’). 같은 제목의 2015년 11월 OSR 오디오도 있음."
+      "2026년 2월 OSR — 이동산 EDIA 스토리. 같은 제목의 2015년 11월 OSR 오디오도 있음."
     ],
-    "share": "https://youtu.be/vqzHHLIldwk\n이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 유튜브 제목 '이동산수석다이아몬드'\n이동산 스토리 (프리덤 OSR)\n2026년 2월 OSR — 이동산 EDIA 스토리.’). 같은 제목의 2015년 11월 OSR 오디오도 있음.",
+    "share": "https://youtu.be/vqzHHLIldwk\n이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 유튜브 제목 '이동산수석다이아몬드'\n이동산 스토리 (프리덤 OSR)\n2026년 2월 OSR — 이동산 EDIA 스토리. 같은 제목의 2015년 11월 OSR 오디오도 있음.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A14] 이동산 스토리 (프리덤 OSR)",
     "background": "이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 유튜브 제목 '이동산수석다이아몬드'",
