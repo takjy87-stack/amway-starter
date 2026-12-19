@@ -144,6 +144,18 @@ summary{cursor:pointer;width:fit-content}
 h1{display:flex;align-items:center;gap:9px;font-size:clamp(18px,5.5vw,24px)}
 h1 svg{width:32px;flex:none}
 .sum-line{white-space:pre-line}
+
+.sm-field { display: flex; flex-direction: column; gap: 5px; }
+.sm-label { font-size: 12px; font-weight: 600; color: var(--quiet); }
+.sm-input { width: 100%; border: 0; border-radius: 12px; background: var(--fill); color: var(--text); font-family: inherit; font-size: 14px; padding: 10px 12px; outline: none; }
+.sm-input:focus, .sm-body:focus { box-shadow: 0 0 0 2px var(--key); }
+.sm-body { width: 100%; border: 0; border-radius: 12px; background: var(--fill); color: var(--text); font-family: inherit; font-size: 14px; line-height: 1.5; padding: 10px 12px; resize: vertical; min-height: 88px; outline: none; }
+.sm-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.sm-opt { appearance: none; border: 0; border-radius: 999px; background: var(--fill); color: var(--quiet); font-family: inherit; font-size: 12px; font-weight: 600; min-height: 32px; padding: 0 11px; cursor: pointer; }
+.sm-opt.on { background: var(--key); color: var(--on-key); }
+.sm-fallback { text-align: center; font-size: 11px; color: var(--faint); margin-top: 2px; }
+.sm-fallback a { color: var(--quiet); text-decoration: underline; }
+.sm-err { font-size: 12px; color: #dc2626; font-weight: 600; margin: 0; }
 </style>
 </head>
 <body>
@@ -207,18 +219,40 @@ h1 svg{width:32px;flex:none}
 </div>
 
 <div id="suggest-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sm-title">
-  <div class="modal">
+  <form class="modal" id="sm-form" novalidate>
     <div class="modal-head">
       <h3 id="sm-title" class="modal-title">내용 수정 제안</h3>
       <button type="button" class="modal-close" id="sm-close" aria-label="닫기">×</button>
     </div>
-    <p class="modal-desc">아래 항목 번호·제목이 자동 복사됩니다. 다음 화면의 첫 번째 칸에 붙여넣고 고칠 내용을 남겨 주세요. 확인 후 반영됩니다.</p>
-    <textarea id="sm-text" class="modal-ta" readonly rows="2"></textarea>
-    <div class="modal-actions">
-      <button type="button" class="btn btn-secondary" id="sm-copy">번호 복사</button>
-      <a class="btn btn-primary" id="form-link">수정 제안 폼 열기</a>
+    <div class="sm-field">
+      <label class="sm-label" for="sm-text">항목 (자동 입력)</label>
+      <textarea id="sm-text" class="modal-ta" readonly rows="2"></textarea>
     </div>
-  </div>
+    <div class="sm-field">
+      <span class="sm-label">수정할 항목 (선택)</span>
+      <div class="sm-opts" id="sm-opts">
+        <button type="button" class="sm-opt" data-opt="강사 경력·배경">강사 경력·배경</button>
+        <button type="button" class="sm-opt" data-opt="내용 요약">내용 요약</button>
+        <button type="button" class="sm-opt" data-opt="제목·카테고리">제목·카테고리</button>
+        <button type="button" class="sm-opt" data-opt="재생 오류·링크 교체">재생 오류·링크 교체</button>
+        <button type="button" class="sm-opt" data-opt="기타">기타</button>
+      </div>
+    </div>
+    <div class="sm-field">
+      <label class="sm-label" for="sm-body">수정 제안 내용 (필수)</label>
+      <textarea id="sm-body" class="sm-body" placeholder="예: 강사 직급이 변경됐어요 / 링크가 안 열려요 / 새 요약 제안" required></textarea>
+    </div>
+    <div class="sm-field">
+      <label class="sm-label" for="sm-who">제안해 주신 분 (선택)</label>
+      <input id="sm-who" class="sm-input" type="text" placeholder="이름이나 닉네임 (비워두셔도 됩니다)">
+    </div>
+    <p id="sm-err" class="sm-err hidden"></p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-secondary" id="sm-cancel">닫기</button>
+      <button type="submit" class="btn btn-primary" id="sm-submit">바로 보내기</button>
+    </div>
+    <div class="sm-fallback">전송이 안 되면 <a id="form-link" target="_blank" rel="noopener noreferrer">구글 폼에서 직접 열기</a></div>
+  </form>
 </div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
@@ -400,20 +434,84 @@ document.querySelector('.wrap').addEventListener('click', e => {
 });
 
 (function() {
+  const FORM_POST_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSd6nzfuZkpB_ZojWkK-kx5dWKaNlYb9anfU4taBzZiaPsQL_w/formResponse';
   const modal = document.getElementById('suggest-modal');
-  document.addEventListener('keydown', e => { if(e.key==='Escape') modal.classList.add('hidden'); });
+  const form = document.getElementById('sm-form');
   const smText = document.getElementById('sm-text');
+  const smBody = document.getElementById('sm-body');
+  const smWho = document.getElementById('sm-who');
+  const smErr = document.getElementById('sm-err');
+  const smSubmit = document.getElementById('sm-submit');
+  const optsWrap = document.getElementById('sm-opts');
+
+  function closeModal() {
+    modal.classList.add('hidden');
+    smErr.classList.add('hidden');
+  }
+  function resetForm() {
+    smBody.value = '';
+    smErr.classList.add('hidden');
+    optsWrap.querySelectorAll('.sm-opt.on').forEach(b => b.classList.remove('on'));
+    smSubmit.disabled = false;
+    smSubmit.textContent = '바로 보내기';
+  }
+
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+  optsWrap.addEventListener('click', e => {
+    const b = e.target.closest('.sm-opt');
+    if (b) b.classList.toggle('on');
+  });
   document.addEventListener('click', e => {
     const btn = e.target.closest('[data-suggest]');
     if (!btn) return;
+    resetForm();
     smText.value = btn.dataset.suggest;
     modal.classList.remove('hidden');
-    document.getElementById('sm-close').focus();
-    copyTextarea(smText, null, '번호·제목 복사 완료! 폼 첫 칸에 붙여넣으세요.');
+    setTimeout(() => smBody.focus({preventScroll:true}), 40);
   });
-  document.getElementById('sm-copy').addEventListener('click', () => copyTextarea(smText, null, '번호·제목 복사 완료! 폼 첫 칸에 붙여넣으세요.'));
-  document.getElementById('sm-close').addEventListener('click', () => modal.classList.add('hidden'));
-  modal.addEventListener('click', e => { if (e.target === modal) modal.classList.add('hidden'); });
+  document.getElementById('sm-close').addEventListener('click', closeModal);
+  document.getElementById('sm-cancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const detail = smBody.value.trim();
+    if (!detail) {
+      smErr.textContent = '수정 제안 내용을 입력해 주세요.';
+      smErr.classList.remove('hidden');
+      smBody.focus();
+      return;
+    }
+    smErr.classList.add('hidden');
+    smSubmit.disabled = true;
+    smSubmit.textContent = '보내는 중...';
+
+    const params = new URLSearchParams();
+    params.append('entry.1176180001', smText.value.trim());
+    optsWrap.querySelectorAll('.sm-opt.on').forEach(b => {
+      params.append('entry.145654931', b.dataset.opt);
+    });
+    params.append('entry.1857768258', detail);
+    if (smWho.value.trim()) {
+      params.append('entry.451352720', smWho.value.trim());
+    }
+
+    try {
+      await fetch(FORM_POST_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: params.toString(),
+      });
+      closeModal();
+      showToast('수정 제안이 접수됐습니다! 확인 후 반영하겠습니다.');
+    } catch {
+      smSubmit.disabled = false;
+      smSubmit.textContent = '바로 보내기';
+      smErr.textContent = '전송에 실패했습니다. 아래 구글 폼 링크로 보내 주세요.';
+      smErr.classList.remove('hidden');
+    }
+  });
 })();
 
 applyAudioFilters();
