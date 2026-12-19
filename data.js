@@ -4264,14 +4264,14 @@ const AUDIO_ITEMS = [
     "action": "MP3 바로 듣기"
   },
   {
-    "id": "E28",
+    "id": "E31",
     "yt": "0",
     "media": "mp3",
     "cat": "N&B",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e28 n&b 4 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 4 (2015-06) mp3 리더추가",
-    "title": "N&B 4 박은영 (2015-06)",
+    "search": "e31 n&b 1 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 1 (2015-06) mp3 리더추가",
+    "title": "N&B 1 박은영 (2015-06)",
     "badges": [
       [
         "badge b-mp3",
@@ -4291,50 +4291,13 @@ const AUDIO_ITEMS = [
       ]
     ],
     "summary": [
-      "N&B 4 (2015-06)"
+      "N&B 1 (2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3\n박은영 · 2015-06 · 81.2 MB\nN&B 4 박은영 (2015-06)\nN&B 4 (2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3\n박은영 · 2015-06 · 86.3 MB\nN&B 1 박은영 (2015-06)\nN&B 1 (2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[E28] N&B 4 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 81.2 MB",
-    "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3",
-    "action": "MP3 바로 듣기"
-  },
-  {
-    "id": "E29",
-    "yt": "0",
-    "media": "mp3",
-    "cat": "N&B",
-    "tags": "리더추가 박은영",
-    "leaders": "박은영",
-    "search": "e29 n&b 3 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 3 (2015-06) mp3 리더추가",
-    "title": "N&B 3 박은영 (2015-06)",
-    "badges": [
-      [
-        "badge b-mp3",
-        "MP3 바로재생"
-      ],
-      [
-        "badge b-cat",
-        "N&B"
-      ],
-      [
-        "badge b-tag",
-        "박은영"
-      ],
-      [
-        "badge b-tag",
-        "2015-06"
-      ]
-    ],
-    "summary": [
-      "N&B 3 (2015-06)"
-    ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3\n박은영 · 2015-06 · 84.2 MB\nN&B 3 박은영 (2015-06)\nN&B 3 (2015-06)",
-    "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[E29] N&B 3 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 84.2 MB",
-    "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3",
+    "suggest": "[E31] N&B 1 박은영 (2015-06)",
+    "background": "박은영 · 2015-06 · 86.3 MB",
+    "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3",
     "action": "MP3 바로 듣기"
   },
   {
@@ -4375,14 +4338,14 @@ const AUDIO_ITEMS = [
     "action": "MP3 바로 듣기"
   },
   {
-    "id": "E31",
+    "id": "E29",
     "yt": "0",
     "media": "mp3",
     "cat": "N&B",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e31 n&b 1 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 1 (2015-06) mp3 리더추가",
-    "title": "N&B 1 박은영 (2015-06)",
+    "search": "e29 n&b 3 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 3 (2015-06) mp3 리더추가",
+    "title": "N&B 3 박은영 (2015-06)",
     "badges": [
       [
         "badge b-mp3",
@@ -4402,13 +4365,50 @@ const AUDIO_ITEMS = [
       ]
     ],
     "summary": [
-      "N&B 1 (2015-06)"
+      "N&B 3 (2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3\n박은영 · 2015-06 · 86.3 MB\nN&B 1 박은영 (2015-06)\nN&B 1 (2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3\n박은영 · 2015-06 · 84.2 MB\nN&B 3 박은영 (2015-06)\nN&B 3 (2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[E31] N&B 1 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 86.3 MB",
-    "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3",
+    "suggest": "[E29] N&B 3 박은영 (2015-06)",
+    "background": "박은영 · 2015-06 · 84.2 MB",
+    "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3",
+    "action": "MP3 바로 듣기"
+  },
+  {
+    "id": "E28",
+    "yt": "0",
+    "media": "mp3",
+    "cat": "N&B",
+    "tags": "리더추가 박은영",
+    "leaders": "박은영",
+    "search": "e28 n&b 4 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 4 (2015-06) mp3 리더추가",
+    "title": "N&B 4 박은영 (2015-06)",
+    "badges": [
+      [
+        "badge b-mp3",
+        "MP3 바로재생"
+      ],
+      [
+        "badge b-cat",
+        "N&B"
+      ],
+      [
+        "badge b-tag",
+        "박은영"
+      ],
+      [
+        "badge b-tag",
+        "2015-06"
+      ]
+    ],
+    "summary": [
+      "N&B 4 (2015-06)"
+    ],
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3\n박은영 · 2015-06 · 81.2 MB\nN&B 4 박은영 (2015-06)\nN&B 4 (2015-06)",
+    "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
+    "suggest": "[E28] N&B 4 박은영 (2015-06)",
+    "background": "박은영 · 2015-06 · 81.2 MB",
+    "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3",
     "action": "MP3 바로 듣기"
   },
   {
@@ -4970,44 +4970,6 @@ const AUDIO_ITEMS = [
     "action": "유튜브 보기"
   },
   {
-    "id": "E47",
-    "yt": "1",
-    "media": "yt",
-    "cat": "OM",
-    "tags": "리더추가 김도유&임지선",
-    "leaders": "김도유&임지선,김도유,임지선",
-    "search": "e47 stp 김도유 임지선 new dia 20250805 서초 저녁 김도유·임지선 new dia 김도유&임지선 2025-08-06 om 동일 제목 2건 중 1 (게시 2025-08-06 14:14, 영상 zbvq5dy007a) — 741과는 별개 youtube 영상 youtube 리더추가",
-    "title": "STP 김도유 임지선 New DIA 20250805 서초 저녁",
-    "badges": [
-      [
-        "badge b-yt",
-        "유튜브 바로재생"
-      ],
-      [
-        "badge b-cat",
-        "OM"
-      ],
-      [
-        "badge b-tag",
-        "김도유&임지선"
-      ],
-      [
-        "badge b-tag",
-        "2025-08-06"
-      ]
-    ],
-    "summary": [
-      "출연: 김도유&임지선",
-      "동일 제목 2건 중 1 (게시 2025-08-06 14:14, 영상 ZbvQ5dY007A) — 741과는 별개 YouTube 영상"
-    ],
-    "share": "https://youtu.be/ZbvQ5dY007A\n김도유·임지선 New DIA · 2025-08-06 · 채널: 프리는덤\nSTP 김도유 임지선 New DIA 20250805 서초 저녁\n출연: 김도유&임지선\n동일 제목 2건 중 1 (게시 2025-08-06 14:14, 영상 ZbvQ5dY007A) — 741과는 별개 YouTube 영상",
-    "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
-    "suggest": "[E47] STP 김도유 임지선 New DIA 20250805 서초 저녁",
-    "background": "김도유·임지선 New DIA · 2025-08-06 · 채널: 프리는덤",
-    "url": "https://youtu.be/ZbvQ5dY007A",
-    "action": "유튜브 보기"
-  },
-  {
     "id": "E48",
     "yt": "1",
     "media": "yt",
@@ -5035,10 +4997,9 @@ const AUDIO_ITEMS = [
       ]
     ],
     "summary": [
-      "출연: 김도유&임지선",
-      "동일 제목 2건 중 1 (게시 2025-08-06 10:28, 영상 o2n-J1T9cu8) — 743과는 별개 YouTube 영상"
+      "출연: 김도유&임지선 · 2025-08-05 서초 저녁 STP (34:34)"
     ],
-    "share": "https://youtu.be/o2n-J1T9cu8\n김도유·임지선 New DIA · 2025-08-06 · 채널: 프리는덤\nSTP 김도유 임지선 New DIA 20250805 서초 저녁\n출연: 김도유&임지선\n동일 제목 2건 중 1 (게시 2025-08-06 10:28, 영상 o2n-J1T9cu8) — 743과는 별개 YouTube 영상",
+    "share": "https://youtu.be/o2n-J1T9cu8\n김도유·임지선 New DIA · 2025-08-06 · 채널: 프리는덤\nSTP 김도유 임지선 New DIA 20250805 서초 저녁\n출연: 김도유&임지선 · 2025-08-05 서초 저녁 STP (34:34)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E48] STP 김도유 임지선 New DIA 20250805 서초 저녁",
     "background": "김도유·임지선 New DIA · 2025-08-06 · 채널: 프리는덤",
