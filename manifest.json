@@ -1,17 +1,23 @@
 {
-  "name": "암웨이 초기 시작 음원·필독서",
-  "short_name": "음원·필독서",
-  "lang": "ko",
+  "name": "암웨이 센트럴팀 음원·자료",
+  "short_name": "센트럴팀 음원",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#134e49",
-  "background_color": "#f6f7f9",
+  "background_color": "#ffffff",
+  "theme_color": "#c3081e",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23134e49%22%2F%3E%3Cpath%20stroke%3D%22%23acffe0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20d%3D%22M14%2029v8m9-17v25m9-33v40m9-30v20m9-15v9%22%2F%3E%3C%2Fsvg%3E",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
