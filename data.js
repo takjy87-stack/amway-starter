@@ -481,7 +481,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "코익3주",
-    "search": "박은영 n&b 1 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 edc 2021-05 n&b 1 (nuts & bolts 1) — n&b 커리큘럼 1주차 ‘사업시작하기’. n&b 코익3주",
+    "search": "박은영 n&b 1 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 edc 2021-05 n&b 1 (nuts & bolts 1) — n&b 커리큘럼 1주차 ‘사업시작하기’. n&b 코익3주",
     "title": "박은영 N&B 1 (2021-05)",
     "badges": [
       [
@@ -496,10 +496,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’."
     ],
-    "share": "https://youtu.be/KDAHTOsvgtU\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 1 (2021-05)\n2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’.",
+    "share": "https://youtu.be/KDAHTOsvgtU\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC\n박은영 N&B 1 (2021-05)\n2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A15] 박은영 N&B 1 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/KDAHTOsvgtU",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -510,7 +510,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "코익3주",
-    "search": "박은영 n&b 2 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 edc 2021-05 n&b 2 — n&b 커리큘럼 2주차 ‘꿈 가꾸기’. n&b 코익3주",
+    "search": "박은영 n&b 2 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 edc 2021-05 n&b 2 — n&b 커리큘럼 2주차 ‘꿈 가꾸기’. n&b 코익3주",
     "title": "박은영 N&B 2 (2021-05)",
     "badges": [
       [
@@ -525,10 +525,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’."
     ],
-    "share": "https://youtu.be/QxODewFqHuE\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 2 (2021-05)\n2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’.",
+    "share": "https://youtu.be/QxODewFqHuE\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC\n박은영 N&B 2 (2021-05)\n2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A16] 박은영 N&B 2 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/QxODewFqHuE",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -539,7 +539,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "코익3주",
-    "search": "박은영 n&b 3 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 edc 2021-05 n&b 3 — n&b 커리큘럼 3주차 ‘목표세우기’. n&b 코익3주",
+    "search": "박은영 n&b 3 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 edc 2021-05 n&b 3 — n&b 커리큘럼 3주차 ‘목표세우기’. n&b 코익3주",
     "title": "박은영 N&B 3 (2021-05)",
     "badges": [
       [
@@ -554,10 +554,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’."
     ],
-    "share": "https://youtu.be/SWGEvidv6-w\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 3 (2021-05)\n2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’.",
+    "share": "https://youtu.be/SWGEvidv6-w\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC\n박은영 N&B 3 (2021-05)\n2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A17] 박은영 N&B 3 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/SWGEvidv6-w",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -568,7 +568,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "코익3주",
-    "search": "박은영 n&b 4 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) [대표님 예시 기준] · 2021년 게시글 표기 edc 2021-05 n&b 4 — n&b 커리큘럼 4주차 ‘명단작성’. n&b 코익3주",
+    "search": "박은영 n&b 4 (2021-05) 박은영 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 edc 2021-05 n&b 4 — n&b 커리큘럼 4주차 ‘명단작성’. n&b 코익3주",
     "title": "박은영 N&B 4 (2021-05)",
     "badges": [
       [
@@ -583,10 +583,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’."
     ],
-    "share": "https://youtu.be/A-aBpDWGtH4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC\n박은영 N&B 4 (2021-05)\n2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’.",
+    "share": "https://youtu.be/A-aBpDWGtH4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC\n박은영 N&B 4 (2021-05)\n2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A18] 박은영 N&B 4 (2021-05)",
-    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부(남편 김원균_사업) · 2021년 게시글 표기 EDC",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
     "url": "https://youtu.be/A-aBpDWGtH4",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -1022,7 +1022,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "코익4주 고BB11주",
-    "search": "브론즈스쿨 1 (20220107) 브론즈스쿨 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조) 브론즈스쿨 1회차 (2022-01-07) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘박은영 f.e.dia’. n&b 코익4주 고bb11주",
+    "search": "브론즈스쿨 1 (20220107) 브론즈스쿨 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조) 브론즈스쿨 1회차 (2022-01-07) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘박은영 f.e.dia’. n&b 코익4주 고bb11주 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 f.e.dia · 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)",
     "title": "브론즈스쿨 1 (20220107)",
     "badges": [
       [
@@ -1037,10 +1037,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "브론즈스쿨 1회차 (2022-01-07) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘박은영 F.E.DIA’."
     ],
-    "share": "https://youtu.be/sloGxwJQVoc\n프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)\n브론즈스쿨 1 (20220107)\n브론즈스쿨 1회차 (2022-01-07) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘박은영 F.E.DIA’.",
+    "share": "https://youtu.be/sloGxwJQVoc\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)\n브론즈스쿨 1 (20220107)\n브론즈스쿨 1회차 (2022-01-07) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘박은영 F.E.DIA’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A32] 브론즈스쿨 1 (20220107)",
-    "background": "프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)",
     "url": "https://youtu.be/sloGxwJQVoc",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -1494,7 +1494,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "Academy",
     "tags": "코익5주",
-    "search": "[academy] a제품기술력 박은영 fedia 20251013 분당 박은영 fedia 박은영 파운더스 수석다이아몬드(fedia 표기) 2025-10-13 분당 — [academy] a제품기술력 박은영 fedia. academy 코익5주",
+    "search": "[academy] a제품기술력 박은영 fedia 20251013 분당 박은영 fedia 박은영 파운더스 수석다이아몬드(fedia 표기) 2025-10-13 분당 — [academy] a제품기술력 박은영 fedia. academy 코익5주 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia",
     "title": "[Academy] A제품기술력 박은영 FEDIA 20251013 분당",
     "badges": [
       [
@@ -1509,10 +1509,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2025-10-13 분당 — [Academy] A제품기술력 박은영 FEDIA."
     ],
-    "share": "https://youtu.be/TCa6sgvOYf4\n박은영 파운더스 수석다이아몬드(FEDIA 표기)\n[Academy] A제품기술력 박은영 FEDIA 20251013 분당\n2025-10-13 분당 — [Academy] A제품기술력 박은영 FEDIA.",
+    "share": "https://youtu.be/TCa6sgvOYf4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA\n[Academy] A제품기술력 박은영 FEDIA 20251013 분당\n2025-10-13 분당 — [Academy] A제품기술력 박은영 FEDIA.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A48] [Academy] A제품기술력 박은영 FEDIA 20251013 분당",
-    "background": "박은영 파운더스 수석다이아몬드(FEDIA 표기)",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA",
     "url": "https://youtu.be/TCa6sgvOYf4",
     "action": "유튜브 보기",
     "leaders": "박은영",
@@ -2539,7 +2539,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e01 랩업 박은영 fedia 20260928 뿌나 저녁 박은영 fedia 박은영 2026-09-29 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e01 랩업 박은영 fedia 20260928 뿌나 저녁 박은영 fedia 박은영 2026-09-29 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-09-29 · 채널: 프리는덤",
     "title": "랩업 박은영 FEDIA 20260928 뿌나 저녁",
     "badges": [
       [
@@ -2562,10 +2562,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/RCXdKC1shVM\n박은영 FEDIA · 2026-09-29 · 채널: 프리는덤\n랩업 박은영 FEDIA 20260928 뿌나 저녁\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/RCXdKC1shVM\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-09-29 · 채널: 프리는덤\n랩업 박은영 FEDIA 20260928 뿌나 저녁\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E01] 랩업 박은영 FEDIA 20260928 뿌나 저녁",
-    "background": "박은영 FEDIA · 2026-09-29 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-09-29 · 채널: 프리는덤",
     "url": "https://youtu.be/RCXdKC1shVM",
     "action": "유튜브 보기"
   },
@@ -2576,7 +2576,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e02 스페셜om 박은영 fedia 20260922 서초b 오전 박은영 fedia 박은영 2026-09-23 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e02 스페셜om 박은영 fedia 20260922 서초b 오전 박은영 fedia 박은영 2026-09-23 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-09-23 · 채널: 프리는덤",
     "title": "스페셜OM 박은영 FEDIA 20260922 서초B 오전",
     "badges": [
       [
@@ -2599,10 +2599,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/brKc-U_xSjw\n박은영 FEDIA · 2026-09-23 · 채널: 프리는덤\n스페셜OM 박은영 FEDIA 20260922 서초B 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/brKc-U_xSjw\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-09-23 · 채널: 프리는덤\n스페셜OM 박은영 FEDIA 20260922 서초B 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E02] 스페셜OM 박은영 FEDIA 20260922 서초B 오전",
-    "background": "박은영 FEDIA · 2026-09-23 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-09-23 · 채널: 프리는덤",
     "url": "https://youtu.be/brKc-U_xSjw",
     "action": "유튜브 보기"
   },
@@ -2613,7 +2613,7 @@ const AUDIO_ITEMS = [
     "cat": "Vision",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e03 v비전과가치 박은영 fedia 20260813 서초b 저녁 박은영 fedia 박은영 2026-08-14 vision 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e03 v비전과가치 박은영 fedia 20260813 서초b 저녁 박은영 fedia 박은영 2026-08-14 vision 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-08-14 · 채널: 프리는덤",
     "title": "V비전과가치 박은영 FEDIA 20260813 서초B 저녁",
     "badges": [
       [
@@ -2636,10 +2636,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/nw19nqIMATw\n박은영 FEDIA · 2026-08-14 · 채널: 프리는덤\nV비전과가치 박은영 FEDIA 20260813 서초B 저녁\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/nw19nqIMATw\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-08-14 · 채널: 프리는덤\nV비전과가치 박은영 FEDIA 20260813 서초B 저녁\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E03] V비전과가치 박은영 FEDIA 20260813 서초B 저녁",
-    "background": "박은영 FEDIA · 2026-08-14 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-08-14 · 채널: 프리는덤",
     "url": "https://youtu.be/nw19nqIMATw",
     "action": "유튜브 보기"
   },
@@ -2650,7 +2650,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e04 wrap up 박은영 fedia 20260808 핀별세미나 분당 박은영 fedia 박은영 2026-08-10 etc 핀별세미나 분당 wrap up youtube 리더추가",
+    "search": "e04 wrap up 박은영 fedia 20260808 핀별세미나 분당 박은영 fedia 박은영 2026-08-10 etc 핀별세미나 분당 wrap up youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-08-10 · 채널: 프리는덤",
     "title": "Wrap up 박은영 FEDIA 20260808 핀별세미나 분당",
     "badges": [
       [
@@ -2673,10 +2673,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 분당 Wrap up"
     ],
-    "share": "https://youtu.be/MCUAJnX0N6M\n박은영 FEDIA · 2026-08-10 · 채널: 프리는덤\nWrap up 박은영 FEDIA 20260808 핀별세미나 분당\n핀별세미나 분당 Wrap up",
+    "share": "https://youtu.be/MCUAJnX0N6M\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-08-10 · 채널: 프리는덤\nWrap up 박은영 FEDIA 20260808 핀별세미나 분당\n핀별세미나 분당 Wrap up",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E04] Wrap up 박은영 FEDIA 20260808 핀별세미나 분당",
-    "background": "박은영 FEDIA · 2026-08-10 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-08-10 · 채널: 프리는덤",
     "url": "https://youtu.be/MCUAJnX0N6M",
     "action": "유튜브 보기"
   },
@@ -2687,7 +2687,7 @@ const AUDIO_ITEMS = [
     "cat": "Academy",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e05 n마이웰니스랩 박은영 fedia 20251222 뿌나 오전 박은영 fedia 박은영 2026-04-28 academy 강연 주제: 마이웰니스랩(50) 박은영 f.e.dia '빨간 신호등 솔루션 2' — 비즈니스 기회와 액션, 초기사업자 시스템 조인 youtube 리더추가",
+    "search": "e05 n마이웰니스랩 박은영 fedia 20251222 뿌나 오전 박은영 fedia 박은영 2026-04-28 academy 강연 주제: 마이웰니스랩(50) 박은영 f.e.dia '빨간 신호등 솔루션 2' — 비즈니스 기회와 액션, 초기사업자 시스템 조인 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-04-28 · 채널: 프리는덤",
     "title": "N마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전",
     "badges": [
       [
@@ -2710,10 +2710,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "강연 주제: 마이웰니스랩(50) 박은영 F.E.DIA '빨간 신호등 솔루션 2' — 비즈니스 기회와 액션, 초기사업자 시스템 조인"
     ],
-    "share": "https://youtu.be/QDNAcIDZLnc\n박은영 FEDIA · 2026-04-28 · 채널: 프리는덤\nN마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전\n강연 주제: 마이웰니스랩(50) 박은영 F.E.DIA '빨간 신호등 솔루션 2' — 비즈니스 기회와 액션, 초기사업자 시스템 조인",
+    "share": "https://youtu.be/QDNAcIDZLnc\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-04-28 · 채널: 프리는덤\nN마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전\n강연 주제: 마이웰니스랩(50) 박은영 F.E.DIA '빨간 신호등 솔루션 2' — 비즈니스 기회와 액션, 초기사업자 시스템 조인",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E05] N마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전",
-    "background": "박은영 FEDIA · 2026-04-28 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-04-28 · 채널: 프리는덤",
     "url": "https://youtu.be/QDNAcIDZLnc",
     "action": "유튜브 보기"
   },
@@ -2724,7 +2724,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 박은영&김원균&김상희&김윤희",
     "leaders": "박은영",
-    "search": "e06 김가네amway이야기 박은영 김원균 fedia 김상희 dia 김윤희 2026년 4월 osr 박은영·김원균·김상희·김윤희 박은영&김원균&김상희&김윤희 2026-04-06 etc 4인 합동 osr 스피치 — 박은영·김원균 fedia, 김상희 dia, 김윤희 (김가네 amway 이야기) youtube 리더추가",
+    "search": "e06 김가네amway이야기 박은영 김원균 fedia 김상희 dia 김윤희 2026년 4월 osr 박은영·김원균·김상희·김윤희 박은영&김원균&김상희&김윤희 2026-04-06 etc 4인 합동 osr 스피치 — 박은영·김원균 fedia, 김상희 dia, 김윤희 (김가네 amway 이야기) youtube 리더추가 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·김원균·김상희·김윤희 · 2026-04-06 · 채널: 프리는덤",
     "title": "김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR",
     "badges": [
       [
@@ -2748,10 +2748,10 @@ const AUDIO_ITEMS = [
       "출연: 박은영&김원균&김상희&김윤희",
       "4인 합동 OSR 스피치 — 박은영·김원균 FEDIA, 김상희 DIA, 김윤희 (김가네 Amway 이야기)"
     ],
-    "share": "https://youtu.be/mbM3zWGrusc\n박은영·김원균·김상희·김윤희 · 2026-04-06 · 채널: 프리는덤\n김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR\n출연: 박은영&김원균&김상희&김윤희\n4인 합동 OSR 스피치 — 박은영·김원균 FEDIA, 김상희 DIA, 김윤희 (김가네 Amway 이야기)",
+    "share": "https://youtu.be/mbM3zWGrusc\n박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·김원균·김상희·김윤희 · 2026-04-06 · 채널: 프리는덤\n김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR\n출연: 박은영&김원균&김상희&김윤희\n4인 합동 OSR 스피치 — 박은영·김원균 FEDIA, 김상희 DIA, 김윤희 (김가네 Amway 이야기)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E06] 김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR",
-    "background": "박은영·김원균·김상희·김윤희 · 2026-04-06 · 채널: 프리는덤",
+    "background": "박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·김원균·김상희·김윤희 · 2026-04-06 · 채널: 프리는덤",
     "url": "https://youtu.be/mbM3zWGrusc",
     "action": "유튜브 보기"
   },
@@ -2762,7 +2762,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e07 v비전과가치 박은영 fedia 20260303 서초b 오전 박은영 fedia 박은영 2026-03-04 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e07 v비전과가치 박은영 fedia 20260303 서초b 오전 박은영 fedia 박은영 2026-03-04 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-03-04 · 채널: 프리는덤",
     "title": "V비전과가치 박은영 FEDIA 20260303 서초B 오전",
     "badges": [
       [
@@ -2785,10 +2785,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/1u0oIwjNO5o\n박은영 FEDIA · 2026-03-04 · 채널: 프리는덤\nV비전과가치 박은영 FEDIA 20260303 서초B 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/1u0oIwjNO5o\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-03-04 · 채널: 프리는덤\nV비전과가치 박은영 FEDIA 20260303 서초B 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E07] V비전과가치 박은영 FEDIA 20260303 서초B 오전",
-    "background": "박은영 FEDIA · 2026-03-04 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-03-04 · 채널: 프리는덤",
     "url": "https://youtu.be/1u0oIwjNO5o",
     "action": "유튜브 보기"
   },
@@ -2799,7 +2799,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e08 stp 박은영 fedia 20260210 서초 저녁 박은영 fedia 박은영 2026-02-12 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e08 stp 박은영 fedia 20260210 서초 저녁 박은영 fedia 박은영 2026-02-12 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2026-02-12 · 채널: 프리는덤",
     "title": "STP 박은영 FEDIA 20260210 서초 저녁",
     "badges": [
       [
@@ -2822,10 +2822,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/iQiOQDOrFbQ\n박은영 FEDIA · 2026-02-12 · 채널: 프리는덤\nSTP 박은영 FEDIA 20260210 서초 저녁\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/iQiOQDOrFbQ\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-02-12 · 채널: 프리는덤\nSTP 박은영 FEDIA 20260210 서초 저녁\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E08] STP 박은영 FEDIA 20260210 서초 저녁",
-    "background": "박은영 FEDIA · 2026-02-12 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-02-12 · 채널: 프리는덤",
     "url": "https://youtu.be/iQiOQDOrFbQ",
     "action": "유튜브 보기"
   },
@@ -2836,7 +2836,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 김원균&박은영",
     "leaders": "박은영",
-    "search": "e09 다시 꿈꾸다 김원균 박은영 fedia 2026년 2월 osr 김원균·박은영 fedia 김원균&박은영 2026-02-09 etc 부부 합동 osr 스피치 — 김원균·박은영 fedia (다시 꿈꾸다) youtube 리더추가",
+    "search": "e09 다시 꿈꾸다 김원균 박은영 fedia 2026년 2월 osr 김원균·박은영 fedia 김원균&박은영 2026-02-09 etc 부부 합동 osr 스피치 — 김원균·박은영 fedia (다시 꿈꾸다) youtube 리더추가 김원균·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia) · 2026-02-09 · 채널: 프리는덤",
     "title": "다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR",
     "badges": [
       [
@@ -2860,10 +2860,10 @@ const AUDIO_ITEMS = [
       "출연: 김원균&박은영",
       "부부 합동 OSR 스피치 — 김원균·박은영 FEDIA (다시 꿈꾸다)"
     ],
-    "share": "https://youtu.be/eLrdlAcmCu4\n김원균·박은영 FEDIA · 2026-02-09 · 채널: 프리는덤\n다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR\n출연: 김원균&박은영\n부부 합동 OSR 스피치 — 김원균·박은영 FEDIA (다시 꿈꾸다)",
+    "share": "https://youtu.be/eLrdlAcmCu4\n김원균·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA) · 2026-02-09 · 채널: 프리는덤\n다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR\n출연: 김원균&박은영\n부부 합동 OSR 스피치 — 김원균·박은영 FEDIA (다시 꿈꾸다)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E09] 다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR",
-    "background": "김원균·박은영 FEDIA · 2026-02-09 · 채널: 프리는덤",
+    "background": "김원균·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA) · 2026-02-09 · 채널: 프리는덤",
     "url": "https://youtu.be/eLrdlAcmCu4",
     "action": "유튜브 보기"
   },
@@ -2874,7 +2874,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e10 stp 박은영 fedia 20251204 서초 오전 박은영 fedia 박은영 2025-12-08 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e10 stp 박은영 fedia 20251204 서초 오전 박은영 fedia 박은영 2025-12-08 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2025-12-08 · 채널: 프리덤그룹",
     "title": "STP 박은영 FEDIA 20251204 서초 오전",
     "badges": [
       [
@@ -2897,10 +2897,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/F8VUkg29L3w\n박은영 FEDIA · 2025-12-08 · 채널: 프리덤그룹\nSTP 박은영 FEDIA 20251204 서초 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/F8VUkg29L3w\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-12-08 · 채널: 프리덤그룹\nSTP 박은영 FEDIA 20251204 서초 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E10] STP 박은영 FEDIA 20251204 서초 오전",
-    "background": "박은영 FEDIA · 2025-12-08 · 채널: 프리덤그룹",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-12-08 · 채널: 프리덤그룹",
     "url": "https://youtu.be/F8VUkg29L3w",
     "action": "유튜브 보기"
   },
@@ -2911,7 +2911,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e11 stp 박은영 fedia 20250924 분당 오전 박은영 fedia 박은영 2025-09-24 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e11 stp 박은영 fedia 20250924 분당 오전 박은영 fedia 박은영 2025-09-24 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2025-09-24 · 채널: 프리는덤",
     "title": "STP 박은영 FEDIA 20250924 분당 오전",
     "badges": [
       [
@@ -2934,10 +2934,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/g1TqbiiQW8s\n박은영 FEDIA · 2025-09-24 · 채널: 프리는덤\nSTP 박은영 FEDIA 20250924 분당 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/g1TqbiiQW8s\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-09-24 · 채널: 프리는덤\nSTP 박은영 FEDIA 20250924 분당 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E11] STP 박은영 FEDIA 20250924 분당 오전",
-    "background": "박은영 FEDIA · 2025-09-24 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-09-24 · 채널: 프리는덤",
     "url": "https://youtu.be/g1TqbiiQW8s",
     "action": "유튜브 보기"
   },
@@ -2948,7 +2948,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e12 핀별세미나 gofpt 자세 박은영 fedia 20250707 새마을연수원 박은영 fedia 박은영 2025-07-15 etc 핀별세미나 gofpt 자세 (새마을연수원) youtube 리더추가",
+    "search": "e12 핀별세미나 gofpt 자세 박은영 fedia 20250707 새마을연수원 박은영 fedia 박은영 2025-07-15 etc 핀별세미나 gofpt 자세 (새마을연수원) youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedia · 2025-07-15 · 채널: 프리는덤",
     "title": "핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원",
     "badges": [
       [
@@ -2971,10 +2971,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 GOFPT 자세 (새마을연수원)"
     ],
-    "share": "https://youtu.be/xmFtXvyyeK4\n박은영 FEDIA · 2025-07-15 · 채널: 프리는덤\n핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원\n핀별세미나 GOFPT 자세 (새마을연수원)",
+    "share": "https://youtu.be/xmFtXvyyeK4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-07-15 · 채널: 프리는덤\n핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원\n핀별세미나 GOFPT 자세 (새마을연수원)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E12] 핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원",
-    "background": "박은영 FEDIA · 2025-07-15 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-07-15 · 채널: 프리는덤",
     "url": "https://youtu.be/xmFtXvyyeK4",
     "action": "유튜브 보기"
   },
@@ -2985,7 +2985,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e13 비전과 가치 박은영 fedc 20250326 분당 오전 박은영 fedc 박은영 2025-03-27 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e13 비전과 가치 박은영 fedc 20250326 분당 오전 박은영 fedc 박은영 2025-03-27 om 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 fedc · 2025-03-27 · 채널: 프리덤그룹",
     "title": "비전과 가치 박은영 FEDC 20250326 분당 오전",
     "badges": [
       [
@@ -3008,10 +3008,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/7U3UkCQ6HFw\n박은영 FEDC · 2025-03-27 · 채널: 프리덤그룹\n비전과 가치 박은영 FEDC 20250326 분당 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/7U3UkCQ6HFw\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDC · 2025-03-27 · 채널: 프리덤그룹\n비전과 가치 박은영 FEDC 20250326 분당 오전\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E13] 비전과 가치 박은영 FEDC 20250326 분당 오전",
-    "background": "박은영 FEDC · 2025-03-27 · 채널: 프리덤그룹",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDC · 2025-03-27 · 채널: 프리덤그룹",
     "url": "https://youtu.be/7U3UkCQ6HFw",
     "action": "유튜브 보기"
   },
@@ -3022,7 +3022,7 @@ const AUDIO_ITEMS = [
     "cat": "STP",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e14 stp&비가 박은영 f.e.dia (202404) 박은영 f.e.dia 박은영 2024-04-09 stp 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가",
+    "search": "e14 stp&비가 박은영 f.e.dia (202404) 박은영 f.e.dia 박은영 2024-04-09 stp 프리덤그룹 video 게시글 youtube 임베드 영상 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 f.e.dia · 2024-04-09 · 채널: 프리덤그룹",
     "title": "STP&비가 박은영 F.E.DIA (202404)",
     "badges": [
       [
@@ -3045,10 +3045,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "https://youtu.be/meaQTW5heuE\n박은영 F.E.DIA · 2024-04-09 · 채널: 프리덤그룹\nSTP&비가 박은영 F.E.DIA (202404)\n프리덤그룹 video 게시글 YouTube 임베드 영상",
+    "share": "https://youtu.be/meaQTW5heuE\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 2024-04-09 · 채널: 프리덤그룹\nSTP&비가 박은영 F.E.DIA (202404)\n프리덤그룹 video 게시글 YouTube 임베드 영상",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E14] STP&비가 박은영 F.E.DIA (202404)",
-    "background": "박은영 F.E.DIA · 2024-04-09 · 채널: 프리덤그룹",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 2024-04-09 · 채널: 프리덤그룹",
     "url": "https://youtu.be/meaQTW5heuE",
     "action": "유튜브 보기"
   },
@@ -3059,7 +3059,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e15 우리들의 삿포로 이야기 박은영 f.edc (2024년 3월 스프링 랠리) 박은영 f.edc 박은영 2024-03-25 etc 스프링 랠리 youtube 리더추가",
+    "search": "e15 우리들의 삿포로 이야기 박은영 f.edc (2024년 3월 스프링 랠리) 박은영 f.edc 박은영 2024-03-25 etc 스프링 랠리 youtube 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 f.edc · 2024-03-25 · 채널: 프리는덤",
     "title": "우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)",
     "badges": [
       [
@@ -3082,10 +3082,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "스프링 랠리"
     ],
-    "share": "https://youtu.be/AisKorhue_M\n박은영 F.EDC · 2024-03-25 · 채널: 프리는덤\n우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)\n스프링 랠리",
+    "share": "https://youtu.be/AisKorhue_M\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.EDC · 2024-03-25 · 채널: 프리는덤\n우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)\n스프링 랠리",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E15] 우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)",
-    "background": "박은영 F.EDC · 2024-03-25 · 채널: 프리는덤",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.EDC · 2024-03-25 · 채널: 프리는덤",
     "url": "https://youtu.be/AisKorhue_M",
     "action": "유튜브 보기"
   },
@@ -3096,7 +3096,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 김용식&박은영 외",
     "leaders": "박은영",
-    "search": "e16 드림나이트 퓨처셀프 (20231202) 김용식 d.dia·박은영 f.e.dia 외 김용식&박은영 외 2023-12-04 etc 본문: \"드림나이트 퓨처셀프 (20231202) 김용식 d.dia 박은영 f.e.dia 외\" — 제목에 이름이 없어 본문검색(wr_subject||wr_content)으로 확인 youtube 리더추가",
+    "search": "e16 드림나이트 퓨처셀프 (20231202) 김용식 d.dia·박은영 f.e.dia 외 김용식&박은영 외 2023-12-04 etc 본문: \"드림나이트 퓨처셀프 (20231202) 김용식 d.dia 박은영 f.e.dia 외\" — 제목에 이름이 없어 본문검색(wr_subject||wr_content)으로 확인 youtube 리더추가 김용식 d.dia·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 f.e.dia) 외 · 2023-12-04 · 채널: 프리덤그룹",
     "title": "드림나이트 퓨처셀프 (20231202)",
     "badges": [
       [
@@ -3120,10 +3120,10 @@ const AUDIO_ITEMS = [
       "출연: 김용식&박은영 외",
       "본문: \"드림나이트 퓨처셀프 (20231202) 김용식 D.DIA 박은영 F.E.DIA 외\" — 제목에 이름이 없어 본문검색(wr_subject||wr_content)으로 확인"
     ],
-    "share": "https://youtu.be/NvaOKWe3Z48\n김용식 D.DIA·박은영 F.E.DIA 외 · 2023-12-04 · 채널: 프리덤그룹\n드림나이트 퓨처셀프 (20231202)\n출연: 김용식&박은영 외\n본문: \"드림나이트 퓨처셀프 (20231202) 김용식 D.DIA 박은영 F.E.DIA 외\" — 제목에 이름이 없어 본문검색(wr_subject||wr_content)으로 확인",
+    "share": "https://youtu.be/NvaOKWe3Z48\n김용식 D.DIA·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA) 외 · 2023-12-04 · 채널: 프리덤그룹\n드림나이트 퓨처셀프 (20231202)\n출연: 김용식&박은영 외\n본문: \"드림나이트 퓨처셀프 (20231202) 김용식 D.DIA 박은영 F.E.DIA 외\" — 제목에 이름이 없어 본문검색(wr_subject||wr_content)으로 확인",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E16] 드림나이트 퓨처셀프 (20231202)",
-    "background": "김용식 D.DIA·박은영 F.E.DIA 외 · 2023-12-04 · 채널: 프리덤그룹",
+    "background": "김용식 D.DIA·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA) 외 · 2023-12-04 · 채널: 프리덤그룹",
     "url": "https://youtu.be/NvaOKWe3Z48",
     "action": "유튜브 보기"
   },
@@ -3134,7 +3134,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 조성림&박은영&이경희&이종연",
     "leaders": "박은영",
-    "search": "e17 우리들의 바디키 이야기 (2023년 10월 osr) 조성림·박은영·이경희·이종연 조성림&박은영&이경희&이종연 2023-10-09 etc 본문 강연자 4인: \"조성림, 박은영, 이경희, 이종연\" — 제목에 이름이 없어 본문검색으로 확인 youtube 리더추가",
+    "search": "e17 우리들의 바디키 이야기 (2023년 10월 osr) 조성림·박은영·이경희·이종연 조성림&박은영&이경희&이종연 2023-10-09 etc 본문 강연자 4인: \"조성림, 박은영, 이경희, 이종연\" — 제목에 이름이 없어 본문검색으로 확인 youtube 리더추가 조성림·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·이경희·이종연 · 2023-10-09 · 채널: 프리덤그룹",
     "title": "우리들의 바디키 이야기 (2023년 10월 OSR)",
     "badges": [
       [
@@ -3158,10 +3158,10 @@ const AUDIO_ITEMS = [
       "출연: 조성림&박은영&이경희&이종연",
       "본문 강연자 4인: \"조성림, 박은영, 이경희, 이종연\" — 제목에 이름이 없어 본문검색으로 확인"
     ],
-    "share": "https://youtu.be/N8ZjT1sZ9uU\n조성림·박은영·이경희·이종연 · 2023-10-09 · 채널: 프리덤그룹\n우리들의 바디키 이야기 (2023년 10월 OSR)\n출연: 조성림&박은영&이경희&이종연\n본문 강연자 4인: \"조성림, 박은영, 이경희, 이종연\" — 제목에 이름이 없어 본문검색으로 확인",
+    "share": "https://youtu.be/N8ZjT1sZ9uU\n조성림·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·이경희·이종연 · 2023-10-09 · 채널: 프리덤그룹\n우리들의 바디키 이야기 (2023년 10월 OSR)\n출연: 조성림&박은영&이경희&이종연\n본문 강연자 4인: \"조성림, 박은영, 이경희, 이종연\" — 제목에 이름이 없어 본문검색으로 확인",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E17] 우리들의 바디키 이야기 (2023년 10월 OSR)",
-    "background": "조성림·박은영·이경희·이종연 · 2023-10-09 · 채널: 프리덤그룹",
+    "background": "조성림·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·이경희·이종연 · 2023-10-09 · 채널: 프리덤그룹",
     "url": "https://youtu.be/N8ZjT1sZ9uU",
     "action": "유튜브 보기"
   },
@@ -3172,7 +3172,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "리더추가 박은영 외(핀별세미나 FPT방)",
     "leaders": "박은영",
-    "search": "e18 2021년 12월 5일 프리덤그룹핀별세미나 f pt방 박은영 f.e.dia(사회·랩업) 외 박은영 외(핀별세미나 fpt방) 2021-12-07 n&b 핀별세미나 fpt방 세션 — 본문: 사회·랩업 박은영 f.e.dia, how to 보석핀 윤금복 dia·설희아 d.eagle, 경험담 김보희·박현정·정혜미·전세영 q.emr. 동일 세션 mp3(audio wr_id=398)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인 youtube 리더추가",
+    "search": "e18 2021년 12월 5일 프리덤그룹핀별세미나 f pt방 박은영 f.e.dia(사회·랩업) 외 박은영 외(핀별세미나 fpt방) 2021-12-07 n&b 핀별세미나 fpt방 세션 — 본문: 사회·랩업 박은영 f.e.dia, how to 보석핀 윤금복 dia·설희아 d.eagle, 경험담 김보희·박현정·정혜미·전세영 q.emr. 동일 세션 mp3(audio wr_id=398)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인 youtube 리더추가 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 f.e.dia · 사회·랩업) 외 · 2021-12-07 · 채널: 프리덤그룹",
     "title": "2021년 12월 5일 프리덤그룹핀별세미나 F PT방",
     "badges": [
       [
@@ -3196,10 +3196,10 @@ const AUDIO_ITEMS = [
       "출연: 박은영 외(핀별세미나 FPT방)",
       "핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 MP3(audio wr_id=398)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인"
     ],
-    "share": "https://youtu.be/h1wv-C78Kx4\n박은영 F.E.DIA(사회·랩업) 외 · 2021-12-07 · 채널: 프리덤그룹\n2021년 12월 5일 프리덤그룹핀별세미나 F PT방\n출연: 박은영 외(핀별세미나 FPT방)\n핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 MP3(audio wr_id=398)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인",
+    "share": "https://youtu.be/h1wv-C78Kx4\n박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 사회·랩업) 외 · 2021-12-07 · 채널: 프리덤그룹\n2021년 12월 5일 프리덤그룹핀별세미나 F PT방\n출연: 박은영 외(핀별세미나 FPT방)\n핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 MP3(audio wr_id=398)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E18] 2021년 12월 5일 프리덤그룹핀별세미나 F PT방",
-    "background": "박은영 F.E.DIA(사회·랩업) 외 · 2021-12-07 · 채널: 프리덤그룹",
+    "background": "박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 사회·랩업) 외 · 2021-12-07 · 채널: 프리덤그룹",
     "url": "https://youtu.be/h1wv-C78Kx4",
     "action": "유튜브 보기"
   },
@@ -3210,7 +3210,7 @@ const AUDIO_ITEMS = [
     "cat": "Vision",
     "tags": "리더추가 김원균&박은영 외 4쌍",
     "leaders": "박은영",
-    "search": "e19 edc hello talk 1 (2021년 3월 osr) 김원균&박은영 edc 외 — 이창현&강지원 edc, 이상기&윤선옥 edc, 김성학&한규주 ddia, 박영대&연은숙 f.edc 김원균&박은영 외 4쌍 2021-04-13 vision edc hello talk 1 — 5쌍 합동 osr (제목에 이름이 없어 본문검색으로 확인) youtube 리더추가",
+    "search": "e19 edc hello talk 1 (2021년 3월 osr) 김원균&박은영 edc 외 — 이창현&강지원 edc, 이상기&윤선옥 edc, 김성학&한규주 ddia, 박영대&연은숙 f.edc 김원균&박은영 외 4쌍 2021-04-13 vision edc hello talk 1 — 5쌍 합동 osr (제목에 이름이 없어 본문검색으로 확인) youtube 리더추가 김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 edc) 외 — 이창현&강지원 edc, 이상기&윤선옥 edc, 김성학&한규주 ddia, 박영대&연은숙 f.edc · 2021-04-13 · 채널: 프리덤그룹",
     "title": "EDC HELLO TALK 1 (2021년 3월 OSR)",
     "badges": [
       [
@@ -3234,10 +3234,10 @@ const AUDIO_ITEMS = [
       "출연: 김원균&박은영 외 4쌍",
       "EDC HELLO TALK 1 — 5쌍 합동 OSR (제목에 이름이 없어 본문검색으로 확인)"
     ],
-    "share": "https://youtu.be/zIrJX8O8G0E\n김원균&박은영 EDC 외 — 이창현&강지원 EDC, 이상기&윤선옥 EDC, 김성학&한규주 DDIA, 박영대&연은숙 F.EDC · 2021-04-13 · 채널: 프리덤그룹\nEDC HELLO TALK 1 (2021년 3월 OSR)\n출연: 김원균&박은영 외 4쌍\nEDC HELLO TALK 1 — 5쌍 합동 OSR (제목에 이름이 없어 본문검색으로 확인)",
+    "share": "https://youtu.be/zIrJX8O8G0E\n김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC) 외 — 이창현&강지원 EDC, 이상기&윤선옥 EDC, 김성학&한규주 DDIA, 박영대&연은숙 F.EDC · 2021-04-13 · 채널: 프리덤그룹\nEDC HELLO TALK 1 (2021년 3월 OSR)\n출연: 김원균&박은영 외 4쌍\nEDC HELLO TALK 1 — 5쌍 합동 OSR (제목에 이름이 없어 본문검색으로 확인)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E19] EDC HELLO TALK 1 (2021년 3월 OSR)",
-    "background": "김원균&박은영 EDC 외 — 이창현&강지원 EDC, 이상기&윤선옥 EDC, 김성학&한규주 DDIA, 박영대&연은숙 F.EDC · 2021-04-13 · 채널: 프리덤그룹",
+    "background": "김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC) 외 — 이창현&강지원 EDC, 이상기&윤선옥 EDC, 김성학&한규주 DDIA, 박영대&연은숙 F.EDC · 2021-04-13 · 채널: 프리덤그룹",
     "url": "https://youtu.be/zIrJX8O8G0E",
     "action": "유튜브 보기"
   },
@@ -3248,7 +3248,7 @@ const AUDIO_ITEMS = [
     "cat": "Vision",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e20 2017 다이아몬드 초청 - 로마 (박은영) 박은영 박은영 2017-03-06 vision youtube 영상 아님 — 게시글 첨부 mp4 직접 링크(234.3mb). 본문 제목 \"2017 다이아몬드 초청 - 아이와 함께하는 로마\". 비로그인 http 200 video/mp4·range 206 확인 mp4 리더추가",
+    "search": "e20 2017 다이아몬드 초청 - 로마 (박은영) 박은영 박은영 2017-03-06 vision youtube 영상 아님 — 게시글 첨부 mp4 직접 링크(234.3mb). 본문 제목 \"2017 다이아몬드 초청 - 아이와 함께하는 로마\". 비로그인 http 200 video/mp4·range 206 확인 mp4 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-03-06 · 234.3 mb",
     "title": "2017 다이아몬드 초청 - 로마 (박은영)",
     "badges": [
       [
@@ -3271,10 +3271,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "YouTube 영상 아님 — 게시글 첨부 MP4 직접 링크(234.3MB). 본문 제목 \"2017 다이아몬드 초청 - 아이와 함께하는 로마\". 비로그인 HTTP 200 video/mp4·Range 206 확인"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/video/2038813963_XHU04Fbf_2204afa02d6467eaae1cce51e6f07b772b0908b3.mp4\n박은영 · 2017-03-06 · 234.3 MB\n2017 다이아몬드 초청 - 로마 (박은영)\nYouTube 영상 아님 — 게시글 첨부 MP4 직접 링크(234.3MB). 본문 제목 \"2017 다이아몬드 초청 - 아이와 함께하는 로마\". 비로그인 HTTP 200 video/mp4·Range 206 확인",
+    "share": "https://freedomgroup.co.kr/data/file/video/2038813963_XHU04Fbf_2204afa02d6467eaae1cce51e6f07b772b0908b3.mp4\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-03-06 · 234.3 MB\n2017 다이아몬드 초청 - 로마 (박은영)\nYouTube 영상 아님 — 게시글 첨부 MP4 직접 링크(234.3MB). 본문 제목 \"2017 다이아몬드 초청 - 아이와 함께하는 로마\". 비로그인 HTTP 200 video/mp4·Range 206 확인",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E20] 2017 다이아몬드 초청 - 로마 (박은영)",
-    "background": "박은영 · 2017-03-06 · 234.3 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-03-06 · 234.3 MB",
     "url": "https://freedomgroup.co.kr/data/file/video/2038813963_XHU04Fbf_2204afa02d6467eaae1cce51e6f07b772b0908b3.mp4",
     "action": "MP4 바로재생"
   },
@@ -3285,7 +3285,7 @@ const AUDIO_ITEMS = [
     "cat": "STP",
     "tags": "리더추가 장혜진,박은영",
     "leaders": "박은영",
-    "search": "e21 프리덤 해피니스 (강서abc) 장혜진,박은영 장혜진, 박은영 장혜진,박은영 2022-11-24 stp 프리덤 해피니스 (강서abc) — 장혜진·박은영 2인 강연 mp3 리더추가",
+    "search": "e21 프리덤 해피니스 (강서abc) 장혜진,박은영 장혜진, 박은영 장혜진,박은영 2022-11-24 stp 프리덤 해피니스 (강서abc) — 장혜진·박은영 2인 강연 mp3 리더추가 장혜진, 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2022-11-24 · 148.3 mb",
     "title": "프리덤 해피니스 (강서ABC) 장혜진,박은영",
     "badges": [
       [
@@ -3309,10 +3309,10 @@ const AUDIO_ITEMS = [
       "출연: 장혜진,박은영",
       "프리덤 해피니스 (강서ABC) — 장혜진·박은영 2인 강연"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/3690661355_qYoF4C3O_028262b07e0ec5462387e8149b8a84e70b21732e.mp3\n장혜진, 박은영 · 2022-11-24 · 148.3 MB\n프리덤 해피니스 (강서ABC) 장혜진,박은영\n출연: 장혜진,박은영\n프리덤 해피니스 (강서ABC) — 장혜진·박은영 2인 강연",
+    "share": "https://freedomgroup.co.kr/data/file/audio/3690661355_qYoF4C3O_028262b07e0ec5462387e8149b8a84e70b21732e.mp3\n장혜진, 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2022-11-24 · 148.3 MB\n프리덤 해피니스 (강서ABC) 장혜진,박은영\n출연: 장혜진,박은영\n프리덤 해피니스 (강서ABC) — 장혜진·박은영 2인 강연",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E21] 프리덤 해피니스 (강서ABC) 장혜진,박은영",
-    "background": "장혜진, 박은영 · 2022-11-24 · 148.3 MB",
+    "background": "장혜진, 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2022-11-24 · 148.3 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/3690661355_qYoF4C3O_028262b07e0ec5462387e8149b8a84e70b21732e.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3323,7 +3323,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "리더추가 박은영 외(핀별세미나 FPT방)",
     "leaders": "박은영",
-    "search": "e22 2021년 12월 5일 프리덤그룹 핀별세미나 (fpt방) 박은영 f.e.dia(사회·랩업) 외 박은영 외(핀별세미나 fpt방) 2021-12-05 n&b 핀별세미나 fpt방 세션 — 본문: 사회·랩업 박은영 f.e.dia, how to 보석핀 윤금복 dia·설희아 d.eagle, 경험담 김보희·박현정·정혜미·전세영 q.emr. 동일 세션 youtube(video wr_id=218)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인 mp3 리더추가",
+    "search": "e22 2021년 12월 5일 프리덤그룹 핀별세미나 (fpt방) 박은영 f.e.dia(사회·랩업) 외 박은영 외(핀별세미나 fpt방) 2021-12-05 n&b 핀별세미나 fpt방 세션 — 본문: 사회·랩업 박은영 f.e.dia, how to 보석핀 윤금복 dia·설희아 d.eagle, 경험담 김보희·박현정·정혜미·전세영 q.emr. 동일 세션 youtube(video wr_id=218)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인 mp3 리더추가 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 f.e.dia · 사회·랩업) 외 · 2021-12-05 · 91.8 mb",
     "title": "2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)",
     "badges": [
       [
@@ -3347,10 +3347,10 @@ const AUDIO_ITEMS = [
       "출연: 박은영 외(핀별세미나 FPT방)",
       "핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 YouTube(video wr_id=218)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/1794371933_l8GAxvHL_8c9ca9536e5b393fae6e3b5857b71e9d4da05f47.mp3\n박은영 F.E.DIA(사회·랩업) 외 · 2021-12-05 · 91.8 MB\n2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)\n출연: 박은영 외(핀별세미나 FPT방)\n핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 YouTube(video wr_id=218)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인",
+    "share": "https://freedomgroup.co.kr/data/file/audio/1794371933_l8GAxvHL_8c9ca9536e5b393fae6e3b5857b71e9d4da05f47.mp3\n박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 사회·랩업) 외 · 2021-12-05 · 91.8 MB\n2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)\n출연: 박은영 외(핀별세미나 FPT방)\n핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 YouTube(video wr_id=218)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E22] 2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)",
-    "background": "박은영 F.E.DIA(사회·랩업) 외 · 2021-12-05 · 91.8 MB",
+    "background": "박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 사회·랩업) 외 · 2021-12-05 · 91.8 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/1794371933_l8GAxvHL_8c9ca9536e5b393fae6e3b5857b71e9d4da05f47.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3361,7 +3361,7 @@ const AUDIO_ITEMS = [
     "cat": "STP",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e23 사업설명 박은영edc 박은영 edc 박은영 2020-03-10 stp 사업설명 mp3 리더추가",
+    "search": "e23 사업설명 박은영edc 박은영 edc 박은영 2020-03-10 stp 사업설명 mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 edc · 2020-03-10 · 30.7 mb",
     "title": "사업설명 박은영EDC",
     "badges": [
       [
@@ -3384,10 +3384,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "사업설명"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/1794371925_bO3QBLvy_41da9eb81d0a72da811b5acdeefa2080005a24cb.mp3\n박은영 EDC · 2020-03-10 · 30.7 MB\n사업설명 박은영EDC\n사업설명",
+    "share": "https://freedomgroup.co.kr/data/file/audio/1794371925_bO3QBLvy_41da9eb81d0a72da811b5acdeefa2080005a24cb.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC · 2020-03-10 · 30.7 MB\n사업설명 박은영EDC\n사업설명",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E23] 사업설명 박은영EDC",
-    "background": "박은영 EDC · 2020-03-10 · 30.7 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC · 2020-03-10 · 30.7 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/1794371925_bO3QBLvy_41da9eb81d0a72da811b5acdeefa2080005a24cb.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3398,7 +3398,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e24 핀별세미나 고emr 박은영 박은영 2019-06-23 etc 핀별세미나 고emr — 첨부파일 '고emr_박은영랩업.mp3' (박은영 랩업) mp3 리더추가",
+    "search": "e24 핀별세미나 고emr 박은영 박은영 2019-06-23 etc 핀별세미나 고emr — 첨부파일 '고emr_박은영랩업.mp3' (박은영 랩업) mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2019-06-23 · 29.4 mb",
     "title": "핀별세미나 고EMR",
     "badges": [
       [
@@ -3421,10 +3421,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 고EMR — 첨부파일 '고EMR_박은영랩업.mp3' (박은영 랩업)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/1981878790_kjQPhANL_69201d96db033038183825eaf904da258809ebd6.mp3\n박은영 · 2019-06-23 · 29.4 MB\n핀별세미나 고EMR\n핀별세미나 고EMR — 첨부파일 '고EMR_박은영랩업.mp3' (박은영 랩업)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/1981878790_kjQPhANL_69201d96db033038183825eaf904da258809ebd6.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2019-06-23 · 29.4 MB\n핀별세미나 고EMR\n핀별세미나 고EMR — 첨부파일 '고EMR_박은영랩업.mp3' (박은영 랩업)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E24] 핀별세미나 고EMR",
-    "background": "박은영 · 2019-06-23 · 29.4 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2019-06-23 · 29.4 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/1981878790_kjQPhANL_69201d96db033038183825eaf904da258809ebd6.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3435,7 +3435,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e25 고천천 세미나 서울 박은영 edc 박은영 edc 박은영 2017-09-15 success 고천천 세미나 서울 mp3 리더추가",
+    "search": "e25 고천천 세미나 서울 박은영 edc 박은영 edc 박은영 2017-09-15 success 고천천 세미나 서울 mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 edc · 2017-09-15 · 16.1 mb",
     "title": "고천천 세미나 서울 박은영 EDC",
     "badges": [
       [
@@ -3458,10 +3458,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "고천천 세미나 서울"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/3731206894_T8vWiKj6_e62fbc681d415154c1bb500bb158f14a12efd6f8.mp3\n박은영 EDC · 2017-09-15 · 16.1 MB\n고천천 세미나 서울 박은영 EDC\n고천천 세미나 서울",
+    "share": "https://freedomgroup.co.kr/data/file/audio/3731206894_T8vWiKj6_e62fbc681d415154c1bb500bb158f14a12efd6f8.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC · 2017-09-15 · 16.1 MB\n고천천 세미나 서울 박은영 EDC\n고천천 세미나 서울",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E25] 고천천 세미나 서울 박은영 EDC",
-    "background": "박은영 EDC · 2017-09-15 · 16.1 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC · 2017-09-15 · 16.1 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/3731206894_T8vWiKj6_e62fbc681d415154c1bb500bb158f14a12efd6f8.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3472,7 +3472,7 @@ const AUDIO_ITEMS = [
     "cat": "STP",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e26 박은영 (프리덤 om 분당 2017-07) 박은영 박은영 2017-07-28 stp 프리덤 om 분당 2017-07 mp3 리더추가",
+    "search": "e26 박은영 (프리덤 om 분당 2017-07) 박은영 박은영 2017-07-28 stp 프리덤 om 분당 2017-07 mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-07-28 · 57.1 mb",
     "title": "박은영 (프리덤 OM 분당 2017-07)",
     "badges": [
       [
@@ -3495,10 +3495,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OM 분당 2017-07"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_DfC9r65i_4d7f06fd3815873345c0616544b02d85219317dc.mp3\n박은영 · 2017-07-28 · 57.1 MB\n박은영 (프리덤 OM 분당 2017-07)\n프리덤 OM 분당 2017-07",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_DfC9r65i_4d7f06fd3815873345c0616544b02d85219317dc.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-07-28 · 57.1 MB\n박은영 (프리덤 OM 분당 2017-07)\n프리덤 OM 분당 2017-07",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E26] 박은영 (프리덤 OM 분당 2017-07)",
-    "background": "박은영 · 2017-07-28 · 57.1 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-07-28 · 57.1 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_DfC9r65i_4d7f06fd3815873345c0616544b02d85219317dc.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3509,7 +3509,7 @@ const AUDIO_ITEMS = [
     "cat": "Vision",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e27 freedom dia 스피치 - 박은영 (프리덤 osr) 박은영 박은영 2015-06-13 vision freedom dia 스피치 (프리덤 osr 2015-06) mp3 리더추가",
+    "search": "e27 freedom dia 스피치 - 박은영 (프리덤 osr) 박은영 박은영 2015-06-13 vision freedom dia 스피치 (프리덤 osr 2015-06) mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06-13 · 20.6 mb",
     "title": "Freedom DIA 스피치 - 박은영 (프리덤 OSR)",
     "badges": [
       [
@@ -3532,10 +3532,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "Freedom DIA 스피치 (프리덤 OSR 2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_2icw0eXv_1a82f22c64082ed0d545e165ecab8e7f973d2a21.mp3\n박은영 · 2015-06-13 · 20.6 MB\nFreedom DIA 스피치 - 박은영 (프리덤 OSR)\nFreedom DIA 스피치 (프리덤 OSR 2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_2icw0eXv_1a82f22c64082ed0d545e165ecab8e7f973d2a21.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06-13 · 20.6 MB\nFreedom DIA 스피치 - 박은영 (프리덤 OSR)\nFreedom DIA 스피치 (프리덤 OSR 2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E27] Freedom DIA 스피치 - 박은영 (프리덤 OSR)",
-    "background": "박은영 · 2015-06-13 · 20.6 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06-13 · 20.6 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_2icw0eXv_1a82f22c64082ed0d545e165ecab8e7f973d2a21.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3546,7 +3546,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e31 n&b 1 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 1 (2015-06) mp3 리더추가",
+    "search": "e31 n&b 1 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 1 (2015-06) mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 86.3 mb",
     "title": "N&B 1 박은영 (2015-06)",
     "badges": [
       [
@@ -3569,10 +3569,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 1 (2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3\n박은영 · 2015-06 · 86.3 MB\nN&B 1 박은영 (2015-06)\nN&B 1 (2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 86.3 MB\nN&B 1 박은영 (2015-06)\nN&B 1 (2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E31] N&B 1 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 86.3 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 86.3 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3583,7 +3583,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e30 n&b 2 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 2 (2015-06) mp3 리더추가",
+    "search": "e30 n&b 2 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 2 (2015-06) mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 85.0 mb",
     "title": "N&B 2 박은영 (2015-06)",
     "badges": [
       [
@@ -3606,10 +3606,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 2 (2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_d4VgxIML_873f3e5657e5ec2c5f2d8862c42b011d18d06be5.mp3\n박은영 · 2015-06 · 85.0 MB\nN&B 2 박은영 (2015-06)\nN&B 2 (2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_d4VgxIML_873f3e5657e5ec2c5f2d8862c42b011d18d06be5.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 85.0 MB\nN&B 2 박은영 (2015-06)\nN&B 2 (2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E30] N&B 2 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 85.0 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 85.0 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_d4VgxIML_873f3e5657e5ec2c5f2d8862c42b011d18d06be5.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3620,7 +3620,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e29 n&b 3 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 3 (2015-06) mp3 리더추가",
+    "search": "e29 n&b 3 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 3 (2015-06) mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 84.2 mb",
     "title": "N&B 3 박은영 (2015-06)",
     "badges": [
       [
@@ -3643,10 +3643,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 3 (2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3\n박은영 · 2015-06 · 84.2 MB\nN&B 3 박은영 (2015-06)\nN&B 3 (2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 84.2 MB\nN&B 3 박은영 (2015-06)\nN&B 3 (2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E29] N&B 3 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 84.2 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 84.2 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3657,7 +3657,7 @@ const AUDIO_ITEMS = [
     "cat": "N&B",
     "tags": "리더추가 박은영",
     "leaders": "박은영",
-    "search": "e28 n&b 4 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 4 (2015-06) mp3 리더추가",
+    "search": "e28 n&b 4 박은영 (2015-06) 박은영 박은영 2015-06 n&b n&b 4 (2015-06) mp3 리더추가 박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 81.2 mb",
     "title": "N&B 4 박은영 (2015-06)",
     "badges": [
       [
@@ -3680,10 +3680,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 4 (2015-06)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3\n박은영 · 2015-06 · 81.2 MB\nN&B 4 박은영 (2015-06)\nN&B 4 (2015-06)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 81.2 MB\nN&B 4 박은영 (2015-06)\nN&B 4 (2015-06)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E28] N&B 4 박은영 (2015-06)",
-    "background": "박은영 · 2015-06 · 81.2 MB",
+    "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 81.2 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -3694,7 +3694,7 @@ const AUDIO_ITEMS = [
     "cat": "Vision",
     "tags": "리더추가 김원균&박은영",
     "leaders": "박은영",
-    "search": "e32 freedom dia 스피치 - 김원균&박은영 (프리덤 osr 2013-11) 김원균&박은영 김원균&박은영 2013-11-02 vision freedom dia 스피치 (프리덤 osr 2013-11) mp3 리더추가",
+    "search": "e32 freedom dia 스피치 - 김원균&박은영 (프리덤 osr 2013-11) 김원균&박은영 김원균&박은영 2013-11-02 vision freedom dia 스피치 (프리덤 osr 2013-11) mp3 리더추가 김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2013-11-02 · 9.4 mb",
     "title": "Freedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)",
     "badges": [
       [
@@ -3717,10 +3717,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "Freedom DIA 스피치 (프리덤 OSR 2013-11)"
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_UOuz0wQP_7cca246ed03217c0cf57e644a0b4643a96c3c99f.mp3\n김원균&박은영 · 2013-11-02 · 9.4 MB\nFreedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)\nFreedom DIA 스피치 (프리덤 OSR 2013-11)",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_UOuz0wQP_7cca246ed03217c0cf57e644a0b4643a96c3c99f.mp3\n김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2013-11-02 · 9.4 MB\nFreedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)\nFreedom DIA 스피치 (프리덤 OSR 2013-11)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E32] Freedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)",
-    "background": "김원균&박은영 · 2013-11-02 · 9.4 MB",
+    "background": "김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2013-11-02 · 9.4 MB",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_UOuz0wQP_7cca246ed03217c0cf57e644a0b4643a96c3c99f.mp3",
     "action": "MP3 바로 듣기"
   },
