@@ -1075,7 +1075,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익4주 고BB6주 시즌2-6주",
-    "search": "이정민 - 나의 시대 이정민 이정민 파운더스 더블 다이아몬드(유튜브 제목 표기) ‘나의 시대’ — 이정민 강연. success 코익4주 고bb6주 시즌2-6주",
+    "search": "이정민 - 나의 시대 이정민 파운더스 더블다이아몬드 시드니대 졸업 결혼 7년차 암웨이 시작 8번째 막내아들 상속세 국내 5위권 장자그룹 제철 가문 ‘나의 시대’ — 이정민 강연. success 코익4주 고bb6주 시즌2-6주",
     "title": "이정민 - 나의 시대",
     "badges": [
       [
@@ -1094,13 +1094,13 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘나의 시대’ — 이정민 강연."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_ydY38UuJ_0e7fd041d60dc422fb234063c0a1e6c77b34f46b.mp3\n이정민 파운더스 더블 다이아몬드(유튜브 제목 표기)\n이정민 - 나의 시대\n‘나의 시대’ — 이정민 강연.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_ydY38UuJ_0e7fd041d60dc422fb234063c0a1e6c77b34f46b.mp3\n이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n이정민 - 나의 시대\n‘나의 시대’ — 이정민 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A29] 이정민 - 나의 시대",
-    "background": "이정민 파운더스 더블 다이아몬드(유튜브 제목 표기)",
+    "background": "이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_ydY38UuJ_0e7fd041d60dc422fb234063c0a1e6c77b34f46b.mp3",
     "action": "MP3 바로 듣기",
-    "leaders": "",
+    "leaders": "이정민",
     "media": "mp3"
   },
   {
@@ -2159,7 +2159,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "시즌2-2주",
-    "search": "프리덤 아카데미-1 amway story 이정민 d.dia 이정민 d.dia 이정민 d.dia(파운더스 더블 다이아몬드) 프리덤 아카데미 1 — amway story (이정민 d.dia). n&b 시즌2-2주",
+    "search": "프리덤 아카데미-1 amway story 이정민 d.dia 파운더스 더블다이아몬드 시드니대 졸업 결혼 7년차 암웨이 시작 8번째 막내아들 상속세 국내 5위권 장자그룹 제철 가문 프리덤 아카데미 1 — amway story (이정민 d.dia). n&b 시즌2-2주",
     "title": "프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA",
     "badges": [
       [
@@ -2174,13 +2174,13 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 아카데미 1 — AMWAY STORY (이정민 D.DIA)."
     ],
-    "share": "https://youtu.be/viPDiQlprqk\n이정민 D.DIA(파운더스 더블 다이아몬드)\n프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA\n프리덤 아카데미 1 — AMWAY STORY (이정민 D.DIA).",
+    "share": "https://youtu.be/viPDiQlprqk\n이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA\n프리덤 아카데미 1 — AMWAY STORY (이정민 D.DIA).",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A65] 프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA",
-    "background": "이정민 D.DIA(파운더스 더블 다이아몬드)",
+    "background": "이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)",
     "url": "https://youtu.be/viPDiQlprqk",
     "action": "유튜브 보기",
-    "leaders": "",
+    "leaders": "이정민",
     "media": "yt"
   },
   {
@@ -2623,7 +2623,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "뿌나Success",
-    "search": "이정민&하혜란 (2019년 osr) 이정민, 하혜란 이정민 d.dia · 하혜란 2019년 11월 osr — 이정민&하혜란 d.dia (뿌나 success 10개). success 뿌나success",
+    "search": "이정민&하혜란 (2019년 osr) 이정민, 하혜란 이정민 d.dia · 하혜란 d.dia 파운더스 더블다이아몬드 시드니대 졸업 결혼 7년차 암웨이 시작 8번째 막내아들 상속세 국내 5위권 장자그룹 제철 가문 하혜란 검사 2019년 11월 osr — 이정민&하혜란 d.dia (뿌나 success 10개). success 뿌나success",
     "title": "이정민&하혜란 (2019년 OSR)",
     "badges": [
       [
@@ -2642,13 +2642,13 @@ const AUDIO_ITEMS = [
     "summary": [
       "2019년 11월 OSR — 이정민&하혜란 D.DIA."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3\n이정민 D.DIA · 하혜란\n이정민&하혜란 (2019년 OSR)\n2019년 11월 OSR — 이정민&하혜란 D.DIA.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3\n이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문) / 하혜란(아버지: 검사)\n이정민&하혜란 (2019년 OSR)\n2019년 11월 OSR — 이정민&하혜란 D.DIA.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A81] 이정민&하혜란 (2019년 OSR)",
-    "background": "이정민 D.DIA · 하혜란",
+    "background": "이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문) / 하혜란(아버지: 검사)",
     "url": "https://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3",
     "action": "MP3 바로 듣기",
-    "leaders": "",
+    "leaders": "이정민,하혜란",
     "media": "mp3"
   },
   {
