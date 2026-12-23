@@ -192,7 +192,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익1주 시즌2-2주",
-    "search": "이효림 dia (양평 블룸 비스타 삿포로&이글 세미나) 이효림 dia 이효림 dia · 2017년 유튜브에 '이효림 new다이아몬드' 강연 확인 양평 블룸 비스타 삿포로&이글 세미나 — 이효림 dia 강연. success 코익1주 시즌2-2주 포항공대 수석 졸업 22세 사업 시작 32세 다이아몬드",
+    "search": "이효림 dia (양평 블룸 비스타 삿포로&이글 세미나) 이효림 dia 이효림 dia · 2017년 유튜브에 '이효림 new다이아몬드' 강연 확인 양평 블룸 비스타 삿포로&이글 세미나 — 이효림 dia 강연. success 코익1주 시즌2-2주 포항공대 수석 졸업 22세 사업 시작 32세 다이아몬드 중증아토피",
     "title": "이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)",
     "badges": [
       [
@@ -211,10 +211,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "양평 블룸 비스타 삿포로&이글 세미나 — 이효림 DIA 강연."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_Yf03z7Ip_d9519430deb18d56245a5b523a646d2f1ddd6285.mp3\n이효림 DIA · 포항공대 수석 졸업 · 22세 사업 시작 32세 다이아몬드\n이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)\n양평 블룸 비스타 삿포로&이글 세미나 — 이효림 DIA 강연.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_Yf03z7Ip_d9519430deb18d56245a5b523a646d2f1ddd6285.mp3\n이효림 DIA · 포항공대 수석 졸업 · 22세 사업 시작 32세 다이아몬드 · 중증아토피\n이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)\n양평 블룸 비스타 삿포로&이글 세미나 — 이효림 DIA 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A07] 이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)",
-    "background": "이효림 DIA · 포항공대 수석 졸업 · 22세 사업 시작 32세 다이아몬드",
+    "background": "이효림 DIA · 포항공대 수석 졸업 · 22세 사업 시작 32세 다이아몬드 · 중증아토피",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_Yf03z7Ip_d9519430deb18d56245a5b523a646d2f1ddd6285.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -322,7 +322,7 @@ const AUDIO_ITEMS = [
     "cat": "장건강",
     "tags": "장건강 배서윤",
     "leaders": "배서윤",
-    "search": "a84 n비긴 배서윤 20260811 분당b 오전 배서윤 배서윤 2026-08-11 장건강 분당b 오전 — 배서윤 n비긴 강연 15:47 youtube 장건강 배서윤 통합의학 전공 대기업 근무",
+    "search": "a84 n비긴 배서윤 20260811 분당b 오전 배서윤 배서윤 2026-08-11 장건강 분당b 오전 — 배서윤 n비긴 강연 15:47 youtube 장건강 배서윤 통합의학 전공 대기업 근무 삼성전자",
     "title": "N비긴 배서윤 20260811 분당B 오전",
     "badges": [
       [
@@ -345,10 +345,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026-08-11(제목 표기) 분당B 오전 — 배서윤 ‘N비긴’ 강연."
     ],
-    "share": "https://youtu.be/CGSawDJI2nE\n배서윤 · 통합의학 전공 · 전) 대기업 근무 · 2026-08-11 · 채널: 프리는덤 · 15:47\nN비긴 배서윤 20260811 분당B 오전\n2026-08-11(제목 표기) 분당B 오전 — 배서윤 ‘N비긴’ 강연.",
+    "share": "https://youtu.be/CGSawDJI2nE\n배서윤 · 통합의학 전공 · 전) 삼성전자 · 2026-08-11 · 채널: 프리는덤 · 15:47\nN비긴 배서윤 20260811 분당B 오전\n2026-08-11(제목 표기) 분당B 오전 — 배서윤 ‘N비긴’ 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A84] N비긴 배서윤 20260811 분당B 오전",
-    "background": "배서윤 · 통합의학 전공 · 전) 대기업 근무 · 2026-08-11 · 채널: 프리는덤 · 15:47",
+    "background": "배서윤 · 통합의학 전공 · 전) 삼성전자 · 2026-08-11 · 채널: 프리는덤 · 15:47",
     "url": "https://youtu.be/CGSawDJI2nE",
     "action": "유튜브 보기"
   },
@@ -359,7 +359,7 @@ const AUDIO_ITEMS = [
     "cat": "장건강",
     "tags": "장건강 배서윤",
     "leaders": "배서윤",
-    "search": "a85 n비긴 배서윤 20260824 뿌나 저녁 배서윤 배서윤 2026-08-24 장건강 뿌나 저녁 — 배서윤 n비긴 강연 38:44 youtube 장건강 배서윤 통합의학 전공 대기업 근무",
+    "search": "a85 n비긴 배서윤 20260824 뿌나 저녁 배서윤 배서윤 2026-08-24 장건강 뿌나 저녁 — 배서윤 n비긴 강연 38:44 youtube 장건강 배서윤 통합의학 전공 대기업 근무 삼성전자",
     "title": "N비긴 배서윤 20260824 뿌나 저녁",
     "badges": [
       [
@@ -382,10 +382,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026-08-24(제목 표기) 뿌나 저녁 — 배서윤 ‘N비긴’ 강연."
     ],
-    "share": "https://youtu.be/0IG7L6VVDIs\n배서윤 · 통합의학 전공 · 전) 대기업 근무 · 2026-08-24 · 채널: 프리덤그룹 · 38:44\nN비긴 배서윤 20260824 뿌나 저녁\n2026-08-24(제목 표기) 뿌나 저녁 — 배서윤 ‘N비긴’ 강연.",
+    "share": "https://youtu.be/0IG7L6VVDIs\n배서윤 · 통합의학 전공 · 전) 삼성전자 · 2026-08-24 · 채널: 프리덤그룹 · 38:44\nN비긴 배서윤 20260824 뿌나 저녁\n2026-08-24(제목 표기) 뿌나 저녁 — 배서윤 ‘N비긴’ 강연.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A85] N비긴 배서윤 20260824 뿌나 저녁",
-    "background": "배서윤 · 통합의학 전공 · 전) 대기업 근무 · 2026-08-24 · 채널: 프리덤그룹 · 38:44",
+    "background": "배서윤 · 통합의학 전공 · 전) 삼성전자 · 2026-08-24 · 채널: 프리덤그룹 · 38:44",
     "url": "https://youtu.be/0IG7L6VVDIs",
     "action": "유튜브 보기"
   },
@@ -501,7 +501,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익2주 고BB3주 시즌2-3주",
-    "search": "손재모 f.dia (2017년 7월 osr) 손재모 f.dia 손재모 f.dia · 유튜브 강연 제목에 '손재모 수석 다이아몬드' 표기 2017년 7월 프리덤 osr — 손재모 f.dia story. success 코익2주 고bb3주 시즌2-3주 국립대 졸업 26세 amway 시작 8개월 만의 sp 2년 만의 emr 17년 만의 다이아몬드",
+    "search": "손재모 f.dia (2017년 7월 osr) 손재모 f.dia 손재모 f.dia · 유튜브 강연 제목에 '손재모 수석 다이아몬드' 표기 2017년 7월 프리덤 osr — 손재모 f.dia story. success 코익2주 고bb3주 시즌2-3주 국립대 졸업 26세 amway 시작 8개월 만의 sp 2년 만의 emr 17년 만의 다이아몬드 형편이 어려워 9년 만에 졸업",
     "title": "손재모 F.DIA (2017년 7월 OSR)",
     "badges": [
       [
@@ -520,10 +520,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2017년 7월 프리덤 OSR — 손재모 F.DIA Story."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_oNEIWlx7_93230a5717aa53a7123fea293333b5894e5644bf.mp3\n손재모 수석 다이아몬드 · 국립대 졸업 · 26세 Amway 시작 · 8개월 만의 SP · 2년 만의 EMR · 17년 만의 다이아몬드\n손재모 F.DIA (2017년 7월 OSR)\n2017년 7월 프리덤 OSR — 손재모 F.DIA Story.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_oNEIWlx7_93230a5717aa53a7123fea293333b5894e5644bf.mp3\n손재모 수석 다이아몬드 · 국립대 졸업(형편이 어려워 9년 만에 졸업) · 26세 Amway 시작 · 8개월 만의 SP · 2년 만의 EMR · 17년 만의 다이아몬드\n손재모 F.DIA (2017년 7월 OSR)\n2017년 7월 프리덤 OSR — 손재모 F.DIA Story.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A12] 손재모 F.DIA (2017년 7월 OSR)",
-    "background": "손재모 수석 다이아몬드 · 국립대 졸업 · 26세 Amway 시작 · 8개월 만의 SP · 2년 만의 EMR · 17년 만의 다이아몬드",
+    "background": "손재모 수석 다이아몬드 · 국립대 졸업(형편이 어려워 9년 만에 졸업) · 26세 Amway 시작 · 8개월 만의 SP · 2년 만의 EMR · 17년 만의 다이아몬드",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_oNEIWlx7_93230a5717aa53a7123fea293333b5894e5644bf.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -534,7 +534,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익2주 고BB3주 시즌2-3주 뿌나Success",
-    "search": "박주희 story (osr 2018.12.01 세종대) 박주희 박주희 더블 다이아몬드(유튜브 'f.d.dia 박주희') 2018.12.01 세종대 osr — 박주희 story. success 코익2주 고bb3주 시즌2-3주 뿌나success 2018.12.01 세종대 osr 스토리",
+    "search": "박주희 story (osr 2018.12.01 세종대) 박주희 박주희 더블 다이아몬드(유튜브 'f.d.dia 박주희') 2018.12.01 세종대 osr — 박주희 story. success 코익2주 고bb3주 시즌2-3주 뿌나success 2018.12.01 세종대 osr 스토리 남편 삼성전자",
     "title": "박주희 Story (OSR 2018.12.01 세종대)",
     "badges": [
       [
@@ -553,10 +553,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2018.12.01 세종대 OSR — 박주희 Story."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_6Q7rlzPp_9429252c4c947e3ddc3fdda4ded286b7fb62b714.mp3\n박주희 더블 다이아몬드 · F.D.DIA · 2018.12.01 세종대 OSR 스토리\n박주희 Story (OSR 2018.12.01 세종대)\n2018.12.01 세종대 OSR — 박주희 Story.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_6Q7rlzPp_9429252c4c947e3ddc3fdda4ded286b7fb62b714.mp3\n박주희 더블 다이아몬드 · F.D.DIA · 남편 삼성전자 · 2018.12.01 세종대 OSR 스토리\n박주희 Story (OSR 2018.12.01 세종대)\n2018.12.01 세종대 OSR — 박주희 Story.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A13] 박주희 Story (OSR 2018.12.01 세종대)",
-    "background": "박주희 더블 다이아몬드 · F.D.DIA · 2018.12.01 세종대 OSR 스토리",
+    "background": "박주희 더블 다이아몬드 · F.D.DIA · 남편 삼성전자 · 2018.12.01 세종대 OSR 스토리",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_6Q7rlzPp_9429252c4c947e3ddc3fdda4ded286b7fb62b714.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -811,7 +811,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익3주 고BB4주 시즌2-4주",
-    "search": "이주연 story (프리덤 osr 2017-10) 이주연 이주연 파운더스 트리플 다이아몬드(유튜브 제목 표기) 2017년 10월 프리덤 osr — 이주연 story. success 코익3주 고bb4주 시즌2-4주 이주연 fca f.crown ambassadors",
+    "search": "이주연 story (프리덤 osr 2017-10) 이주연 이주연 파운더스 트리플 다이아몬드(유튜브 제목 표기) 2017년 10월 프리덤 osr — 이주연 story. success 코익3주 고bb4주 시즌2-4주 이주연 fca f.crown ambassadors 탈북자 출신 남편 이재한 민주통합당 아버지 이민섭 초대 문화체육부 장관의 무남독녀 딸 new 다이아몬드",
     "title": "이주연 Story (프리덤 OSR 2017-10)",
     "badges": [
       [
@@ -830,10 +830,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2017년 10월 프리덤 OSR — 이주연 Story."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_Wvm2pX8E_53d49a3b193eafd08021ea5af71c62b9f957cfa7.mp3\n이주연 FCA · F.Crown Ambassadors · 파운더스 트리플 다이아몬드(유튜브 제목 표기)\n이주연 Story (프리덤 OSR 2017-10)\n2017년 10월 프리덤 OSR — 이주연 Story.",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_Wvm2pX8E_53d49a3b193eafd08021ea5af71c62b9f957cfa7.mp3\n이주연 FCA · F.Crown Ambassadors · 파운더스 트리플 다이아몬드(유튜브 제목 표기) · 탈북자 출신 · 남편 이재한(민주통합당) · 아버지 이민섭 초대 문화체육부 장관의 무남독녀 딸 · New 다이아몬드\n이주연 Story (프리덤 OSR 2017-10)\n2017년 10월 프리덤 OSR — 이주연 Story.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A21] 이주연 Story (프리덤 OSR 2017-10)",
-    "background": "이주연 FCA · F.Crown Ambassadors · 파운더스 트리플 다이아몬드(유튜브 제목 표기)",
+    "background": "이주연 FCA · F.Crown Ambassadors · 파운더스 트리플 다이아몬드(유튜브 제목 표기) · 탈북자 출신 · 남편 이재한(민주통합당) · 아버지 이민섭 초대 문화체육부 장관의 무남독녀 딸 · New 다이아몬드",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_Wvm2pX8E_53d49a3b193eafd08021ea5af71c62b9f957cfa7.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -1319,7 +1319,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "N&B",
     "tags": "코익4주",
-    "search": "브론즈스쿨 6 브론즈스쿨 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조) 브론즈스쿨 6회차 (게시글 20220212·영상 제목 20220211) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘진행: 윤주리 d.dia, 김유진, 신하늬’. n&b 코익4주 신하늬 founders emerald 81년생 연세대학교 현대카드 리스크 관리 현재 암웨이 전업",
+    "search": "브론즈스쿨 6 브론즈스쿨 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조) 브론즈스쿨 6회차 (게시글 20220212·영상 제목 20220211) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘진행: 윤주리 d.dia, 김유진, 신하늬’. n&b 코익4주 신하늬 founders emerald 81년생 연세대학교 현대카드 리스크 관리 현재 암웨이 전업 아버지 신창현 국회의원",
     "title": "브론즈스쿨 6",
     "badges": [
       [
@@ -1334,10 +1334,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "브론즈스쿨 6회차 (게시글 20220212·영상 제목 20220211) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘진행: 윤주리 D.DIA, 김유진, 신하늬’."
     ],
-    "share": "https://youtu.be/Ft921zu-D-k\n신하늬 Founders Emerald · 81년생 · 연세대학교 · 전) 현대카드 리스크 관리 · 현재 암웨이 전업\n브론즈스쿨 6\n브론즈스쿨 6회차 (게시글 20220212·영상 제목 20220211) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘진행: 윤주리 D.DIA, 김유진, 신하늬’.",
+    "share": "https://youtu.be/Ft921zu-D-k\n신하늬 Founders Emerald · 81년생 · 연세대학교 · 전) 현대카드 리스크 관리 · 현재 암웨이 전업 · 아버지 신창현 국회의원\n브론즈스쿨 6\n브론즈스쿨 6회차 (게시글 20220212·영상 제목 20220211) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘진행: 윤주리 D.DIA, 김유진, 신하늬’.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A37] 브론즈스쿨 6",
-    "background": "신하늬 Founders Emerald · 81년생 · 연세대학교 · 전) 현대카드 리스크 관리 · 현재 암웨이 전업",
+    "background": "신하늬 Founders Emerald · 81년생 · 연세대학교 · 전) 현대카드 리스크 관리 · 현재 암웨이 전업 · 아버지 신창현 국회의원",
     "url": "https://youtu.be/Ft921zu-D-k",
     "action": "유튜브 보기",
     "leaders": "",
@@ -1733,7 +1733,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "Success",
     "tags": "코익6주 고BB9주 시즌2-9주",
-    "search": "손혜진 dia (2022년 7월 osr) 손혜진 dia 손혜진 dia(유튜브에 '손혜진 fca' 표기 이력) 2022년 7월 osr — 손혜진 dia. success 코익6주 고bb9주 시즌2-9주 2년 10개월 만의 다이아몬드 숙명여대 법대 sk가스 위너스그룹",
+    "search": "손혜진 dia (2022년 7월 osr) 손혜진 dia 손혜진 dia(유튜브에 '손혜진 fca' 표기 이력) 2022년 7월 osr — 손혜진 dia. success 코익6주 고bb9주 시즌2-9주 2년 10개월 만의 다이아몬드 숙명여대 법대 sk가스 위너스그룹 남편 sk가스 직장인",
     "title": "손혜진 DIA (2022년 7월 OSR)",
     "badges": [
       [
@@ -1748,10 +1748,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2022년 7월 OSR — 손혜진 DIA."
     ],
-    "share": "https://youtu.be/JS2xhZ5NI5U\n손혜진 DIA · 2년 10개월 만의 다이아몬드 · 숙명여대 법대 · 전) SK가스 · 위너스그룹\n손혜진 DIA (2022년 7월 OSR)\n2022년 7월 OSR — 손혜진 DIA.",
+    "share": "https://youtu.be/JS2xhZ5NI5U\n손혜진 DIA · 2년 10개월 만의 다이아몬드 · 숙명여대 법대 · 전) SK가스 · 남편 SK가스 직장인 · 위너스그룹\n손혜진 DIA (2022년 7월 OSR)\n2022년 7월 OSR — 손혜진 DIA.",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A51] 손혜진 DIA (2022년 7월 OSR)",
-    "background": "손혜진 DIA · 2년 10개월 만의 다이아몬드 · 숙명여대 법대 · 전) SK가스 · 위너스그룹",
+    "background": "손혜진 DIA · 2년 10개월 만의 다이아몬드 · 숙명여대 법대 · 전) SK가스 · 남편 SK가스 직장인 · 위너스그룹",
     "url": "https://youtu.be/JS2xhZ5NI5U",
     "action": "유튜브 보기",
     "leaders": "",
@@ -1795,7 +1795,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익6주 고BB9주 시즌2-9주",
-    "search": "최원호 스토리 (프리덤 osr) 최원호 최원호 t.dia(2017년 강연 표기) 프리덤 osr — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 t.dia 양평 이글 세미나’ 오디오 wr_id=216도 있음). success 코익6주 고bb9주 시즌2-9주 중국암웨이 31년차 중국 조선족 파운더스 카운슬멤버 2조 중국 배출",
+    "search": "최원호 스토리 (프리덤 osr) 최원호 최원호 t.dia(2017년 강연 표기) 프리덤 osr — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 t.dia 양평 이글 세미나’ 오디오 wr_id=216도 있음). success 코익6주 고bb9주 시즌2-9주 중국암웨이 31년차 중국 조선족 파운더스 카운슬멤버 2조 중국 배출 1년 2억이 넘는 연봉 카톡 표기",
     "title": "최원호 스토리 (프리덤 OSR)",
     "badges": [
       [
@@ -1814,10 +1814,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’도 있음)."
     ],
-    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3\n최원호 T.DIA · 중국암웨이 31년차 · 중국 조선족 · 파운더스 카운슬멤버 2조 중국 배출\n최원호 스토리 (프리덤 OSR)\n프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’도 있음).",
+    "share": "https://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3\n최원호 T.DIA · 중국암웨이 31년차 · 중국 조선족 · 파운더스 카운슬멤버 2조 중국 배출 · 1년 2억이 넘는 연봉(카톡 표기)\n최원호 스토리 (프리덤 OSR)\n프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’도 있음).",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A53] 최원호 스토리 (프리덤 OSR)",
-    "background": "최원호 T.DIA · 중국암웨이 31년차 · 중국 조선족 · 파운더스 카운슬멤버 2조 중국 배출",
+    "background": "최원호 T.DIA · 중국암웨이 31년차 · 중국 조선족 · 파운더스 카운슬멤버 2조 중국 배출 · 1년 2억이 넘는 연봉(카톡 표기)",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "",
@@ -3883,7 +3883,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 김도유",
     "leaders": "김도유",
-    "search": "e33 m빈틈없는장솔루션 김도유 dia 20260808 핀별세미나 서초 김도유 dia 김도유 2026-08-10 etc 핀별세미나 서초 — m빈틈없는장솔루션 youtube 리더추가 5년 만의 다이아몬드 연세대 생명과학 전공",
+    "search": "e33 m빈틈없는장솔루션 김도유 dia 20260808 핀별세미나 서초 김도유 dia 김도유 2026-08-10 etc 핀별세미나 서초 — m빈틈없는장솔루션 youtube 리더추가 5년 만의 다이아몬드 연세대 생명과학 전공 삼성종합기술원 sait 삼성전자 차장",
     "title": "M빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초",
     "badges": [
       [
@@ -3906,10 +3906,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 서초 — M빈틈없는장솔루션"
     ],
-    "share": "https://youtu.be/Q8Up6YQ9wiE\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 2026-08-10 · 채널: 프리는덤\nM빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초\n핀별세미나 서초 — M빈틈없는장솔루션",
+    "share": "https://youtu.be/Q8Up6YQ9wiE\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 2026-08-10 · 채널: 프리는덤\nM빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초\n핀별세미나 서초 — M빈틈없는장솔루션",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E33] M빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초",
-    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 2026-08-10 · 채널: 프리는덤",
+    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 2026-08-10 · 채널: 프리는덤",
     "url": "https://youtu.be/Q8Up6YQ9wiE",
     "action": "유튜브 보기"
   },
@@ -4328,7 +4328,7 @@ const AUDIO_ITEMS = [
     "cat": "ETC",
     "tags": "리더추가 김도유&임지선 외 5인",
     "leaders": "김도유&임지선,김도유,임지선",
-    "search": "e45 e필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 osr 김도유·임지선·김태형·주옥·한승록·유재화·김성학 김도유&임지선 외 5인 2026-01-12 etc 7인 합동 osr — 2026년 1월 osr \"필리핀에서 만난 가장 큰 선물\" youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공",
+    "search": "e45 e필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 osr 김도유·임지선·김태형·주옥·한승록·유재화·김성학 김도유&임지선 외 5인 2026-01-12 etc 7인 합동 osr — 2026년 1월 osr \"필리핀에서 만난 가장 큰 선물\" youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공 삼성종합기술원 sait 삼성전자 차장",
     "title": "E필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR",
     "badges": [
       [
@@ -4352,10 +4352,10 @@ const AUDIO_ITEMS = [
       "출연: 김도유&임지선 외 5인",
       "7인 합동 OSR — 2026년 1월 OSR \"필리핀에서 만난 가장 큰 선물\""
     ],
-    "share": "https://youtu.be/mmusuH5NeMQ\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선·김태형·주옥·한승록·유재화·김성학 · 2026-01-12 · 채널: 프리는덤\nE필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR\n출연: 김도유&임지선 외 5인\n7인 합동 OSR — 2026년 1월 OSR \"필리핀에서 만난 가장 큰 선물\"",
+    "share": "https://youtu.be/mmusuH5NeMQ\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선·김태형·주옥·한승록·유재화·김성학 · 2026-01-12 · 채널: 프리는덤\nE필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR\n출연: 김도유&임지선 외 5인\n7인 합동 OSR — 2026년 1월 OSR \"필리핀에서 만난 가장 큰 선물\"",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E45] E필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR",
-    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선·김태형·주옥·한승록·유재화·김성학 · 2026-01-12 · 채널: 프리는덤",
+    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선·김태형·주옥·한승록·유재화·김성학 · 2026-01-12 · 채널: 프리는덤",
     "url": "https://youtu.be/mmusuH5NeMQ",
     "action": "유튜브 보기"
   },
@@ -4366,7 +4366,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "리더추가 김도유&임지선",
     "leaders": "김도유&임지선,김도유,임지선",
-    "search": "e46 2025 fed 김도유 임지선 new diamond 인정식 스피치 20250906 세종대학교 대양홀 김도유·임지선 new dia 김도유&임지선 2025-09-09 success 2025 fed new diamond 인정식 스피치 (세종대학교 대양홀) youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공",
+    "search": "e46 2025 fed 김도유 임지선 new diamond 인정식 스피치 20250906 세종대학교 대양홀 김도유·임지선 new dia 김도유&임지선 2025-09-09 success 2025 fed new diamond 인정식 스피치 (세종대학교 대양홀) youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공 삼성종합기술원 sait 삼성전자 차장",
     "title": "2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀",
     "badges": [
       [
@@ -4390,10 +4390,10 @@ const AUDIO_ITEMS = [
       "출연: 김도유&임지선",
       "2025 FED New DIAMOND 인정식 스피치 (세종대학교 대양홀)"
     ],
-    "share": "https://youtu.be/rXgIQXhHRns\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선 New DIA · 2025-09-09 · 채널: 프리는덤\n2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀\n출연: 김도유&임지선\n2025 FED New DIAMOND 인정식 스피치 (세종대학교 대양홀)",
+    "share": "https://youtu.be/rXgIQXhHRns\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-09-09 · 채널: 프리는덤\n2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀\n출연: 김도유&임지선\n2025 FED New DIAMOND 인정식 스피치 (세종대학교 대양홀)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E46] 2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀",
-    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선 New DIA · 2025-09-09 · 채널: 프리는덤",
+    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-09-09 · 채널: 프리는덤",
     "url": "https://youtu.be/rXgIQXhHRns",
     "action": "유튜브 보기"
   },
@@ -4404,7 +4404,7 @@ const AUDIO_ITEMS = [
     "cat": "OM",
     "tags": "리더추가 김도유&임지선",
     "leaders": "김도유&임지선,김도유,임지선",
-    "search": "e48 stp 김도유 임지선 new dia 20250805 서초 저녁 김도유·임지선 new dia 김도유&임지선 2025-08-06 om 동일 제목 2건 중 1 (게시 2025-08-06 10:28, 영상 o2n-j1t9cu8) — 743과는 별개 youtube 영상 youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공",
+    "search": "e48 stp 김도유 임지선 new dia 20250805 서초 저녁 김도유·임지선 new dia 김도유&임지선 2025-08-06 om 동일 제목 2건 중 1 (게시 2025-08-06 10:28, 영상 o2n-j1t9cu8) — 743과는 별개 youtube 영상 youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공 삼성종합기술원 sait 삼성전자 차장",
     "title": "STP 김도유 임지선 New DIA 20250805 서초 저녁",
     "badges": [
       [
@@ -4427,10 +4427,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "출연: 김도유&임지선 · 2025-08-05 서초 저녁 STP (34:34)"
     ],
-    "share": "https://youtu.be/o2n-J1T9cu8\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선 New DIA · 2025-08-06 · 채널: 프리는덤\nSTP 김도유 임지선 New DIA 20250805 서초 저녁\n출연: 김도유&임지선 · 2025-08-05 서초 저녁 STP (34:34)",
+    "share": "https://youtu.be/o2n-J1T9cu8\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-08-06 · 채널: 프리는덤\nSTP 김도유 임지선 New DIA 20250805 서초 저녁\n출연: 김도유&임지선 · 2025-08-05 서초 저녁 STP (34:34)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E48] STP 김도유 임지선 New DIA 20250805 서초 저녁",
-    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선 New DIA · 2025-08-06 · 채널: 프리는덤",
+    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-08-06 · 채널: 프리는덤",
     "url": "https://youtu.be/o2n-J1T9cu8",
     "action": "유튜브 보기"
   },
@@ -4441,7 +4441,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "리더추가 김도유&임지선",
     "leaders": "김도유&임지선,김도유,임지선",
-    "search": "e49 new 다이아몬드 스피치 김도유&임지선 20250802 osr 김도유&임지선 김도유&임지선 2025-08-05 success new 다이아몬드 스피치 (20250802 osr) youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공 임지선 new dia",
+    "search": "e49 new 다이아몬드 스피치 김도유&임지선 20250802 osr 김도유&임지선 김도유&임지선 2025-08-05 success new 다이아몬드 스피치 (20250802 osr) youtube 리더추가 김도유 dia 5년 만의 다이아몬드 연세대 생명과학 전공 임지선 new dia 삼성종합기술원 sait 삼성전자 차장",
     "title": "New 다이아몬드 스피치 김도유&임지선 20250802 OSR",
     "badges": [
       [
@@ -4464,10 +4464,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "New 다이아몬드 스피치 (20250802 OSR)"
     ],
-    "share": "https://youtu.be/b-bF_PGIcNM\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선 New DIA · 2025-08-05 · 채널: 프리는덤\nNew 다이아몬드 스피치 김도유&임지선 20250802 OSR\nNew 다이아몬드 스피치 (20250802 OSR)",
+    "share": "https://youtu.be/b-bF_PGIcNM\n김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-08-05 · 채널: 프리는덤\nNew 다이아몬드 스피치 김도유&임지선 20250802 OSR\nNew 다이아몬드 스피치 (20250802 OSR)",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E49] New 다이아몬드 스피치 김도유&임지선 20250802 OSR",
-    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 임지선 New DIA · 2025-08-05 · 채널: 프리는덤",
+    "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-08-05 · 채널: 프리는덤",
     "url": "https://youtu.be/b-bF_PGIcNM",
     "action": "유튜브 보기"
   },
