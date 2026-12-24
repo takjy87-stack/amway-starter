@@ -109,7 +109,7 @@ h1 { margin: 0 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -0.02em
 .btn-copied { background: var(--green-bg) !important; color: var(--green-tx) !important; }
 
 .share-box { margin-top: 2px; background: var(--fill); border-radius: 12px; padding: 10px 12px; }
-.share-text { width: 100%; border: 0; background: transparent; color: var(--text); font-family: inherit; font-size: 13px; line-height: 1.48; resize: none; padding: 0; outline: none; user-select: text; -webkit-user-select: text; }
+.share-text { display: block; width: 100%; border: 0; background: transparent; color: var(--text); font-family: inherit; font-size: 13px; line-height: 1.55; resize: none; padding: 0; outline: none; overflow: hidden; white-space: pre-wrap; user-select: text; -webkit-user-select: text; }
 .share-hint { font-size: 11px; color: var(--quiet); margin-top: 4px; }
 
 .card-foot { display: flex; justify-content: flex-end; margin-top: 0; }
@@ -329,7 +329,7 @@ function makeCard(item, book) {
   const box = find('.share-box');
   box.id = (book?'bshare-':'share-') + item.id;
   button.setAttribute('aria-controls',box.id);
-  find('textarea').rows = book ? 6 : 4;
+  find('textarea').rows = Math.max(book ? 6 : 4, item.share.split('\n').length);
   find('textarea').defaultValue = item.share;
   find('.share-hint').textContent = item.hint;
   find('.suggest-btn').dataset.suggest = item.suggest;
