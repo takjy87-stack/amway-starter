@@ -21,7 +21,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘평범했던 언니가 해냈기에 나도 해내고 싶었다’ — 홍인희 FCA의 성공 스토리."
     ],
-    "share": "[평범했던 언니가 해냈기에 나도 해내고 싶었다]\n홍인희 FCA · 숙명여대 공예과\n아들 셋 주부로 시작해 FCA까지 · 프리덤그룹 탑리더\n김우종 FCA와 부부 리더\n\nhttps://youtu.be/CxwybnNajPI",
+    "share": "[평범했던 언니가 해냈기에 나도 해내고 싶었다]\n홍인희 FCA\n- 숙명여대 공예과\n- 아들 셋 주부로 시작해 FCA까지\n- 프리덤그룹 탑리더\n- 김우종 FCA와 부부 리더\n\nhttps://youtu.be/CxwybnNajPI",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A01] 평범했던 언니가 해냈기에 나도 해내고 싶었다",
     "background": "홍인희 FCA · 숙명여대 공예과 · 아들 셋 주부로 시작해 FCA까지 · 프리덤그룹 탑리더 · 김우종 FCA와 부부 리더",
@@ -50,7 +50,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘나한테도 암웨이가 있지’ — 김우종 FCA의 성공 스토리."
     ],
-    "share": "[나한테도 암웨이가 있지]\n김우종 FCA · 연세대 경영학 졸업\n미국 뉴욕 주립대 MBA\n전) 메리츠 증권 기업분석 팀장\n4년 반 만의 다이아몬드 · 프리덤그룹 탑리더\n홍인희 FCA와 부부 리더\n\nhttps://youtu.be/ctWWyaRZy1E",
+    "share": "[나한테도 암웨이가 있지]\n김우종 FCA\n- 연세대 경영학 졸업\n- 미국 뉴욕 주립대 MBA\n- 전) 메리츠 증권 기업분석 팀장\n- 4년 반 만의 다이아몬드\n- 프리덤그룹 탑리더\n- 홍인희 FCA와 부부 리더\n\nhttps://youtu.be/ctWWyaRZy1E",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A02] 나한테도 암웨이가 있지",
     "background": "김우종 FCA · 연세대 경영학 졸업 · 미국 뉴욕 주립대 MBA · 전) 메리츠 증권 기업분석 팀장 · 4년 반 만의 다이아몬드 · 프리덤그룹 탑리더 · 홍인희 FCA와 부부 리더",
@@ -79,7 +79,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2023년 5월 OSR — 심화영 CROWN 강연 (프리덤그룹 공식 YouTube, 제목 동일)."
     ],
-    "share": "[심화영 CROWN (23년 5월 OSR)]\n파운더스 크라운 · 중국어학원 원장\n뉴 파운더스 크라운 성취 · 위너스그룹\n한국 최연소 에머럴드 · 이준호 FC 부부\n\nhttps://youtu.be/QtNdZX6vaSs",
+    "share": "[심화영 CROWN (23년 5월 OSR)]\n심화영 CROWN\n- 파운더스 크라운\n- 중국어학원 원장\n- 뉴 파운더스 크라운 성취\n- 위너스그룹\n- 한국 최연소 에머럴드\n- 이준호 FC 부부\n\nhttps://youtu.be/QtNdZX6vaSs",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A03] 심화영 CROWN (23년 5월 OSR)",
     "background": "심화영 CROWN(파운더스 크라운) · 중국어학원 원장 · 뉴 파운더스 크라운 성취 · 위너스그룹 · 한국 최연소 에머럴드 완성(카톡 표기) · 이준호 FC와 부부",
@@ -112,7 +112,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘행복한 삶의 방식 암웨이’ — 홍다영 EDC의 2017년 5월 OSR 스토리."
     ],
-    "share": "[홍다영 EDC (2017년 5월 OSR) / 행복한 삶의방식 암웨이]\n홍다영 수석 다이아몬드 · 미술 전공\n아버지 《장군의 아들》 작가\n\nhttps://freedomgroup.co.kr/data/file/audio/3690661318_4rhmMZlc_aa1f849c414db2c38fa2a80c88c45839840cd10a.mp3",
+    "share": "[홍다영 EDC (2017년 5월 OSR) / 행복한 삶의방식 암웨이]\n홍다영 수석 다이아몬드\n- 미술 전공\n- 아버지 《장군의 아들》 작가\n\nhttps://freedomgroup.co.kr/data/file/audio/3690661318_4rhmMZlc_aa1f849c414db2c38fa2a80c88c45839840cd10a.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A04] 홍다영 EDC (2017년 5월 OSR) / 행복한 삶의방식 암웨이",
     "background": "홍다영 수석 다이아몬드 · 미술 전공 · 아버지 《장군의 아들》 작가 · 2017년 5월 OSR 당시 EDC 표기",
@@ -145,7 +145,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘마지막 승부’ — 김선기 리더 강연."
     ],
-    "share": "[마지막 승부]\n김선기 수석 다이아몬드 · 증권 애널리스트 출신\n캐나다·미국 / 한국 사업 · 3년 만의 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_9j4LChv5_503445927667c9c986e1e16d0fd74b1cb878835c.mp3",
+    "share": "[마지막 승부]\n김선기 수석 다이아몬드\n- 증권 애널리스트 출신\n- 캐나다·미국 / 한국 사업\n- 3년 만의 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_9j4LChv5_503445927667c9c986e1e16d0fd74b1cb878835c.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A05] 마지막 승부",
     "background": "김선기 수석 다이아몬드 · 증권 애널리스트 출신 · 캐나다·미국 / 한국 사업 · 3년 만의 다이아몬드",
@@ -178,7 +178,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘꽃은 살아가는 방법을 고민하지 않는다’ — 김종화 리더 강연."
     ],
-    "share": "[꽃은 살아가는 방법을 고민하지 않는다]\n김종화 더블 다이아몬드\n100만원을 벌고 싶어 시작한 암웨이\n6.5년 만의 다이아몬드 · WFL CM Guest\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_9JqlicUN_7a08567cf86556b41423b6fe1b90ea4c1afca443.mp3",
+    "share": "[꽃은 살아가는 방법을 고민하지 않는다]\n김종화 더블 다이아몬드\n- 100만원을 벌고 싶어 시작한 암웨이\n- 6.5년 만의 다이아몬드\n- WFL CM Guest\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_9JqlicUN_7a08567cf86556b41423b6fe1b90ea4c1afca443.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A06] 꽃은 살아가는 방법을 고민하지 않는다",
     "background": "김종화 더블 다이아몬드 · 100만원을 벌고 싶어 시작한 암웨이 · 6.5년 만의 다이아몬드 · WFL CM Guest",
@@ -211,7 +211,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "양평 블룸 비스타 삿포로&이글 세미나 — 이효림 DIA 강연."
     ],
-    "share": "[이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)]\n포항공대 수석 졸업\n22세 사업 시작 32세 다이아몬드 · 중증아토피\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Yf03z7Ip_d9519430deb18d56245a5b523a646d2f1ddd6285.mp3",
+    "share": "[이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)]\n이효림 DIA\n- 포항공대 수석 졸업\n- 22세 사업 시작 32세 다이아몬드\n- 중증아토피\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Yf03z7Ip_d9519430deb18d56245a5b523a646d2f1ddd6285.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A07] 이효림 DIA (양평 블룸 비스타 삿포로&이글 세미나)",
     "background": "이효림 DIA · 포항공대 수석 졸업 · 22세 사업 시작 32세 다이아몬드 · 중증아토피",
@@ -244,7 +244,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2019년 8월 OSR — 김남득&이정윤 T.DIA 스토리."
     ],
-    "share": "[김남득&이정윤 T.DIA (2019년 8월 OSR)]\n김남득 T.DIA · 미국 Iowa 공대 박사\n2년 6개월 만의 다이아몬드 · 미국·한국 사업\n이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무\nIowa 미국 유학 · 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_8UuwRp2O_e6bed8593cac82587e9d82266bdac8b0f944188e.mp3",
+    "share": "[김남득&이정윤 T.DIA (2019년 8월 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_8UuwRp2O_e6bed8593cac82587e9d82266bdac8b0f944188e.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A08] 김남득&이정윤 T.DIA (2019년 8월 OSR)",
     "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역",
@@ -277,7 +277,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR — 양경례 스토리."
     ],
-    "share": "[양경례 스토리 (프리덤 OSR)]\n양경례 다이아몬드 · 전라도 광주\n70대에 이룬 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_VaxQDy9C_29077cb5f57f0aac2381889ea4f990f71f1bb4a6.mp3",
+    "share": "[양경례 스토리 (프리덤 OSR)]\n양경례 다이아몬드\n- 전라도 광주\n- 70대에 이룬 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_VaxQDy9C_29077cb5f57f0aac2381889ea4f990f71f1bb4a6.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A09] 양경례 스토리 (프리덤 OSR)",
     "background": "양경례 다이아몬드 · 전라도 광주 · 70대에 이룬 다이아몬드 · 프리덤 OSR",
@@ -306,7 +306,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2022년 8월 OSR — 안상언 F.EDC 스토리 강연."
     ],
-    "share": "[안상언 F.EDC (2022년 8월 OSR)]\n안상언 F.수석 다이아몬드 · 연세대 불어불문학과\n전) 대우그룹 회장 비서 · 남편 신동철 리더\n리더스 소속\n\nhttps://youtu.be/V5IsBfZbtcA",
+    "share": "[안상언 F.EDC (2022년 8월 OSR)]\n안상언 F.수석 다이아몬드\n- 연세대 불어불문학과\n- 전) 대우그룹 회장 비서\n- 남편 신동철 리더\n- 리더스 소속\n\nhttps://youtu.be/V5IsBfZbtcA",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A10] 안상언 F.EDC (2022년 8월 OSR)",
     "background": "안상언 F.수석 다이아몬드 · 연세대 불어불문학과 · 전) 대우그룹 회장 비서 · 남편 신동철 리더 · 리더스 소속",
@@ -345,7 +345,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026-08-11(제목 표기) 분당B 오전 — 배서윤 ‘N비긴’ 강연."
     ],
-    "share": "[N비긴 배서윤 20260811 분당B 오전]\n통합의학 전공 · 전) 삼성전자\n\nhttps://youtu.be/CGSawDJI2nE",
+    "share": "[N비긴 배서윤 20260811 분당B 오전]\n배서윤\n- 통합의학 전공\n- 전) 삼성전자\n\nhttps://youtu.be/CGSawDJI2nE",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A84] N비긴 배서윤 20260811 분당B 오전",
     "background": "배서윤 · 통합의학 전공 · 전) 삼성전자 · 2026-08-11 · 채널: 프리는덤 · 15:47",
@@ -382,7 +382,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026-08-24(제목 표기) 뿌나 저녁 — 배서윤 ‘N비긴’ 강연."
     ],
-    "share": "[N비긴 배서윤 20260824 뿌나 저녁]\n통합의학 전공 · 전) 삼성전자\n\nhttps://youtu.be/0IG7L6VVDIs",
+    "share": "[N비긴 배서윤 20260824 뿌나 저녁]\n배서윤\n- 통합의학 전공\n- 전) 삼성전자\n\nhttps://youtu.be/0IG7L6VVDIs",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A85] N비긴 배서윤 20260824 뿌나 저녁",
     "background": "배서윤 · 통합의학 전공 · 전) 삼성전자 · 2026-08-24 · 채널: 프리덤그룹 · 38:44",
@@ -419,7 +419,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "지요셉 HEM파마 대표 — 뉴트리라이트 프로바이오틱스 개발 배경과 장 건강의 중요성, 마이크로바이옴이 미래 건강관리에 미치는 영향을 설명하는 특강."
     ],
-    "share": "[지요셉 박사 특강] 장 건강의 새로운 패러다임! 마이크로바이옴이 바꾸는 미래\n지요셉 HEM파마 대표 · 비긴·뉴프로바이오틱스 개발자\n맞춤 유산균 개발자\n뉴트리라이트 프로바이오틱스 개발 배경 · 장 건강과 마이크로바이옴 특강\n\nhttps://youtu.be/lIyxO0HtkV0",
+    "share": "[지요셉 박사 특강] 장 건강의 새로운 패러다임! 마이크로바이옴이 바꾸는 미래\n지요셉 HEM파마 대표\n- 비긴·뉴프로바이오틱스 개발자\n- 맞춤 유산균 개발자\n- 뉴트리라이트 프로바이오틱스 개발 배경\n- 장 건강과 마이크로바이옴 특강\n\nhttps://youtu.be/lIyxO0HtkV0",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A86] [지요셉 박사 특강] 장 건강의 새로운 패러다임! 마이크로바이옴이 바꾸는 미래",
     "background": "지요셉 HEM파마 대표 · 비긴·뉴프로바이오틱스 개발자 · 맞춤 유산균 개발자 · 채널: Suny Sky (써니 스카이) · 1:06:23",
@@ -456,7 +456,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026 암웨이 스프링 컨벤션 — 지요셉 HEM파마 대표가 마이크로바이옴과 장 건강, 암웨이의 새로운 헬스케어 방향을 설명하는 특강."
     ],
-    "share": "[마이크로바이옴과 장 건강, 새로운 헬스케어 패러다임 (2026 암웨이 스프링 컨벤션)]\n지요셉 HEM파마 대표 · 비긴·뉴프로바이오틱스 개발자\n맞춤 유산균 개발자\n마이크로바이옴과 장 건강, 암웨이의 새로운 헬스케어 방향 특강\n\nhttps://youtu.be/yFeQD76z_hQ",
+    "share": "[마이크로바이옴과 장 건강, 새로운 헬스케어 패러다임 (2026 암웨이 스프링 컨벤션)]\n지요셉 HEM파마 대표\n- 비긴·뉴프로바이오틱스 개발자\n- 맞춤 유산균 개발자\n- 마이크로바이옴과 장 건강, 암웨이의 새로운 헬스케어 방향 특강\n\nhttps://youtu.be/yFeQD76z_hQ",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A87] 마이크로바이옴과 장 건강, 새로운 헬스케어 패러다임 (2026 암웨이 스프링 컨벤션)",
     "background": "지요셉 HEM파마 대표 · 비긴·뉴프로바이오틱스 개발자 · 맞춤 유산균 개발자 · 2026 암웨이 스프링 컨벤션 · 채널: Choi's CHOICE · 28:51",
@@ -487,7 +487,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘마이크로바이옴 헬스케어 패러다임’ — 2026년 1월 OSR 지요셉 대표 특강."
     ],
-    "share": "[마이크로바이옴헬스케어패러다임 (2026년 1월 OSR)]\n지요셉 HEM파마 대표 · 비긴·뉴프로바이오틱스 개발자\n맞춤 유산균 개발자 · 마이크로바이옴·헬스케어 특강\n\nhttps://youtu.be/MALAUhGQGPc",
+    "share": "[마이크로바이옴헬스케어패러다임 (2026년 1월 OSR)]\n지요셉 HEM파마 대표\n- 비긴·뉴프로바이오틱스 개발자\n- 맞춤 유산균 개발자\n- 마이크로바이옴·헬스케어 특강\n\nhttps://youtu.be/MALAUhGQGPc",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A11] 마이크로바이옴헬스케어패러다임 (2026년 1월 OSR)",
     "background": "지요셉 HEM파마 대표 · 비긴·뉴프로바이오틱스 개발자 · 맞춤 유산균 개발자 · 마이크로바이옴·헬스케어 특강",
@@ -520,7 +520,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2017년 7월 프리덤 OSR — 손재모 F.DIA Story."
     ],
-    "share": "[손재모 F.DIA (2017년 7월 OSR)]\n손재모 수석 다이아몬드\n국립대 졸업(형편이 어려워 9년 만에 졸업)\n26세 Amway 시작 · 8개월 만의 SP\n2년 만의 EMR · 17년 만의 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_oNEIWlx7_93230a5717aa53a7123fea293333b5894e5644bf.mp3",
+    "share": "[손재모 F.DIA (2017년 7월 OSR)]\n손재모 수석 다이아몬드\n- 국립대 졸업(형편이 어려워 9년 만에 졸업)\n- 26세 Amway 시작\n- 8개월 만의 SP\n- 2년 만의 EMR\n- 17년 만의 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_oNEIWlx7_93230a5717aa53a7123fea293333b5894e5644bf.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A12] 손재모 F.DIA (2017년 7월 OSR)",
     "background": "손재모 수석 다이아몬드 · 국립대 졸업(형편이 어려워 9년 만에 졸업) · 26세 Amway 시작 · 8개월 만의 SP · 2년 만의 EMR · 17년 만의 다이아몬드",
@@ -553,7 +553,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2018.12.01 세종대 OSR — 박주희 Story."
     ],
-    "share": "[박주희 Story (OSR 2018.12.01 세종대)]\n박주희 더블 다이아몬드 · F.D.DIA\n남편 삼성전자\n2018.12.01 세종대 OSR 스토리\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_6Q7rlzPp_9429252c4c947e3ddc3fdda4ded286b7fb62b714.mp3",
+    "share": "[박주희 Story (OSR 2018.12.01 세종대)]\n박주희 더블 다이아몬드 · F.D.DIA\n- 남편 삼성전자\n- 2018.12.01 세종대 OSR 스토리\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_6Q7rlzPp_9429252c4c947e3ddc3fdda4ded286b7fb62b714.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A13] 박주희 Story (OSR 2018.12.01 세종대)",
     "background": "박주희 더블 다이아몬드 · F.D.DIA · 남편 삼성전자 · 2018.12.01 세종대 OSR 스토리",
@@ -582,7 +582,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026년 2월 OSR — 이동산 EDIA 스토리. 같은 제목의 2015년 11월 OSR 오디오도 있음."
     ],
-    "share": "[이동산 스토리 (프리덤 OSR)]\n이동산 수석 다이아몬드 · 연세대 행정학과\n전) 하나은행 · 부부 사업\n아버지의 사업 실패를 딛고 성공한 리더\n\nhttps://youtu.be/vqzHHLIldwk",
+    "share": "[이동산 스토리 (프리덤 OSR)]\n이동산 수석 다이아몬드\n- 연세대 행정학과\n- 전) 하나은행\n- 부부 사업\n- 아버지의 사업 실패를 딛고 성공한 리더\n\nhttps://youtu.be/vqzHHLIldwk",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A14] 이동산 스토리 (프리덤 OSR)",
     "background": "이동산 수석 다이아몬드(EDIA·F.DIA 표기) · 연세대 행정학과 · 전) 하나은행 · 부부 사업 · 아버지의 사업 실패를 딛고 성공한 리더",
@@ -619,7 +619,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2015년 11월 프리덤 OSR 과거 버전 — 이동산 F.Dia Success Story.') 2026년 2월 유튜브 버전(A14)과 별개 녹음."
     ],
-    "share": "[이동산 스토리 (2015년 11월 프리덤 OSR)]\n이동산 수석 다이아몬드 · 연세대 행정학과\n전) 하나은행 · 부부 사업\n아버지의 사업 실패를 딛고 성공한 리더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_7ZcpU5sf_d76f1d4b9c0dbee1089eb112ccb734eabea73a69.mp3",
+    "share": "[이동산 스토리 (2015년 11월 프리덤 OSR)]\n이동산 수석 다이아몬드\n- 연세대 행정학과\n- 전) 하나은행\n- 부부 사업\n- 아버지의 사업 실패를 딛고 성공한 리더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_7ZcpU5sf_d76f1d4b9c0dbee1089eb112ccb734eabea73a69.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A83] 이동산 스토리 (2015년 11월 프리덤 OSR)",
     "background": "이동산 수석 다이아몬드 · 연세대 행정학과 · 전) 하나은행 · 부부 사업 · 아버지의 사업 실패를 딛고 성공한 리더 · 2015-11 프리덤 OSR 당시 F.Dia 표기",
@@ -648,7 +648,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 1 (Nuts & Bolts 1) — N&B 커리큘럼 1주차 ‘사업시작하기’."
     ],
-    "share": "[박은영 N&B 1 (2021-05)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\nN&B 커리큘럼 1주차 · 사업시작하기\n\nhttps://youtu.be/KDAHTOsvgtU",
+    "share": "[박은영 N&B 1 (2021-05)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- N&B 커리큘럼 1주차 · 사업시작하기\n\nhttps://youtu.be/KDAHTOsvgtU",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A15] 박은영 N&B 1 (2021-05)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
@@ -677,7 +677,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 2 — N&B 커리큘럼 2주차 ‘꿈 가꾸기’."
     ],
-    "share": "[박은영 N&B 2 (2021-05)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\nN&B 커리큘럼 2주차 · 꿈 가꾸기\n\nhttps://youtu.be/QxODewFqHuE",
+    "share": "[박은영 N&B 2 (2021-05)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- N&B 커리큘럼 2주차 · 꿈 가꾸기\n\nhttps://youtu.be/QxODewFqHuE",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A16] 박은영 N&B 2 (2021-05)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
@@ -706,7 +706,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 3 — N&B 커리큘럼 3주차 ‘목표세우기’."
     ],
-    "share": "[박은영 N&B 3 (2021-05)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\nN&B 커리큘럼 3주차 · 목표세우기\n\nhttps://youtu.be/SWGEvidv6-w",
+    "share": "[박은영 N&B 3 (2021-05)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- N&B 커리큘럼 3주차 · 목표세우기\n\nhttps://youtu.be/SWGEvidv6-w",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A17] 박은영 N&B 3 (2021-05)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
@@ -735,7 +735,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021-05 N&B 4 — N&B 커리큘럼 4주차 ‘명단작성’."
     ],
-    "share": "[박은영 N&B 4 (2021-05)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\nN&B 커리큘럼 4주차 · 명단작성\n\nhttps://youtu.be/A-aBpDWGtH4",
+    "share": "[박은영 N&B 4 (2021-05)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- N&B 커리큘럼 4주차 · 명단작성\n\nhttps://youtu.be/A-aBpDWGtH4",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A18] 박은영 N&B 4 (2021-05)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2021년 게시글 표기 EDC",
@@ -768,7 +768,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘언제나 당당한 나’ — 윤영미 FCA의 프리덤 OSR 스토리."
     ],
-    "share": "[윤영미 '언제나 당당한 나' (프리덤 OSR)]\n윤영미 FCA · 29세 사업 시작\n32세 다이아몬드 · 39세 크라운 앰버서더\n권인건&윤영미 FCA 부부 리더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_hIYOKetV_6a5023e435626137e2aae7dd23a9439f02c2791b.mp3",
+    "share": "[윤영미 '언제나 당당한 나' (프리덤 OSR)]\n윤영미 FCA\n- 29세 사업 시작\n- 32세 다이아몬드\n- 39세 크라운 앰버서더\n- 권인건&윤영미 FCA 부부 리더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_hIYOKetV_6a5023e435626137e2aae7dd23a9439f02c2791b.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A19] 윤영미 '언제나 당당한 나' (프리덤 OSR)",
     "background": "윤영미 FCA · 29세 사업 시작 · 32세 다이아몬드 · 39세 크라운 앰버서더 · 권인건&윤영미 FCA 부부 리더",
@@ -797,7 +797,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2023년 2월 OSR — 박용 DIA 스토리."
     ],
-    "share": "[박용 DIA (23년 2월 OSR)]\n박용 파운더스 수석 다이아몬드\n한국의 최초 상속 승계 · 부모님 수석 다이아몬드\n2023년 뉴 파운더스 수석 다이아몬드 인정식(박용&유영주)\n\nhttps://youtu.be/sbJmWiL1vrE",
+    "share": "[박용 DIA (23년 2월 OSR)]\n박용 파운더스 수석 다이아몬드\n- 한국의 최초 상속 승계\n- 부모님 수석 다이아몬드\n- 2023년 뉴 파운더스 수석 다이아몬드 인정식(박용&유영주)\n\nhttps://youtu.be/sbJmWiL1vrE",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A20] 박용 DIA (23년 2월 OSR)",
     "background": "박용 파운더스 수석 다이아몬드 · 한국의 최초 상속 승계(카톡 표기) · 부모님 수석 다이아몬드 · 2023년 뉴 파운더스 수석 다이아몬드 인정식(박용&유영주)",
@@ -830,7 +830,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2017년 10월 프리덤 OSR — 이주연 Story."
     ],
-    "share": "[이주연 Story (프리덤 OSR 2017-10)]\n이주연 FCA · F.Crown Ambassadors\n파운더스 트리플 다이아몬드 · 탈북자 출신\n남편 이재한(민주통합당)\n아버지 이민섭 초대 문화체육부 장관의 무남독녀 딸\nNew 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Wvm2pX8E_53d49a3b193eafd08021ea5af71c62b9f957cfa7.mp3",
+    "share": "[이주연 Story (프리덤 OSR 2017-10)]\n이주연 FCA · F.Crown Ambassadors\n- 파운더스 트리플 다이아몬드\n- 탈북자 출신\n- 남편 이재한(민주통합당)\n- 아버지 이민섭 초대 문화체육부 장관의 무남독녀 딸\n- New 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Wvm2pX8E_53d49a3b193eafd08021ea5af71c62b9f957cfa7.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A21] 이주연 Story (프리덤 OSR 2017-10)",
     "background": "이주연 FCA · F.Crown Ambassadors · 파운더스 트리플 다이아몬드(유튜브 제목 표기) · 탈북자 출신 · 남편 이재한(민주통합당) · 아버지 이민섭 초대 문화체육부 장관의 무남독녀 딸 · New 다이아몬드",
@@ -863,7 +863,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR — 이원영 스토리. 같은 제목 오디오 2건(2012.01.07 wr_id=133 / 2014.03.08 wr_id=63)이라 둘 다 병기."
     ],
-    "share": "[이원영 스토리 (프리덤 OSR)]\n이원영 수석 다이아몬드 · 전) 대학교수\n팀세팅으로 다이아몬드\n한 아파트 단지에서 6레그 후원\n2014-03 프리덤 OSR(세종대 대양홀)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_lkZaQ0c7_4c24ae1ab97cd809ce0e8b036398bceb4dd7d1ac.mp3",
+    "share": "[이원영 스토리 (프리덤 OSR)]\n이원영 수석 다이아몬드\n- 전) 대학교수\n- 팀세팅으로 다이아몬드\n- 한 아파트 단지에서 6레그 후원\n- 2014-03 프리덤 OSR(세종대 대양홀)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_lkZaQ0c7_4c24ae1ab97cd809ce0e8b036398bceb4dd7d1ac.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A22] 이원영 스토리 (프리덤 OSR)",
     "background": "이원영 수석 다이아몬드 · 전) 대학교수 · 팀세팅으로 다이아몬드 · 한 아파트 단지에서 6레그 후원 · 2014-03 프리덤 OSR(세종대 대양홀)",
@@ -896,7 +896,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR — 방중하 스토리."
     ],
-    "share": "[방중하 스토리 (프리덤 OSR)]\n방중하 수석 다이아몬드 · 20대 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_RkBbS9af_3d2abbde98b29516048713d31be051b23033a62b.mp3",
+    "share": "[방중하 스토리 (프리덤 OSR)]\n방중하 수석 다이아몬드\n- 20대 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_RkBbS9af_3d2abbde98b29516048713d31be051b23033a62b.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A23] 방중하 스토리 (프리덤 OSR)",
     "background": "방중하 수석 다이아몬드(당시 EDC 표기) · 20대 다이아몬드 · 프리덤 OSR",
@@ -929,7 +929,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘희망 그리고 가족’ — 이준호 프리덤 OSR."
     ],
-    "share": "[이준호 '희망 그리고 가족' (OSR)]\n이준호 FC · 위너스그룹 · 뉴 파운더스 크라운 성취\n심화영 CROWN과 부부 리더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Ehmpvfet_08ea5130da03c94a5928e23815e1b76322c9ce4c.mp3",
+    "share": "[이준호 '희망 그리고 가족' (OSR)]\n이준호 FC\n- 위너스그룹\n- 뉴 파운더스 크라운 성취\n- 심화영 CROWN과 부부 리더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Ehmpvfet_08ea5130da03c94a5928e23815e1b76322c9ce4c.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A24] 이준호 '희망 그리고 가족' (OSR)",
     "background": "이준호 FC · 위너스그룹 · 뉴 파운더스 크라운 성취 · 심화영 CROWN과 부부 리더",
@@ -962,7 +962,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘성공적인 홈미팅 요령’ — 이정윤 N&B."
     ],
-    "share": "[이정윤 N&B 성공적인 홈미팅 요령]\n이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무\nIowa 미국 유학\n김남득 T.DIA와 트리플 다이아몬드(북미 지역)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_jAaGZ0mp_04af55d3ff9351b8a2b58e1c3296f2383d0d97a0.mp3",
+    "share": "[이정윤 N&B 성공적인 홈미팅 요령]\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 김남득 T.DIA와 트리플 다이아몬드(북미 지역)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_jAaGZ0mp_04af55d3ff9351b8a2b58e1c3296f2383d0d97a0.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A25] 이정윤 N&B 성공적인 홈미팅 요령",
     "background": "이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 김남득 T.DIA와 트리플 다이아몬드(북미 지역)",
@@ -995,7 +995,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 U35 — 김민기 스토리."
     ],
-    "share": "[김민기 스토리 (프리덤 U35)]\n김민기 트리플 다이아몬드 · 20대 다이아몬드\n연세대 경영학과 · 전) LG전자 · 자녀 셋\n권수미 T.DIA와 부부\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Q5MEabqw_cea6c72768c84804d1854e17163c7c7103587df3.mp3",
+    "share": "[김민기 스토리 (프리덤 U35)]\n김민기 트리플 다이아몬드\n- 20대 다이아몬드\n- 연세대 경영학과\n- 전) LG전자\n- 자녀 셋\n- 권수미 T.DIA와 부부\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_Q5MEabqw_cea6c72768c84804d1854e17163c7c7103587df3.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A26] 김민기 스토리 (프리덤 U35)",
     "background": "김민기 트리플 다이아몬드 · 20대 다이아몬드 · 연세대 경영학과 · 전) LG전자 · 자녀 셋 · 권수미 T.DIA와 부부",
@@ -1028,7 +1028,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘꾸준히만 하면 성공하는 사업’ — 조제천 프리덤 OSR."
     ],
-    "share": "[조제천 - 꾸준히만 하면 성공하는 사업 (프리덤 OSR)]\n조제천 D.DIA\n2012-02 프리덤 OSR W.DIA 게스트(백범기념관)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_VoTer0kt_bdec265f00806127ca4aaaf99fbba71a63ddc42e.mp3",
+    "share": "[조제천 - 꾸준히만 하면 성공하는 사업 (프리덤 OSR)]\n조제천 D.DIA\n- 2012-02 프리덤 OSR W.DIA 게스트(백범기념관)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_VoTer0kt_bdec265f00806127ca4aaaf99fbba71a63ddc42e.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A27] 조제천 - 꾸준히만 하면 성공하는 사업 (프리덤 OSR)",
     "background": "조제천 D.DIA · 2012-02 프리덤 OSR W.DIA 게스트(백범기념관) · 꾸준히만 하면 성공하는 사업",
@@ -1061,7 +1061,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘스펙이 아니라 스토리다’ — 이상훈 강연."
     ],
-    "share": "[이상훈 - 스펙이 아니라 스토리다]\n이상훈 더블 다이아몬드 · 36세 Amway 시작\n전) 증권회사 차장 · 스펙보다 스토리\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_09CSwXGI_3b0401285564d3cf4b6362e0e6aadae95a09aacd.mp3",
+    "share": "[이상훈 - 스펙이 아니라 스토리다]\n이상훈 더블 다이아몬드\n- 36세 Amway 시작\n- 전) 증권회사 차장\n- 스펙보다 스토리\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_09CSwXGI_3b0401285564d3cf4b6362e0e6aadae95a09aacd.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A28] 이상훈 - 스펙이 아니라 스토리다",
     "background": "이상훈 더블 다이아몬드 · 36세 Amway 시작 · 전) 증권회사 차장 · 스펙보다 스토리",
@@ -1094,7 +1094,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘나의 시대’ — 이정민 강연."
     ],
-    "share": "[이정민 - 나의 시대]\n이정민 파운더스 더블다이아몬드 · 시드니대 졸업\n결혼 7년차 암웨이 시작\n8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_ydY38UuJ_0e7fd041d60dc422fb234063c0a1e6c77b34f46b.mp3",
+    "share": "[이정민 - 나의 시대]\n이정민 파운더스 더블다이아몬드\n- 시드니대 졸업\n- 결혼 7년차 암웨이 시작\n- 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_ydY38UuJ_0e7fd041d60dc422fb234063c0a1e6c77b34f46b.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A29] 이정민 - 나의 시대",
     "background": "이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)",
@@ -1127,7 +1127,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2018.07.07 세종대 OSR — 김형욱 Story."
     ],
-    "share": "[김형욱 Story (OSR)]\n김형욱 파운더스 수석 다이아몬드 · 전) 은행원\n30세에 Amway 시작\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_XHMt6ebl_dc8dc9ee7e4d141b76f2f790d5e21a185da49b89.mp3",
+    "share": "[김형욱 Story (OSR)]\n김형욱 파운더스 수석 다이아몬드\n- 전) 은행원\n- 30세에 Amway 시작\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_XHMt6ebl_dc8dc9ee7e4d141b76f2f790d5e21a185da49b89.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A30] 김형욱 Story (OSR)",
     "background": "김형욱 파운더스 수석 다이아몬드(유튜브 'F.EDC 김형욱' 표기) · 전) 은행원 · 30세에 Amway 시작",
@@ -1160,7 +1160,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2019.04.06 OSR — 김동욱 Story."
     ],
-    "share": "[김동욱 Story (OSR)]\n김동욱 파운더스 수석 다이아몬드 · 한양대 공대\n전) 대우자동차 연구원\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_gCP0NLzi_2660c33754ab8b7681b0eccff94a72aaa6c1d088.mp3",
+    "share": "[김동욱 Story (OSR)]\n김동욱 파운더스 수석 다이아몬드\n- 한양대 공대\n- 전) 대우자동차 연구원\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_gCP0NLzi_2660c33754ab8b7681b0eccff94a72aaa6c1d088.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A31] 김동욱 Story (OSR)",
     "background": "김동욱 파운더스 수석 다이아몬드 · 한양대 공대 · 전) 대우자동차 연구원",
@@ -1189,7 +1189,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "브론즈스쿨 1회차 (2022-01-07) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘박은영 F.E.DIA’."
     ],
-    "share": "[브론즈스쿨 1 (20220107)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n프리덤그룹 브론즈스쿨 1기 1회차 · 박은영 F.E.DIA\n\nhttps://youtu.be/sloGxwJQVoc",
+    "share": "[브론즈스쿨 1 (20220107)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 프리덤그룹 브론즈스쿨 1기 1회차 · 박은영 F.E.DIA\n\nhttps://youtu.be/sloGxwJQVoc",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A32] 브론즈스쿨 1 (20220107)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 프리덤그룹 브론즈스쿨 2022년 1기 (회차별 강사·진행은 게시글 본문 메모 참조)",
@@ -1218,7 +1218,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "브론즈스쿨 2회차 (2022-01-14) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘정경아 DIA’."
     ],
-    "share": "[브론즈스쿨 2 (20220114)]\n정경아 다이아몬드 · 전) KBS 아나운서\n전) 아모레퍼시픽 외 화장품 마케터\n전) 마케팅 회사 운영 CEO\n박정호 다이아몬드와 부부\n프리덤그룹 브론즈스쿨 1기 2회차 · 정경아 DIA\n\nhttps://youtu.be/BAv9yLy9_NY",
+    "share": "[브론즈스쿨 2 (20220114)]\n정경아 다이아몬드\n- 전) KBS 아나운서\n- 전) 아모레퍼시픽 외 화장품 마케터\n- 전) 마케팅 회사 운영 CEO\n- 박정호 다이아몬드와 부부\n- 프리덤그룹 브론즈스쿨 1기 2회차 · 정경아 DIA\n\nhttps://youtu.be/BAv9yLy9_NY",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A33] 브론즈스쿨 2 (20220114)",
     "background": "정경아 다이아몬드(2018 프리덤 STP 당시 Q.EMR 표기) · 전) KBS 아나운서 · 전) 아모레퍼시픽 외 화장품 마케터 · 전) 마케팅 회사 운영 CEO · 박정호 다이아몬드와 부부",
@@ -1305,7 +1305,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "브론즈스쿨 5회차 (2022-02-04) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘김정인 DIAMOND’."
     ],
-    "share": "[브론즈스쿨 5 (20220224)]\n김정인 다이아몬드 · 전) 외국계 기업\n20대 Amway 사업 시작, 30대 다이아몬드\n프리덤그룹 브론즈스쿨 1기 5회차 · 김정인 DIAMOND\n\nhttps://youtu.be/-ZPv3L5hrjc",
+    "share": "[브론즈스쿨 5 (20220224)]\n김정인 다이아몬드\n- 전) 외국계 기업\n- 20대 Amway 사업 시작, 30대 다이아몬드\n- 프리덤그룹 브론즈스쿨 1기 5회차 · 김정인 DIAMOND\n\nhttps://youtu.be/-ZPv3L5hrjc",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A36] 브론즈스쿨 5 (20220224)",
     "background": "김정인 다이아몬드 · 전) 외국계 기업 · 20대 Amway 사업 시작, 30대 다이아몬드 · 2022 브론즈스쿨 1기",
@@ -1334,7 +1334,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "브론즈스쿨 6회차 (게시글 20220212·영상 제목 20220211) — 프리덤그룹 브론즈스쿨 과정. 게시글 본문 메모: ‘진행: 윤주리 D.DIA, 김유진, 신하늬’."
     ],
-    "share": "[브론즈스쿨 6]\n신하늬 Founders Emerald · 81년생\n연세대학교 · 전) 현대카드 리스크 관리\n현재 암웨이 전업 · 아버지 신창현 국회의원\n프리덤그룹 브론즈스쿨 1기 6회차 · 진행 윤주리 D.DIA, 김유진, 신하늬\n\nhttps://youtu.be/Ft921zu-D-k",
+    "share": "[브론즈스쿨 6]\n신하늬 Founders Emerald\n- 81년생\n- 연세대학교\n- 전) 현대카드 리스크 관리\n- 현재 암웨이 전업\n- 아버지 신창현 국회의원\n- 프리덤그룹 브론즈스쿨 1기 6회차\n- 진행 윤주리 D.DIA, 김유진, 신하늬\n\nhttps://youtu.be/Ft921zu-D-k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A37] 브론즈스쿨 6",
     "background": "신하늬 Founders Emerald · 81년생 · 연세대학교 · 전) 현대카드 리스크 관리 · 현재 암웨이 전업 · 아버지 신창현 국회의원",
@@ -1516,7 +1516,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2023년 7월 OSR 게스트 — 류지민 EDC."
     ],
-    "share": "[류지민 EDC (23년 7월 OSR)]\n류지민 수석 다이아몬드 · 만 19세 사업 시작\n20대 최연소 다이아몬드\n아버지 류인익 FCA(IBM)\n\nhttps://youtu.be/_kUOkTdJsxU",
+    "share": "[류지민 EDC (23년 7월 OSR)]\n류지민 수석 다이아몬드\n- 만 19세 사업 시작\n- 20대 최연소 다이아몬드\n- 아버지 류인익 FCA(IBM)\n\nhttps://youtu.be/_kUOkTdJsxU",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A43] 류지민 EDC (23년 7월 OSR)",
     "background": "류지민 수석 다이아몬드 · 만 19세 사업 시작 · 20대 최연소 다이아몬드(카톡 표기) · 아버지 류인익 FCA(IBM)",
@@ -1545,7 +1545,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2025년 3월 스프링랠리 — 김동영 DIA."
     ],
-    "share": "[김동영 DIA (2025년 3월 스프링랠리)]\n김동영 U35 다이아몬드 · 26세 Amway 시작\n28세 Founders Platinum\n29세 Emerald · 33세 Diamond\n미국 UC San Diego 졸업 · 미국 10년 유학\n2세 다이아몬드\n\nhttps://youtu.be/d05cMwX4Hro",
+    "share": "[김동영 DIA (2025년 3월 스프링랠리)]\n김동영 U35 다이아몬드\n- 26세 Amway 시작\n- 28세 Founders Platinum\n- 29세 Emerald\n- 33세 Diamond\n- 미국 UC San Diego 졸업\n- 미국 10년 유학\n- 2세 다이아몬드\n\nhttps://youtu.be/d05cMwX4Hro",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A44] 김동영 DIA (2025년 3월 스프링랠리)",
     "background": "김동영 U35 다이아몬드 · 26세 Amway 시작 · 28세 Founders Platinum · 29세 Emerald · 33세 Diamond · 미국 UC San Diego 졸업 · 미국 10년 유학 · 2세 다이아몬드",
@@ -1632,7 +1632,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2025-10-13 서초 — [Academy] A회사 한규주 DDIA."
     ],
-    "share": "[Academy] A회사 한규주 DDIA 20251013 서초\n한규주 파운더스 더블 다이아몬드\n총신 신학대학교 졸업 · 전) 사모\n남편 김성학 목사\n2026-08 New F.D.DIA 인정식\n\nhttps://youtu.be/m2Ya2DnZU1I",
+    "share": "[Academy] A회사 한규주 DDIA 20251013 서초\n한규주 파운더스 더블 다이아몬드\n- 총신 신학대학교 졸업\n- 전) 사모\n- 남편 김성학 목사\n- 2026-08 New F.D.DIA 인정식\n\nhttps://youtu.be/m2Ya2DnZU1I",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A47] [Academy] A회사 한규주 DDIA 20251013 서초",
     "background": "한규주 파운더스 더블 다이아몬드 · 총신 신학대학교 졸업 · 전) 사모 · 남편 김성학 목사 · 2026-08 New F.D.DIA 인정식",
@@ -1661,7 +1661,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2025-10-13 분당 — [Academy] A제품기술력 박은영 FEDIA."
     ],
-    "share": "[Academy] A제품기술력 박은영 FEDIA 20251013 분당\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/TCa6sgvOYf4",
+    "share": "[Academy] A제품기술력 박은영 FEDIA 20251013 분당\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/TCa6sgvOYf4",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A48] [Academy] A제품기술력 박은영 FEDIA 20251013 분당",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA",
@@ -1719,7 +1719,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2022년 2월 OSR — 장희선 DIA."
     ],
-    "share": "[장희선 DIA (22년 2월 OSR)]\n고려대 사범대 졸업 · 전) 중학교 교사\n《컴패셔닛 캐피탈리즘》을 읽고 비즈니스 선택\n\nhttps://youtu.be/m-DsuVS0Z50",
+    "share": "[장희선 DIA (22년 2월 OSR)]\n장희선 DIA\n- 고려대 사범대 졸업\n- 전) 중학교 교사\n- 《컴패셔닛 캐피탈리즘》을 읽고 비즈니스 선택\n\nhttps://youtu.be/m-DsuVS0Z50",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A50] 장희선 DIA (22년 2월 OSR)",
     "background": "장희선 DIA · 고려대 사범대 졸업 · 전) 중학교 교사 · 《컴패셔닛 캐피탈리즘》을 읽고 비즈니스 선택",
@@ -1748,7 +1748,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2022년 7월 OSR — 손혜진 DIA."
     ],
-    "share": "[손혜진 DIA (2022년 7월 OSR)]\n2년 10개월 만의 다이아몬드 · 숙명여대 법대\n전) SK가스 · 남편 SK가스 직장인 · 위너스그룹\n\nhttps://youtu.be/JS2xhZ5NI5U",
+    "share": "[손혜진 DIA (2022년 7월 OSR)]\n손혜진 DIA\n- 2년 10개월 만의 다이아몬드\n- 숙명여대 법대\n- 전) SK가스\n- 남편 SK가스 직장인\n- 위너스그룹\n\nhttps://youtu.be/JS2xhZ5NI5U",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A51] 손혜진 DIA (2022년 7월 OSR)",
     "background": "손혜진 DIA · 2년 10개월 만의 다이아몬드 · 숙명여대 법대 · 전) SK가스 · 남편 SK가스 직장인 · 위너스그룹",
@@ -1781,7 +1781,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2018.11.03 세종대 OSR — 김종수 Story."
     ],
-    "share": "[김종수 Story (OSR 2018.11.03 세종대)]\n김종수 FCA · 전) 남양유업 임원\n홍진희 FCA · 위너스그룹\n홍인희 FCA의 언니 · 크라운 앰버서더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_x9rWMGwN_72b2ef966f4923c6466a1aec9daecdfd570ab91d.mp3",
+    "share": "[김종수 Story (OSR 2018.11.03 세종대)]\n김종수 FCA\n- 전) 남양유업 임원\n\n홍진희 FCA\n- 위너스그룹\n- 홍인희 FCA의 언니\n- 크라운 앰버서더\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_x9rWMGwN_72b2ef966f4923c6466a1aec9daecdfd570ab91d.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A52] 김종수 Story (OSR 2018.11.03 세종대)",
     "background": "김종수 FCA · 전) 남양유업 임원 / 홍진희 FCA · 위너스그룹 · 홍인희 FCA의 언니 · 크라운 앰버서더",
@@ -1814,7 +1814,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR — 최원호 스토리 (2014.07.12 게시; 2017.10 ‘최원호 T.Dia 양평 이글 세미나’도 있음)."
     ],
-    "share": "[최원호 스토리 (프리덤 OSR)]\n최원호 T.DIA · 중국암웨이 31년차\n중국 조선족 · 파운더스 카운슬멤버 2조 중국 배출\n1년 2억이 넘는 연봉\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3",
+    "share": "[최원호 스토리 (프리덤 OSR)]\n최원호 T.DIA\n- 중국암웨이 31년차\n- 중국 조선족\n- 파운더스 카운슬멤버 2조 중국 배출\n- 1년 2억이 넘는 연봉\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_eE8jNftT_39dfa45b1a40aa78a721d878f38c7aa07e70d2cf.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A53] 최원호 스토리 (프리덤 OSR)",
     "background": "최원호 T.DIA · 중국암웨이 31년차 · 중국 조선족 · 파운더스 카운슬멤버 2조 중국 배출 · 1년 2억이 넘는 연봉(카톡 표기)",
@@ -1847,7 +1847,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2017년 8월 프리덤 OSR — 오경아 Story."
     ],
-    "share": "[오경아 Story (프리덤 OSR)]\n오경아 EDC · 전) 헤드헌터\n2017년 8월 프리덤 패밀리 OSR 게스트\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_soU2dpxg_23301d0e059890ca1c101c132123f9e77610a094.mp3",
+    "share": "[오경아 Story (프리덤 OSR)]\n오경아 EDC\n- 전) 헤드헌터\n- 2017년 8월 프리덤 패밀리 OSR 게스트\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_soU2dpxg_23301d0e059890ca1c101c132123f9e77610a094.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A54] 오경아 Story (프리덤 OSR)",
     "background": "오경아 EDC(유튜브 제목 'Double Diamond' 표기) · 전) 헤드헌터 · 2017년 8월 프리덤 패밀리 OSR 게스트",
@@ -1909,7 +1909,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "‘소통’ — 김창옥 교수 특강."
     ],
-    "share": "[ETC] 소통 김창옥 교수\n소통 강연 · 2017-01 OSR 게스트\n일산킨텍스 그랜드볼룸\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_VoBUNKFQ_f6333759dec4726939f811f8ecfc2e285afe1c03.mp3",
+    "share": "[ETC] 소통 김창옥 교수\n김창옥 교수\n- 소통 강연\n- 2017-01 OSR 게스트\n- 일산킨텍스 그랜드볼룸\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_VoBUNKFQ_f6333759dec4726939f811f8ecfc2e285afe1c03.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A56] [ETC] 소통 김창옥 교수",
     "background": "김창옥 교수 · 소통 강연 · 2017-01 OSR 게스트(일산킨텍스 그랜드볼룸)",
@@ -1971,7 +1971,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2023년 6월 OSR — 권수미 T.DIA."
     ],
-    "share": "[권수미 T.DIA (23년 6월 OSR)]\n권수미 트리플 다이아몬드 · 기자 출신\n철인 삼종 경기 · 김민기 T.DIA의 아내\n\nhttps://youtu.be/aoN8P-GX_oE",
+    "share": "[권수미 T.DIA (23년 6월 OSR)]\n권수미 트리플 다이아몬드\n- 기자 출신\n- 철인 삼종 경기\n- 김민기 T.DIA의 아내\n\nhttps://youtu.be/aoN8P-GX_oE",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A58] 권수미 T.DIA (23년 6월 OSR)",
     "background": "권수미 트리플 다이아몬드 · 기자 출신 · 철인 삼종 경기 · 김민기 T.DIA의 아내",
@@ -2087,7 +2087,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2025년 6월 OSR — 춤추는 백설공주 김미정 TDIA."
     ],
-    "share": "[춤추는 백설공주 김미정 TDIA 2025년 6월 OSR]\n김미정 T.DIA · 별칭 '춤추는 백설공주'\n\nhttps://youtu.be/zTxl3IBf7a0",
+    "share": "[춤추는 백설공주 김미정 TDIA 2025년 6월 OSR]\n김미정 T.DIA\n- 별칭 '춤추는 백설공주'\n\nhttps://youtu.be/zTxl3IBf7a0",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A62] 춤추는 백설공주 김미정 TDIA 2025년 6월 OSR",
     "background": "김미정 T.DIA · 별칭 '춤추는 백설공주'",
@@ -2116,7 +2116,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2026년 2월 OSR — 김우종 홍인희 FCA Wrap up."
     ],
-    "share": "[김우종 홍인희 FCA Wrap up 2026년 2월 OSR]\n김우종 FCA · 연세대 경영학 · 뉴욕 주립대 MBA\n전) 메리츠 증권 기업분석 팀장 · 4년 반 만의 다이아몬드\n홍인희 FCA · 숙명여대 공예과\n아들 셋 주부로 FCA까지 · 프리덤그룹 탑리더\n\nhttps://youtu.be/XzOiLuHwYHs",
+    "share": "[김우종 홍인희 FCA Wrap up 2026년 2월 OSR]\n김우종 FCA\n- 연세대 경영학\n- 뉴욕 주립대 MBA\n- 전) 메리츠 증권 기업분석 팀장\n- 4년 반 만의 다이아몬드\n\n홍인희 FCA\n- 숙명여대 공예과\n- 아들 셋 주부로 FCA까지\n- 프리덤그룹 탑리더\n\nhttps://youtu.be/XzOiLuHwYHs",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A63] 김우종 홍인희 FCA Wrap up 2026년 2월 OSR",
     "background": "김우종 FCA · 연세대 경영학 · 뉴욕 주립대 MBA · 전) 메리츠 증권 기업분석 팀장 · 4년 반 만의 다이아몬드 / 홍인희 FCA · 숙명여대 공예과 · 아들 셋 주부로 FCA까지 · 프리덤그룹 탑리더",
@@ -2145,7 +2145,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021년 3월 프리덤 OSR Special Guest — 오영옥 FCA Story."
     ],
-    "share": "[오영옥 FCA (21년 3월 OSR)]\n김일두 FCA와 부부 · 월드와이드 그룹 최상위 스폰서\n월드와이드 드림 빌더스 코리아 초대 멤버\n김우종&홍인희 FCA의 스폰서 · 80대 현역\n\nhttps://youtu.be/dyES27PDtMY",
+    "share": "[오영옥 FCA (21년 3월 OSR)]\n오영옥 FCA\n- 김일두 FCA와 부부\n- 월드와이드 그룹 최상위 스폰서\n- 월드와이드 드림 빌더스 코리아 초대 멤버\n- 김우종&홍인희 FCA의 스폰서\n- 80대 현역\n\nhttps://youtu.be/dyES27PDtMY",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A64] 오영옥 FCA (21년 3월 OSR)",
     "background": "오영옥 FCA · 김일두 FCA와 부부 · 월드와이드 그룹 최상위 스폰서 · 월드와이드 드림 빌더스 코리아 초대 멤버 · 김우종&홍인희 FCA의 스폰서 · 80대 현역",
@@ -2174,7 +2174,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 아카데미 1 — AMWAY STORY (이정민 D.DIA)."
     ],
-    "share": "[프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA]\n이정민 파운더스 더블다이아몬드 · 시드니대 졸업\n결혼 7년차 암웨이 시작\n8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n\nhttps://youtu.be/viPDiQlprqk",
+    "share": "[프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA]\n이정민 파운더스 더블다이아몬드\n- 시드니대 졸업\n- 결혼 7년차 암웨이 시작\n- 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n\nhttps://youtu.be/viPDiQlprqk",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A65] 프리덤 아카데미-1 AMWAY STORY 이정민 D.DIA",
     "background": "이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)",
@@ -2203,7 +2203,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 아카데미 2 — BRAND STORY (한규주 D.DIA)."
     ],
-    "share": "[프리덤 아카데미-2 BRAND STORY 한규주 D.DIA]\n한규주 파운더스 더블 다이아몬드\n총신 신학대학교 졸업 · 전) 사모\n남편 김성학 목사\n\nhttps://youtu.be/wFs6rVudIwQ",
+    "share": "[프리덤 아카데미-2 BRAND STORY 한규주 D.DIA]\n한규주 파운더스 더블 다이아몬드\n- 총신 신학대학교 졸업\n- 전) 사모\n- 남편 김성학 목사\n\nhttps://youtu.be/wFs6rVudIwQ",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A66] 프리덤 아카데미-2 BRAND STORY 한규주 D.DIA",
     "background": "한규주 파운더스 더블 다이아몬드 · 총신 신학대학교 졸업 · 전) 사모 · 남편 김성학 목사",
@@ -2290,7 +2290,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 1 (2025-09-01 분당) — N&B 커리큘럼 1주차 ‘사업시작하기’."
     ],
-    "share": "[임지선 기초 N&B 1 (25년 9월)]\n임지선 New DIA\nN&B 커리큘럼 1주차 · 사업시작하기 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
+    "share": "[임지선 기초 N&B 1 (25년 9월)]\n임지선 New DIA\n- N&B 커리큘럼 1주차 · 사업시작하기 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A69] 임지선 기초 N&B 1 (25년 9월)",
     "background": "임지선 New DIA",
@@ -2319,7 +2319,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 2 (2025-09-01 분당) — N&B 커리큘럼 2주차 ‘꿈 가꾸기’."
     ],
-    "share": "[임지선 기초 N&B 2 (25년 9월)]\n임지선 New DIA\nN&B 커리큘럼 2주차 · 꿈 가꾸기 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
+    "share": "[임지선 기초 N&B 2 (25년 9월)]\n임지선 New DIA\n- N&B 커리큘럼 2주차 · 꿈 가꾸기 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A70] 임지선 기초 N&B 2 (25년 9월)",
     "background": "임지선 New DIA",
@@ -2348,7 +2348,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 3 (2025-09-01 분당) — N&B 커리큘럼 3주차 ‘목표세우기’."
     ],
-    "share": "[임지선 기초 N&B 3 (25년 9월)]\n임지선 New DIA\nN&B 커리큘럼 3주차 · 목표세우기 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
+    "share": "[임지선 기초 N&B 3 (25년 9월)]\n임지선 New DIA\n- N&B 커리큘럼 3주차 · 목표세우기 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A71] 임지선 기초 N&B 3 (25년 9월)",
     "background": "임지선 New DIA",
@@ -2377,7 +2377,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 4 (2025-09-01 분당) — N&B 커리큘럼 4주차 ‘명단작성’."
     ],
-    "share": "[임지선 기초 N&B 4 (25년 9월)]\n임지선 New DIA\nN&B 커리큘럼 4주차 · 명단작성 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
+    "share": "[임지선 기초 N&B 4 (25년 9월)]\n임지선 New DIA\n- N&B 커리큘럼 4주차 · 명단작성 (2025-09-01 분당)\n\nhttps://youtu.be/PN2V4f5aI9k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A72] 임지선 기초 N&B 4 (25년 9월)",
     "background": "임지선 New DIA",
@@ -2406,7 +2406,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 5 (2025-09-01 서초) — N&B 커리큘럼 5주차 ‘만남과 초대’."
     ],
-    "share": "[주옥 기초 N&B 5 (25년 9월)]\n주옥 New DIA\nN&B 커리큘럼 5주차 · 만남과 초대 (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
+    "share": "[주옥 기초 N&B 5 (25년 9월)]\n주옥 New DIA\n- N&B 커리큘럼 5주차 · 만남과 초대 (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A73] 주옥 기초 N&B 5 (25년 9월)",
     "background": "주옥 New DIA",
@@ -2435,7 +2435,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 6 (2025-09-01 서초) — N&B 커리큘럼 6주차 ‘SOP&장스오 사업설명’."
     ],
-    "share": "[주옥 기초 N&B 6 (25년 9월)]\n주옥 New DIA\nN&B 커리큘럼 6주차 · SOP&장스오 사업설명 (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
+    "share": "[주옥 기초 N&B 6 (25년 9월)]\n주옥 New DIA\n- N&B 커리큘럼 6주차 · SOP&장스오 사업설명 (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A74] 주옥 기초 N&B 6 (25년 9월)",
     "background": "주옥 New DIA",
@@ -2464,7 +2464,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 7 (2025-09-01 서초) — N&B 커리큘럼 7주차 ‘F/U&F/T’."
     ],
-    "share": "[주옥 기초 N&B 7 (25년 9월)]\n주옥 New DIA\nN&B 커리큘럼 7주차 · F/U&F/T (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
+    "share": "[주옥 기초 N&B 7 (25년 9월)]\n주옥 New DIA\n- N&B 커리큘럼 7주차 · F/U&F/T (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A75] 주옥 기초 N&B 7 (25년 9월)",
     "background": "주옥 New DIA",
@@ -2493,7 +2493,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 8 (2025-09-01 서초) — N&B 커리큘럼 8주차 ‘사업키우기&홈미팅’."
     ],
-    "share": "[주옥 기초 N&B 8 (25년 9월)]\n주옥 New DIA\nN&B 커리큘럼 8주차 · 사업키우기&홈미팅 (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
+    "share": "[주옥 기초 N&B 8 (25년 9월)]\n주옥 New DIA\n- N&B 커리큘럼 8주차 · 사업키우기&홈미팅 (2025-09-01 서초)\n\nhttps://youtu.be/xtyRXwFp1q8",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A76] 주옥 기초 N&B 8 (25년 9월)",
     "background": "주옥 New DIA",
@@ -2522,7 +2522,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 9 (2025-09, 분당) — N&B 커리큘럼 9주차 ‘시스템과 보조자료’."
     ],
-    "share": "[유재화 기초 N&B 9 (25년 9월)]\n유재화 New DIA\nN&B 커리큘럼 9주차 · 시스템과 보조자료 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
+    "share": "[유재화 기초 N&B 9 (25년 9월)]\n유재화 New DIA\n- N&B 커리큘럼 9주차 · 시스템과 보조자료 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A77] 유재화 기초 N&B 9 (25년 9월)",
     "background": "유재화 New DIA",
@@ -2551,7 +2551,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 10 (2025-09, 분당) — N&B 커리큘럼 10주차 ‘네트워크의 균형’."
     ],
-    "share": "[유재화 기초 N&B 10 (25년 9월)]\n유재화 New DIA\nN&B 커리큘럼 10주차 · 네트워크의 균형 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
+    "share": "[유재화 기초 N&B 10 (25년 9월)]\n유재화 New DIA\n- N&B 커리큘럼 10주차 · 네트워크의 균형 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A78] 유재화 기초 N&B 10 (25년 9월)",
     "background": "유재화 New DIA",
@@ -2580,7 +2580,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 11 (2025-09, 분당) — N&B 커리큘럼 11주차 ‘의사소통방법’."
     ],
-    "share": "[유재화 기초 N&B 11 (25년 9월)]\n유재화 New DIA\nN&B 커리큘럼 11주차 · 의사소통방법 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
+    "share": "[유재화 기초 N&B 11 (25년 9월)]\n유재화 New DIA\n- N&B 커리큘럼 11주차 · 의사소통방법 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A79] 유재화 기초 N&B 11 (25년 9월)",
     "background": "유재화 New DIA",
@@ -2609,7 +2609,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "기초 N&B 12 (2025-09, 분당) — N&B 커리큘럼 12주차 ‘자세와 자기이미지’."
     ],
-    "share": "[유재화 기초 N&B 12 (25년 9월)]\n유재화 New DIA\nN&B 커리큘럼 12주차 · 자세와 자기이미지 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
+    "share": "[유재화 기초 N&B 12 (25년 9월)]\n유재화 New DIA\n- N&B 커리큘럼 12주차 · 자세와 자기이미지 (2025-09 분당)\n\nhttps://youtu.be/VIC7SCEk0bA",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A80] 유재화 기초 N&B 12 (25년 9월)",
     "background": "유재화 New DIA",
@@ -2642,7 +2642,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2019년 11월 OSR — 이정민&하혜란 D.DIA."
     ],
-    "share": "[이정민&하혜란 (2019년 OSR)]\n이정민 파운더스 더블다이아몬드 · 시드니대 졸업\n결혼 7년차 암웨이 시작\n8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n하혜란(아버지: 검사)\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3",
+    "share": "[이정민&하혜란 (2019년 OSR)]\n이정민 파운더스 더블다이아몬드\n- 시드니대 졸업\n- 결혼 7년차 암웨이 시작\n- 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문)\n\n하혜란\n- 아버지: 검사\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_TWtzaNxA_59aa5b2318c6e9071f1943005c582c4bf5c381c4.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A81] 이정민&하혜란 (2019년 OSR)",
     "background": "이정민 파운더스 더블다이아몬드 · 시드니대 졸업 · 결혼 7년차 암웨이 시작 · 8번째 막내아들(상속세 국내 5위권 장자그룹·제철 가문) / 하혜란(아버지: 검사)",
@@ -2675,7 +2675,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "분당 2018 — 정경아 (프리덤 오디오 게시글 2018.01.12)."
     ],
-    "share": "[정경아 (분당 2018년)]\n정경아 다이아몬드 · 전) KBS 아나운서\n전) 아모레퍼시픽 외 화장품 마케터\n전) 마케팅 회사 운영 CEO\n박정호 다이아몬드와 부부\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_dymMS7Ab_6f1ea21629667b8e1e593a814fd7440af46fede6.mp3",
+    "share": "[정경아 (분당 2018년)]\n정경아 다이아몬드\n- 전) KBS 아나운서\n- 전) 아모레퍼시픽 외 화장품 마케터\n- 전) 마케팅 회사 운영 CEO\n- 박정호 다이아몬드와 부부\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_dymMS7Ab_6f1ea21629667b8e1e593a814fd7440af46fede6.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A82] 정경아 (분당 2018년)",
     "background": "정경아 다이아몬드 · 전) KBS 아나운서 · 전) 아모레퍼시픽 외 화장품 마케터 · 전) 마케팅 회사 운영 CEO · 박정호 다이아몬드와 부부(2018 프리덤 STP 당시 Q.EMR 표기)",
@@ -2714,7 +2714,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[랩업 박은영 FEDIA 20260928 뿌나 저녁]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/RCXdKC1shVM",
+    "share": "[랩업 박은영 FEDIA 20260928 뿌나 저녁]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/RCXdKC1shVM",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E01] 랩업 박은영 FEDIA 20260928 뿌나 저녁",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-09-29 · 채널: 프리는덤",
@@ -2751,7 +2751,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[스페셜OM 박은영 FEDIA 20260922 서초B 오전]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/brKc-U_xSjw",
+    "share": "[스페셜OM 박은영 FEDIA 20260922 서초B 오전]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/brKc-U_xSjw",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E02] 스페셜OM 박은영 FEDIA 20260922 서초B 오전",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-09-23 · 채널: 프리는덤",
@@ -2788,7 +2788,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[V비전과가치 박은영 FEDIA 20260813 서초B 저녁]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/nw19nqIMATw",
+    "share": "[V비전과가치 박은영 FEDIA 20260813 서초B 저녁]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/nw19nqIMATw",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E03] V비전과가치 박은영 FEDIA 20260813 서초B 저녁",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-08-14 · 채널: 프리는덤",
@@ -2825,7 +2825,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 분당 Wrap up"
     ],
-    "share": "[Wrap up 박은영 FEDIA 20260808 핀별세미나 분당]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/MCUAJnX0N6M",
+    "share": "[Wrap up 박은영 FEDIA 20260808 핀별세미나 분당]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/MCUAJnX0N6M",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E04] Wrap up 박은영 FEDIA 20260808 핀별세미나 분당",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-08-10 · 채널: 프리는덤",
@@ -2862,7 +2862,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "강연 주제: 마이웰니스랩(50) 박은영 F.E.DIA '빨간 신호등 솔루션 2' — 비즈니스 기회와 액션, 초기사업자 시스템 조인"
     ],
-    "share": "[N마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n‘빨간 신호등 솔루션 2’ — 비즈니스 기회와 액션, 초기사업자 시스템 조인\n\nhttps://youtu.be/QDNAcIDZLnc",
+    "share": "[N마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- ‘빨간 신호등 솔루션 2’ — 비즈니스 기회와 액션, 초기사업자 시스템 조인\n\nhttps://youtu.be/QDNAcIDZLnc",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E05] N마이웰니스랩 박은영 FEDIA 20251222 뿌나 오전",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-04-28 · 채널: 프리는덤",
@@ -2900,7 +2900,7 @@ const AUDIO_ITEMS = [
       "출연: 박은영&김원균&김상희&김윤희",
       "4인 합동 OSR 스피치 — 박은영·김원균 FEDIA, 김상희 DIA, 김윤희 (김가네 Amway 이야기)"
     ],
-    "share": "[김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR]\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드\n주부 · 남편 김원균(사업)\n4인 합동 OSR 스피치 — 박은영·김원균·김상희·김윤희\n\nhttps://youtu.be/mbM3zWGrusc",
+    "share": "[김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 4인 합동 OSR 스피치 — 박은영·김원균·김상희·김윤희\n\nhttps://youtu.be/mbM3zWGrusc",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E06] 김가네Amway이야기 박은영 김원균 FEDIA 김상희 DIA 김윤희 2026년 4월 OSR",
     "background": "박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·김원균·김상희·김윤희 · 2026-04-06 · 채널: 프리는덤",
@@ -2937,7 +2937,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[V비전과가치 박은영 FEDIA 20260303 서초B 오전]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/1u0oIwjNO5o",
+    "share": "[V비전과가치 박은영 FEDIA 20260303 서초B 오전]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/1u0oIwjNO5o",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E07] V비전과가치 박은영 FEDIA 20260303 서초B 오전",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-03-04 · 채널: 프리는덤",
@@ -2974,7 +2974,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[STP 박은영 FEDIA 20260210 서초 저녁]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/iQiOQDOrFbQ",
+    "share": "[STP 박은영 FEDIA 20260210 서초 저녁]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/iQiOQDOrFbQ",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E08] STP 박은영 FEDIA 20260210 서초 저녁",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2026-02-12 · 채널: 프리는덤",
@@ -3012,7 +3012,7 @@ const AUDIO_ITEMS = [
       "출연: 김원균&박은영",
       "부부 합동 OSR 스피치 — 김원균·박은영 FEDIA (다시 꿈꾸다)"
     ],
-    "share": "[다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR]\n김원균·박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)\n부부 합동 OSR 스피치 — 다시 꿈꾸다\n\nhttps://youtu.be/eLrdlAcmCu4",
+    "share": "[다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR]\n김원균·박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 부부 합동 OSR 스피치 — 다시 꿈꾸다\n\nhttps://youtu.be/eLrdlAcmCu4",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E09] 다시 꿈꾸다 김원균 박은영 FEDIA 2026년 2월 OSR",
     "background": "김원균·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA) · 2026-02-09 · 채널: 프리는덤",
@@ -3049,7 +3049,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[STP 박은영 FEDIA 20251204 서초 오전]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/F8VUkg29L3w",
+    "share": "[STP 박은영 FEDIA 20251204 서초 오전]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/F8VUkg29L3w",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E10] STP 박은영 FEDIA 20251204 서초 오전",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-12-08 · 채널: 프리덤그룹",
@@ -3086,7 +3086,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[STP 박은영 FEDIA 20250924 분당 오전]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/g1TqbiiQW8s",
+    "share": "[STP 박은영 FEDIA 20250924 분당 오전]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/g1TqbiiQW8s",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E11] STP 박은영 FEDIA 20250924 분당 오전",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-09-24 · 채널: 프리는덤",
@@ -3123,7 +3123,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 GOFPT 자세 (새마을연수원)"
     ],
-    "share": "[핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/xmFtXvyyeK4",
+    "share": "[핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/xmFtXvyyeK4",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E12] 핀별세미나 GOFPT 자세 박은영 FEDIA 20250707 새마을연수원",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDIA · 2025-07-15 · 채널: 프리는덤",
@@ -3160,7 +3160,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[비전과 가치 박은영 FEDC 20250326 분당 오전]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/7U3UkCQ6HFw",
+    "share": "[비전과 가치 박은영 FEDC 20250326 분당 오전]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/7U3UkCQ6HFw",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E13] 비전과 가치 박은영 FEDC 20250326 분당 오전",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 FEDC · 2025-03-27 · 채널: 프리덤그룹",
@@ -3197,7 +3197,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤그룹 video 게시글 YouTube 임베드 영상"
     ],
-    "share": "[STP&비가 박은영 F.E.DIA (202404)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/meaQTW5heuE",
+    "share": "[STP&비가 박은영 F.E.DIA (202404)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/meaQTW5heuE",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E14] STP&비가 박은영 F.E.DIA (202404)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 2024-04-09 · 채널: 프리덤그룹",
@@ -3234,7 +3234,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "스프링 랠리"
     ],
-    "share": "[우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://youtu.be/AisKorhue_M",
+    "share": "[우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://youtu.be/AisKorhue_M",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E15] 우리들의 삿포로 이야기 박은영 F.EDC (2024년 3월 스프링 랠리)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.EDC · 2024-03-25 · 채널: 프리는덤",
@@ -3272,7 +3272,7 @@ const AUDIO_ITEMS = [
       "출연: 김용식&박은영 외",
       "본문: \"드림나이트 퓨처셀프 (20231202) 김용식 D.DIA 박은영 F.E.DIA 외\" — 제목에 이름이 없어 본문검색(wr_subject||wr_content)으로 확인"
     ],
-    "share": "[드림나이트 퓨처셀프 (20231202)]\n김용식 D.DIA · 박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)\n출연: 김용식 D.DIA·박은영 F.E.DIA 외\n\nhttps://youtu.be/NvaOKWe3Z48",
+    "share": "[드림나이트 퓨처셀프 (20231202)]\n김용식 D.DIA · 박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 출연: 김용식 D.DIA·박은영 F.E.DIA 외\n\nhttps://youtu.be/NvaOKWe3Z48",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E16] 드림나이트 퓨처셀프 (20231202)",
     "background": "김용식 D.DIA·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA) 외 · 2023-12-04 · 채널: 프리덤그룹",
@@ -3310,7 +3310,7 @@ const AUDIO_ITEMS = [
       "출연: 조성림&박은영&이경희&이종연",
       "본문 강연자 4인: \"조성림, 박은영, 이경희, 이종연\" — 제목에 이름이 없어 본문검색으로 확인"
     ],
-    "share": "[우리들의 바디키 이야기 (2023년 10월 OSR)]\n조성림·박은영·이경희·이종연\n박은영: 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드\n주부 · 남편 김원균(사업)\n4인 합동 강연\n\nhttps://youtu.be/N8ZjT1sZ9uU",
+    "share": "[우리들의 바디키 이야기 (2023년 10월 OSR)]\n조성림·박은영·이경희·이종연\n\n박은영\n- 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 4인 합동 강연\n\nhttps://youtu.be/N8ZjT1sZ9uU",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E17] 우리들의 바디키 이야기 (2023년 10월 OSR)",
     "background": "조성림·박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업))·이경희·이종연 · 2023-10-09 · 채널: 프리덤그룹",
@@ -3348,7 +3348,7 @@ const AUDIO_ITEMS = [
       "출연: 박은영 외(핀별세미나 FPT방)",
       "핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 MP3(audio wr_id=398)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인"
     ],
-    "share": "[2021년 12월 5일 프리덤그룹핀별세미나 F PT방]\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드\n주부 · 남편 김원균(사업) · 세션 사회·랩업\n같은 세션 — How to 윤금복·설희아, 경험담 김보희·박현정·정혜미·전세영\n\nhttps://youtu.be/h1wv-C78Kx4",
+    "share": "[2021년 12월 5일 프리덤그룹핀별세미나 F PT방]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 세션 사회·랩업\n- 같은 세션 — How to 윤금복·설희아, 경험담 김보희·박현정·정혜미·전세영\n\nhttps://youtu.be/h1wv-C78Kx4",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E18] 2021년 12월 5일 프리덤그룹핀별세미나 F PT방",
     "background": "박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 사회·랩업) 외 · 2021-12-07 · 채널: 프리덤그룹",
@@ -3386,7 +3386,7 @@ const AUDIO_ITEMS = [
       "출연: 김원균&박은영 외 4쌍",
       "EDC HELLO TALK 1 — 5쌍 합동 OSR (제목에 이름이 없어 본문검색으로 확인)"
     ],
-    "share": "[EDC HELLO TALK 1 (2021년 3월 OSR)]\n김원균&박은영 · 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)\n5쌍 합동 OSR — 이창현&강지원 EDC, 이상기&윤선옥 EDC\n김성학&한규주 DDIA, 박영대&연은숙 F.EDC\n\nhttps://youtu.be/zIrJX8O8G0E",
+    "share": "[EDC HELLO TALK 1 (2021년 3월 OSR)]\n김원균&박은영\n- 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 5쌍 합동 OSR — 이창현&강지원 EDC, 이상기&윤선옥 EDC\n- 김성학&한규주 DDIA, 박영대&연은숙 F.EDC\n\nhttps://youtu.be/zIrJX8O8G0E",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E19] EDC HELLO TALK 1 (2021년 3월 OSR)",
     "background": "김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC) 외 — 이창현&강지원 EDC, 이상기&윤선옥 EDC, 김성학&한규주 DDIA, 박영대&연은숙 F.EDC · 2021-04-13 · 채널: 프리덤그룹",
@@ -3423,7 +3423,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "YouTube 영상 아님 — 게시글 첨부 MP4 직접 링크(234.3MB). 본문 제목 \"2017 다이아몬드 초청 - 아이와 함께하는 로마\". 비로그인 HTTP 200 video/mp4·Range 206 확인"
     ],
-    "share": "[2017 다이아몬드 초청 - 로마 (박은영)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n아이와 함께하는 로마\n\nhttps://freedomgroup.co.kr/data/file/video/2038813963_XHU04Fbf_2204afa02d6467eaae1cce51e6f07b772b0908b3.mp4",
+    "share": "[2017 다이아몬드 초청 - 로마 (박은영)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 아이와 함께하는 로마\n\nhttps://freedomgroup.co.kr/data/file/video/2038813963_XHU04Fbf_2204afa02d6467eaae1cce51e6f07b772b0908b3.mp4",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E20] 2017 다이아몬드 초청 - 로마 (박은영)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-03-06 · 234.3 MB",
@@ -3461,7 +3461,7 @@ const AUDIO_ITEMS = [
       "출연: 장혜진,박은영",
       "프리덤 해피니스 (강서ABC) — 장혜진·박은영 2인 강연"
     ],
-    "share": "[프리덤 해피니스 (강서ABC) 장혜진,박은영]\n장혜진 · 박은영 2인 강연\n박은영: 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드\n주부 · 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/3690661355_qYoF4C3O_028262b07e0ec5462387e8149b8a84e70b21732e.mp3",
+    "share": "[프리덤 해피니스 (강서ABC) 장혜진,박은영]\n장혜진 · 박은영 2인 강연\n\n박은영\n- 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/3690661355_qYoF4C3O_028262b07e0ec5462387e8149b8a84e70b21732e.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E21] 프리덤 해피니스 (강서ABC) 장혜진,박은영",
     "background": "장혜진, 박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2022-11-24 · 148.3 MB",
@@ -3499,7 +3499,7 @@ const AUDIO_ITEMS = [
       "출연: 박은영 외(핀별세미나 FPT방)",
       "핀별세미나 FPT방 세션 — 본문: 사회·랩업 박은영 F.E.DIA, How to 보석핀 윤금복 DIA·설희아 D.EAGLE, 경험담 김보희·박현정·정혜미·전세영 Q.EMR. 동일 세션 YouTube(video wr_id=218)도 존재 → 둘 다 수록. 제목에 이름이 없어 본문검색으로 확인"
     ],
-    "share": "[2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)]\n박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드\n주부 · 남편 김원균(사업) · 세션 사회·랩업\n같은 세션 — How to 윤금복·설희아, 경험담 김보희·박현정·정혜미·전세영\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_l8GAxvHL_8c9ca9536e5b393fae6e3b5857b71e9d4da05f47.mp3",
+    "share": "[2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 세션 사회·랩업\n- 같은 세션 — How to 윤금복·설희아, 경험담 김보희·박현정·정혜미·전세영\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_l8GAxvHL_8c9ca9536e5b393fae6e3b5857b71e9d4da05f47.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E22] 2021년 12월 5일 프리덤그룹 핀별세미나 (FPT방)",
     "background": "박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 F.E.DIA · 사회·랩업) 외 · 2021-12-05 · 91.8 MB",
@@ -3536,7 +3536,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "사업설명"
     ],
-    "share": "[사업설명 박은영EDC]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371925_bO3QBLvy_41da9eb81d0a72da811b5acdeefa2080005a24cb.mp3",
+    "share": "[사업설명 박은영EDC]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371925_bO3QBLvy_41da9eb81d0a72da811b5acdeefa2080005a24cb.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E23] 사업설명 박은영EDC",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC · 2020-03-10 · 30.7 MB",
@@ -3573,7 +3573,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 고EMR — 첨부파일 '고EMR_박은영랩업.mp3' (박은영 랩업)"
     ],
-    "share": "[핀별세미나 고EMR]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n박은영 랩업\n\nhttps://freedomgroup.co.kr/data/file/audio/1981878790_kjQPhANL_69201d96db033038183825eaf904da258809ebd6.mp3",
+    "share": "[핀별세미나 고EMR]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n- 박은영 랩업\n\nhttps://freedomgroup.co.kr/data/file/audio/1981878790_kjQPhANL_69201d96db033038183825eaf904da258809ebd6.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E24] 핀별세미나 고EMR",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2019-06-23 · 29.4 MB",
@@ -3610,7 +3610,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "고천천 세미나 서울"
     ],
-    "share": "[고천천 세미나 서울 박은영 EDC]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/3731206894_T8vWiKj6_e62fbc681d415154c1bb500bb158f14a12efd6f8.mp3",
+    "share": "[고천천 세미나 서울 박은영 EDC]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/3731206894_T8vWiKj6_e62fbc681d415154c1bb500bb158f14a12efd6f8.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E25] 고천천 세미나 서울 박은영 EDC",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 게시글 표기 EDC · 2017-09-15 · 16.1 MB",
@@ -3647,7 +3647,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OM 분당 2017-07"
     ],
-    "share": "[박은영 (프리덤 OM 분당 2017-07)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_DfC9r65i_4d7f06fd3815873345c0616544b02d85219317dc.mp3",
+    "share": "[박은영 (프리덤 OM 분당 2017-07)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_DfC9r65i_4d7f06fd3815873345c0616544b02d85219317dc.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E26] 박은영 (프리덤 OM 분당 2017-07)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2017-07-28 · 57.1 MB",
@@ -3684,7 +3684,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "Freedom DIA 스피치 (프리덤 OSR 2015-06)"
     ],
-    "share": "[Freedom DIA 스피치 - 박은영 (프리덤 OSR)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_2icw0eXv_1a82f22c64082ed0d545e165ecab8e7f973d2a21.mp3",
+    "share": "[Freedom DIA 스피치 - 박은영 (프리덤 OSR)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_2icw0eXv_1a82f22c64082ed0d545e165ecab8e7f973d2a21.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E27] Freedom DIA 스피치 - 박은영 (프리덤 OSR)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06-13 · 20.6 MB",
@@ -3721,7 +3721,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 1 (2015-06)"
     ],
-    "share": "[N&B 1 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3",
+    "share": "[N&B 1 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_c1AEapBP_a4fb7d907b45ac767bccb1c3ea4d6af2daf7dd66.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E31] N&B 1 박은영 (2015-06)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 86.3 MB",
@@ -3758,7 +3758,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 2 (2015-06)"
     ],
-    "share": "[N&B 2 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_d4VgxIML_873f3e5657e5ec2c5f2d8862c42b011d18d06be5.mp3",
+    "share": "[N&B 2 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_d4VgxIML_873f3e5657e5ec2c5f2d8862c42b011d18d06be5.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E30] N&B 2 박은영 (2015-06)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 85.0 MB",
@@ -3795,7 +3795,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 3 (2015-06)"
     ],
-    "share": "[N&B 3 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3",
+    "share": "[N&B 3 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_D02ic1ge_dbad62ed76d52c42bf85cbb35237925c66af936a.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E29] N&B 3 박은영 (2015-06)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 84.2 MB",
@@ -3832,7 +3832,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "N&B 4 (2015-06)"
     ],
-    "share": "[N&B 4 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부\n남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3",
+    "share": "[N&B 4 박은영 (2015-06)]\n박은영 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_MrZzNpWJ_b768a125aba41d9b1ca490fe23c3874c9d3701e6.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E28] N&B 4 박은영 (2015-06)",
     "background": "박은영 파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업) · 2015-06 · 81.2 MB",
@@ -3869,7 +3869,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "Freedom DIA 스피치 (프리덤 OSR 2013-11)"
     ],
-    "share": "[Freedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)]\n김원균&박은영 · 파운더스 수석다이아몬드\n3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_UOuz0wQP_7cca246ed03217c0cf57e644a0b4643a96c3c99f.mp3",
+    "share": "[Freedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)]\n김원균&박은영\n- 파운더스 수석다이아몬드\n- 3년 6개월 만의 다이아몬드\n- 주부\n- 남편 김원균(사업)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_UOuz0wQP_7cca246ed03217c0cf57e644a0b4643a96c3c99f.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E32] Freedom DIA 스피치 - 김원균&박은영 (프리덤 OSR 2013-11)",
     "background": "김원균&박은영(파운더스 수석다이아몬드 · 3년 6개월 만의 다이아몬드 · 주부 · 남편 김원균(사업)) · 2013-11-02 · 9.4 MB",
@@ -3906,7 +3906,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "핀별세미나 서초 — M빈틈없는장솔루션"
     ],
-    "share": "[M빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초]\n5년 만의 다이아몬드 · 연세대 생명과학 전공\n현) 삼성종합기술원 SAIT · 삼성전자 차장\n\nhttps://youtu.be/Q8Up6YQ9wiE",
+    "share": "[M빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초]\n김도유 DIA\n- 5년 만의 다이아몬드\n- 연세대 생명과학 전공\n- 현) 삼성종합기술원 SAIT\n- 삼성전자 차장\n\nhttps://youtu.be/Q8Up6YQ9wiE",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E33] M빈틈없는장솔루션 김도유 DIA 20260808 핀별세미나 서초",
     "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 2026-08-10 · 채널: 프리는덤",
@@ -4314,7 +4314,7 @@ const AUDIO_ITEMS = [
       "출연: 이미영&임지선&양인수",
       "3인 합동 OSR — \"우리들의 이야기 (2024년 6월 OSR) 이미영, 임지선, 양인수\" (제목에 이름이 없어 본문검색으로 확인)"
     ],
-    "share": "[우리들의 이야기 (2024년 6월 OSR)]\n이미영·임지선·양인수\n3인 합동 OSR\n\nhttps://youtu.be/xKJ71zfNfzw",
+    "share": "[우리들의 이야기 (2024년 6월 OSR)]\n이미영·임지선·양인수\n- 3인 합동 OSR\n\nhttps://youtu.be/xKJ71zfNfzw",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E44] 우리들의 이야기 (2024년 6월 OSR)",
     "background": "이미영·임지선·양인수 · 2024-06-03 · 채널: 프리는덤",
@@ -4352,7 +4352,7 @@ const AUDIO_ITEMS = [
       "출연: 김도유&임지선 외 5인",
       "7인 합동 OSR — 2026년 1월 OSR \"필리핀에서 만난 가장 큰 선물\""
     ],
-    "share": "[E필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR]\n김도유 DIA · 5년 만의 다이아몬드\n연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT\n삼성전자 차장\n임지선·김태형·주옥·한승록·유재화·김성학\n7인 합동 OSR — 필리핀에서 만난 가장 큰 선물\n\nhttps://youtu.be/mmusuH5NeMQ",
+    "share": "[E필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR]\n김도유 DIA\n- 5년 만의 다이아몬드\n- 연세대 생명과학 전공\n- 현) 삼성종합기술원 SAIT\n- 삼성전자 차장\n\n임지선·김태형·주옥·한승록·유재화·김성학\n- 7인 합동 OSR — 필리핀에서 만난 가장 큰 선물\n\nhttps://youtu.be/mmusuH5NeMQ",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E45] E필리핀에서만난가장큰선물 김도유 임지선 김태형 주옥 한승록 유재화 김성학 2026년 1월 OSR",
     "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선·김태형·주옥·한승록·유재화·김성학 · 2026-01-12 · 채널: 프리는덤",
@@ -4390,7 +4390,7 @@ const AUDIO_ITEMS = [
       "출연: 김도유&임지선",
       "2025 FED New DIAMOND 인정식 스피치 (세종대학교 대양홀)"
     ],
-    "share": "[2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀]\n김도유 DIA · 5년 만의 다이아몬드\n연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장\n임지선 New DIA\n\nhttps://youtu.be/rXgIQXhHRns",
+    "share": "[2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀]\n김도유 DIA\n- 5년 만의 다이아몬드\n- 연세대 생명과학 전공\n- 현) 삼성종합기술원 SAIT\n- 삼성전자 차장\n\n임지선 New DIA\n\nhttps://youtu.be/rXgIQXhHRns",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E46] 2025 FED 김도유 임지선 New DIAMOND 인정식 스피치 20250906 세종대학교 대양홀",
     "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-09-09 · 채널: 프리는덤",
@@ -4427,7 +4427,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "출연: 김도유&임지선 · 2025-08-05 서초 저녁 STP (34:34)"
     ],
-    "share": "[STP 김도유 임지선 New DIA 20250805 서초 저녁]\n김도유 DIA · 5년 만의 다이아몬드\n연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장\n임지선 New DIA\n\nhttps://youtu.be/o2n-J1T9cu8",
+    "share": "[STP 김도유 임지선 New DIA 20250805 서초 저녁]\n김도유 DIA\n- 5년 만의 다이아몬드\n- 연세대 생명과학 전공\n- 현) 삼성종합기술원 SAIT\n- 삼성전자 차장\n\n임지선 New DIA\n\nhttps://youtu.be/o2n-J1T9cu8",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E48] STP 김도유 임지선 New DIA 20250805 서초 저녁",
     "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-08-06 · 채널: 프리는덤",
@@ -4464,7 +4464,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "New 다이아몬드 스피치 (20250802 OSR)"
     ],
-    "share": "[New 다이아몬드 스피치 김도유&임지선 20250802 OSR]\n김도유 DIA · 5년 만의 다이아몬드\n연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT\n삼성전자 차장 · 임지선 New DIA\n\nhttps://youtu.be/b-bF_PGIcNM",
+    "share": "[New 다이아몬드 스피치 김도유&임지선 20250802 OSR]\n김도유 DIA\n- 5년 만의 다이아몬드\n- 연세대 생명과학 전공\n- 현) 삼성종합기술원 SAIT\n- 삼성전자 차장\n\n임지선 New DIA\n\nhttps://youtu.be/b-bF_PGIcNM",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E49] New 다이아몬드 스피치 김도유&임지선 20250802 OSR",
     "background": "김도유 DIA · 5년 만의 다이아몬드 · 연세대 생명과학 전공 · 현) 삼성종합기술원 SAIT · 삼성전자 차장 · 임지선 New DIA · 2025-08-05 · 채널: 프리는덤",
@@ -4501,7 +4501,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "2015년 3월 OSR 스피치"
     ],
-    "share": "[김남득 T.DIA(2015년 3월 OSR)]\n미국 Iowa 공대 박사\n2년 6개월 만의 다이아몬드 · 미국·한국 사업\n한인 최초 트리플 다이아몬드\n\nhttps://youtu.be/E11q4FaI30k",
+    "share": "[김남득 T.DIA(2015년 3월 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드\n\nhttps://youtu.be/E11q4FaI30k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E50] 김남득 T.DIA(2015년 3월 OSR)",
     "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(카톡 표기) · 2020-05-26 · 채널: 프리덤그룹",
@@ -4538,7 +4538,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "[CT] 프리덤 OSR 스토리"
     ],
-    "share": "[CT] 김남득 스토리 (프리덤 OSR)\n김남득 T.DIA · 미국 Iowa 공대 박사\n2년 6개월 만의 다이아몬드 · 미국·한국 사업\n한인 최초 트리플 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_u5vlc3wj_2c084c3c9366c82648029242025c54d3443754c9.mp3",
+    "share": "[CT] 김남득 스토리 (프리덤 OSR)\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_u5vlc3wj_2c084c3c9366c82648029242025c54d3443754c9.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E51] [CT] 김남득 스토리 (프리덤 OSR)",
     "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(카톡 표기) · 2015-03-07",
@@ -4575,7 +4575,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR 비전과 가치"
     ],
-    "share": "[이 사업의 비전과 가치 (김남득&이정윤)]\n김남득 T.DIA · 미국 Iowa 공대 박사\n2년 6개월 만의 다이아몬드 · 미국·한국 사업\n이정윤 T.DIA · 패션 전공\n전) 이랜드 근무 · Iowa 미국 유학\n북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_RjFzJux3_abe2aebbea28446c61d74e59ef1fbcb275e1e42b.mp3",
+    "share": "[이 사업의 비전과 가치 (김남득&이정윤)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_RjFzJux3_abe2aebbea28446c61d74e59ef1fbcb275e1e42b.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E52] 이 사업의 비전과 가치 (김남득&이정윤)",
     "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역 · 2013-10-19",
@@ -4612,7 +4612,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR 스토리"
     ],
-    "share": "[김남득&이정윤 스토리 (프리덤 OSR)]\n김남득 T.DIA · 미국 Iowa 공대 박사\n2년 6개월 만의 다이아몬드 · 미국·한국 사업\n이정윤 T.DIA · 패션 전공\n전) 이랜드 근무 · Iowa 미국 유학\n북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_7Kndct8e_f641c1c9d4585c5c324f395b6399b0797e671a3a.mp3",
+    "share": "[김남득&이정윤 스토리 (프리덤 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_7Kndct8e_f641c1c9d4585c5c324f395b6399b0797e671a3a.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E53] 김남득&이정윤 스토리 (프리덤 OSR)",
     "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역 · 2012-04-07",
