@@ -2261,7 +2261,7 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 아카데미 4 — SYSTEM STORY (조성윤 D.DIA)."
     ],
-    "share": "[프리덤 아카데미-4 SYSTEM STORY 조성윤 D.DIA]\n조성윤 F. 더블 다이아몬드 · 연세대 경영학과\n전) SK증권 · 박왕영 W.DIA와 부부\n김우종 FCA의 친구\n\nhttps://youtu.be/EvYnosHCRcI",
+    "share": "[프리덤 아카데미-4 SYSTEM STORY 조성윤 D.DIA]\n조성윤&박왕영 W.DIA\n\n조성윤 F. 더블 다이아몬드\n- 연세대 경영학과\n- SK증권\n- 김우종 스폰서님 친구\n\nhttps://youtu.be/EvYnosHCRcI",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A68] 프리덤 아카데미-4 SYSTEM STORY 조성윤 D.DIA",
     "background": "조성윤 F. 더블 다이아몬드 · 연세대 경영학과 · 전) SK증권 · 박왕영 W.DIA와 부부 · 김우종 FCA의 친구",
