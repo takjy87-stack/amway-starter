@@ -225,7 +225,7 @@ const AUDIO_ITEMS = [
     "yt": "0",
     "cat": "Success",
     "tags": "코익2주 시즌2-2주 뿌나Success",
-    "search": "김남득&이정윤 t.dia (2019년 8월 osr) 김남득, 이정윤 t.dia 김남득 & 이정윤 t.dia 2019년 8월 osr — 김남득&이정윤 t.dia 스토리. success 코익2주 시즌2-2주 뿌나success 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 패션 전공 이랜드 근무 iowa 미국 유학 북미 지역",
+    "search": "김남득&이정윤 t.dia (2019년 8월 osr) 김남득, 이정윤 t.dia 김남득 & 이정윤 t.dia 2019년 8월 osr — 김남득&이정윤 t.dia 스토리. success 코익2주 시즌2-2주 뿌나success 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 in usa 패션 전공 이랜드 근무 iowa 미국 유학 북미 지역",
     "title": "김남득&이정윤 T.DIA (2019년 8월 OSR)",
     "badges": [
       [
@@ -244,10 +244,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2019년 8월 OSR — 김남득&이정윤 T.DIA 스토리."
     ],
-    "share": "[김남득&이정윤 T.DIA (2019년 8월 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_8UuwRp2O_e6bed8593cac82587e9d82266bdac8b0f944188e.mp3",
+    "share": "[김남득&이정윤 T.DIA (2019년 8월 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드(in USA)\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/1794371933_8UuwRp2O_e6bed8593cac82587e9d82266bdac8b0f944188e.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A08] 김남득&이정윤 T.DIA (2019년 8월 OSR)",
-    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역",
+    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(in USA) / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역",
     "url": "https://freedomgroup.co.kr/data/file/audio/1794371933_8UuwRp2O_e6bed8593cac82587e9d82266bdac8b0f944188e.mp3",
     "action": "MP3 바로 듣기",
     "leaders": "김남득,이정윤",
@@ -2130,7 +2130,7 @@ const AUDIO_ITEMS = [
     "yt": "1",
     "cat": "Vision",
     "tags": "고BB5주",
-    "search": "오영옥 fca (21년 3월 osr) 오영옥 fca 오영옥 fca(유튜브 '오영옥 global fca') 2021년 3월 프리덤 osr special guest — 오영옥 fca story. vision 고bb5주 김일두 fca와 부부 월드와이드 그룹 최상위 스폰서 월드와이드 드림 빌더스 코리아 초대 멤버 김우종&홍인희 fca의 스폰서 80대 현역",
+    "search": "오영옥 fca (21년 3월 osr) 오영옥 fca 오영옥 fca(유튜브 '오영옥 global fca') 2021년 3월 프리덤 osr special guest — 오영옥 fca story. vision 고bb5주 김일두 fca와 부부 프리덤그룹이 속한 월드와이드 그룹 최상위 스폰서 월드와이드 드림 빌더스 코리아 초대 멤버 김우종&홍인희 fca의 스폰서 80대 현역",
     "title": "오영옥 FCA (21년 3월 OSR)",
     "badges": [
       [
@@ -2145,10 +2145,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2021년 3월 프리덤 OSR Special Guest — 오영옥 FCA Story."
     ],
-    "share": "[오영옥 FCA (21년 3월 OSR)]\n오영옥 FCA\n- 김일두 FCA와 부부\n- 월드와이드 그룹 최상위 스폰서\n- 월드와이드 드림 빌더스 코리아 초대 멤버\n- 김우종&홍인희 FCA의 스폰서\n- 80대 현역\n\nhttps://youtu.be/dyES27PDtMY",
+    "share": "[오영옥 FCA (21년 3월 OSR)]\n오영옥 FCA\n- 김일두 FCA와 부부\n- 프리덤그룹이 속한 월드와이드 그룹 최상위 스폰서\n- 월드와이드 드림 빌더스 코리아 초대 멤버\n- 김우종&홍인희 FCA의 스폰서\n- 80대 현역\n\nhttps://youtu.be/dyES27PDtMY",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[A64] 오영옥 FCA (21년 3월 OSR)",
-    "background": "오영옥 FCA · 김일두 FCA와 부부 · 월드와이드 그룹 최상위 스폰서 · 월드와이드 드림 빌더스 코리아 초대 멤버 · 김우종&홍인희 FCA의 스폰서 · 80대 현역",
+    "background": "오영옥 FCA · 김일두 FCA와 부부 · 프리덤그룹이 속한 월드와이드 그룹 최상위 스폰서 · 월드와이드 드림 빌더스 코리아 초대 멤버 · 김우종&홍인희 FCA의 스폰서 · 80대 현역",
     "url": "https://youtu.be/dyES27PDtMY",
     "action": "유튜브 보기",
     "leaders": "",
@@ -4478,7 +4478,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "리더추가 김남득",
     "leaders": "김남득",
-    "search": "e50 김남득 t.dia(2015년 3월 osr) 김남득 t.dia 김남득 2020-05-26 success 2015년 3월 osr 스피치 youtube 리더추가 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 카톡 표기",
+    "search": "e50 김남득 t.dia(2015년 3월 osr) 김남득 t.dia 김남득 2020-05-26 success 2015년 3월 osr 스피치 youtube 리더추가 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 in usa 카톡 표기",
     "title": "김남득 T.DIA(2015년 3월 OSR)",
     "badges": [
       [
@@ -4501,10 +4501,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "2015년 3월 OSR 스피치"
     ],
-    "share": "[김남득 T.DIA(2015년 3월 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드\n\nhttps://youtu.be/E11q4FaI30k",
+    "share": "[김남득 T.DIA(2015년 3월 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드(in USA)\n\nhttps://youtu.be/E11q4FaI30k",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E50] 김남득 T.DIA(2015년 3월 OSR)",
-    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(카톡 표기) · 2020-05-26 · 채널: 프리덤그룹",
+    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(in USA, 카톡 표기) · 2020-05-26 · 채널: 프리덤그룹",
     "url": "https://youtu.be/E11q4FaI30k",
     "action": "유튜브 보기"
   },
@@ -4515,7 +4515,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "리더추가 김남득",
     "leaders": "김남득",
-    "search": "e51 [ct] 김남득 스토리 (프리덤 osr) 김남득 김남득 2015-03-07 success [ct] 프리덤 osr 스토리 mp3 리더추가 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 카톡 표기",
+    "search": "e51 [ct] 김남득 스토리 (프리덤 osr) 김남득 김남득 2015-03-07 success [ct] 프리덤 osr 스토리 mp3 리더추가 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 in usa 카톡 표기",
     "title": "[CT] 김남득 스토리 (프리덤 OSR)",
     "badges": [
       [
@@ -4538,10 +4538,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "[CT] 프리덤 OSR 스토리"
     ],
-    "share": "[CT] 김남득 스토리 (프리덤 OSR)\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_u5vlc3wj_2c084c3c9366c82648029242025c54d3443754c9.mp3",
+    "share": "[CT] 김남득 스토리 (프리덤 OSR)\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드(in USA)\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_u5vlc3wj_2c084c3c9366c82648029242025c54d3443754c9.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E51] [CT] 김남득 스토리 (프리덤 OSR)",
-    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(카톡 표기) · 2015-03-07",
+    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(in USA, 카톡 표기) · 2015-03-07",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_u5vlc3wj_2c084c3c9366c82648029242025c54d3443754c9.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -4552,7 +4552,7 @@ const AUDIO_ITEMS = [
     "cat": "Vision",
     "tags": "리더추가 김남득&이정윤",
     "leaders": "김남득,이정윤",
-    "search": "e52 이 사업의 비전과 가치 (김남득&이정윤) 김남득&이정윤 김남득&이정윤 2013-10-19 vision 프리덤 osr 비전과 가치 mp3 리더추가 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 이정윤 t.dia 패션 전공 이랜드 근무 iowa 미국 유학 북미 지역",
+    "search": "e52 이 사업의 비전과 가치 (김남득&이정윤) 김남득&이정윤 김남득&이정윤 2013-10-19 vision 프리덤 osr 비전과 가치 mp3 리더추가 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 in usa 이정윤 t.dia 패션 전공 이랜드 근무 iowa 미국 유학 북미 지역",
     "title": "이 사업의 비전과 가치 (김남득&이정윤)",
     "badges": [
       [
@@ -4575,10 +4575,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR 비전과 가치"
     ],
-    "share": "[이 사업의 비전과 가치 (김남득&이정윤)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_RjFzJux3_abe2aebbea28446c61d74e59ef1fbcb275e1e42b.mp3",
+    "share": "[이 사업의 비전과 가치 (김남득&이정윤)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드(in USA)\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_RjFzJux3_abe2aebbea28446c61d74e59ef1fbcb275e1e42b.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E52] 이 사업의 비전과 가치 (김남득&이정윤)",
-    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역 · 2013-10-19",
+    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(in USA) / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역 · 2013-10-19",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_RjFzJux3_abe2aebbea28446c61d74e59ef1fbcb275e1e42b.mp3",
     "action": "MP3 바로 듣기"
   },
@@ -4589,7 +4589,7 @@ const AUDIO_ITEMS = [
     "cat": "Success",
     "tags": "리더추가 김남득&이정윤",
     "leaders": "김남득,이정윤",
-    "search": "e53 김남득&이정윤 스토리 (프리덤 osr) 김남득&이정윤 김남득&이정윤 2012-04-07 success 프리덤 osr 스토리 mp3 리더추가 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 이정윤 t.dia 패션 전공 이랜드 근무 iowa 미국 유학 북미 지역",
+    "search": "e53 김남득&이정윤 스토리 (프리덤 osr) 김남득&이정윤 김남득&이정윤 2012-04-07 success 프리덤 osr 스토리 mp3 리더추가 김남득 t.dia 미국 iowa 공대 박사 2년 6개월 만의 다이아몬드 미국 한국 사업 한인 최초 트리플 다이아몬드 in usa 이정윤 t.dia 패션 전공 이랜드 근무 iowa 미국 유학 북미 지역",
     "title": "김남득&이정윤 스토리 (프리덤 OSR)",
     "badges": [
       [
@@ -4612,10 +4612,10 @@ const AUDIO_ITEMS = [
     "summary": [
       "프리덤 OSR 스토리"
     ],
-    "share": "[김남득&이정윤 스토리 (프리덤 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_7Kndct8e_f641c1c9d4585c5c324f395b6399b0797e671a3a.mp3",
+    "share": "[김남득&이정윤 스토리 (프리덤 OSR)]\n김남득 T.DIA\n- 미국 Iowa 공대 박사\n- 2년 6개월 만의 다이아몬드\n- 미국·한국 사업\n- 한인 최초 트리플 다이아몬드(in USA)\n\n이정윤 T.DIA\n- 패션 전공\n- 전) 이랜드 근무\n- Iowa 미국 유학\n- 북미 지역\n\nhttps://freedomgroup.co.kr/data/file/audio/2038813963_7Kndct8e_f641c1c9d4585c5c324f395b6399b0797e671a3a.mp3",
     "hint": "위 문구를 길게 눌러 복사해 카톡에 바로 붙여넣으세요.",
     "suggest": "[E53] 김남득&이정윤 스토리 (프리덤 OSR)",
-    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역 · 2012-04-07",
+    "background": "김남득 T.DIA · 미국 Iowa 공대 박사 · 2년 6개월 만의 다이아몬드 · 미국·한국 사업 · 한인 최초 트리플 다이아몬드(in USA) / 이정윤 T.DIA · 패션 전공 · 전) 이랜드 근무 · Iowa 미국 유학 · 북미 지역 · 2012-04-07",
     "url": "https://freedomgroup.co.kr/data/file/audio/2038813963_7Kndct8e_f641c1c9d4585c5c324f395b6399b0797e671a3a.mp3",
     "action": "MP3 바로 듣기"
   }
